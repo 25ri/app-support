@@ -125,12 +125,13 @@
 </ul>
 <h2>バックアップと復元（1.13.0）</h2>
 <p>「設定」→「共通」→「バックアップと復元」で、ギャラリーの原本・編集情報・自作プリセットを一つのnuanbackupパッケージにまとめ、「ファイル」へ保存できます。最近削除した項目、未完了の撮影、写真ライブラリのコピー、アプリの操作設定は含みません。</p>
-<p>復元では内容を検証してから追加し、既存項目と同じIDは上書きせずにスキップします。同名または同じIDの自作プリセットも置き換えません。写真ライブラリへの自動保存・削除は行いません。新しく作成するバックアップには、この端末の写真ライブラリの識別子や書き出しの状態は含みません。バックアップには原本の位置情報も含まれるため、保管先や共有相手をご確認ください。</p>
+<p>復元では内容を検証してから追加し、通常は同じIDの項目をスキップします。同名または同じIDの自作プリセットも置き換えません。写真ライブラリへの自動保存・削除は行いません。新しく作成するバックアップには、この端末の写真ライブラリの識別子や書き出しの状態は含みません。バックアップには原本の位置情報も含まれるため、保管先や共有相手をご確認ください。</p>
+<p>ロック画面で音声付きの動画を撮って別のiPhoneへ移すときは、元のiPhoneで動画の「情報」を開いてください。音声が「到着待ち」のときは「あり」に変わってからバックアップします。3.3.2（ビルド332）以降では音声の到着を待っている動画はバックアップの対象外です。旧版のバックアップから「到着待ち」の動画をすでに復元した場合は、元のiPhoneで完成版のバックアップを作り、移行先でも同じバージョン以降のnuanを開き、そのバックアップをもう一度復元してください。同じ撮影の音声付き完成版があれば、移行先の編集とお気に入りを残したまま動画を更新します。「最近削除した項目」は更新対象外です。</p>
 <h2>ギャラリー検索と書き出し設定</h2>
 <h3>写真・動画を読み込む（3.1.0以降）</h3>
 <p>撮影オプションの「写真・動画を読み込む」で「写真ライブラリから」または「ファイルから」を選びます。写真または動画を1つ選ぶと、nuanのギャラリーに追加されます。</p>
 <h3>写真ライブラリにあるか確認する（3.1.0以降）</h3>
-<p>ギャラリーでは、サムネイルの右下に写真ライブラリとの照合結果が表示されます。3.2.1では、複数の写真・動画を選択している間も右下に照合結果を表示します。選択用の丸は右上に表示されます。「表示」→「写真ライブラリの表示マーク」で各マークの意味を確認できます。nuanから保存したものや、読み込み時に写真ライブラリの項目を記録できたものが照合の対象です。フルアクセスがない場合は、アクセス範囲内で確認できた項目が「あり」と表示されます。過去の読み込みなどで照合記録がない項目には、その状態を表示します。</p>
+<p>ギャラリーでは、サムネイルの右下に写真ライブラリとの照合結果が表示されます。3.3.0以降では、複数の写真・動画を選択している間も右下に照合結果を表示します。選択用の丸は右上に表示されます。「表示」→「写真ライブラリの表示マーク」で各マークの意味を確認できます。nuanから保存したものや、読み込み時に写真ライブラリの項目を記録できたものが照合の対象です。フルアクセスがない場合は、アクセス範囲内で確認できた項目が「あり」と表示されます。過去の読み込みなどで照合記録がない項目には、その状態を表示します。</p>
 <h3>写真を表示・共有する（3.1.0以降）</h3>
 <p>ギャラリーで写真を開くと高画質の仕上がりを読み込みます。「原本プレビュー」と表示されたときは、「仕上がりを再読み込み」で現像をやり直せます。書き出しの途中でも原本を共有できます。</p>
 <p>長い動画を「写真に保存」すると、書き出しの進み具合が％で表示され、写真ライブラリへの登録時に「写真に保存中」に変わります。書き出し中は進捗の「…」から中止できます。原本と編集内容はギャラリーに残ります。Apple Logの原本を渡すには「共有」→「原本を共有」を選びます。仕上がりを共有すると、編集を反映したSDR動画を書き出します。Apple Log 2など現像に対応していない動画は「原本を共有」で取り出せます。</p>
@@ -240,7 +241,7 @@
 <p>nuan supports importing and developing Apple ProRAW (DNG). Other RAW files must be readable by your installed iOS version. Compatibility depends on the camera model, compression, file format and iOS version. Not all RAW or DNG files are supported.</p>
 <p>You can also import JPEG, HEIC and video files. Gallery sorts imported videos by the recording date stored in the file, including fractional seconds and time zone offsets. If the file has no readable recording date, Gallery uses the import date. Adjustments to processed images differ from RAW development. RAW capture requires a RAW-capable camera. Supported HEIF/JPEG capture, importing and editing remain available in configurations without RAW capture.</p>
 <h2>Browse and save from Gallery</h2>
-<p>In 3.2.1, the Photos status at the bottom right of a Gallery thumbnail stays visible while you select multiple photos or videos. The selection circle appears at the upper right.</p>
+<p>Starting in 3.3.0, the Photos status at the bottom right of a Gallery thumbnail stays visible while you select multiple photos or videos. The selection circle appears at the upper right.</p>
 <p>Tap a photo or video in Gallery, then swipe left or right to move one item at a time. Photos can show a thumbnail first and sharpen once loaded. In 1.17.0, a thumbnail appears as you swipe to a video while the selected video gets ready to play. Tap the screen to show or hide controls. Photos retain their aspect ratio and fit between the controls. Pinch or double-tap to zoom. Tap Save at the bottom of the viewer to export the current result to Photos. In 1.17.2, thumbnails scroll behind the translucent navigation controls and search bar. In the viewer, Save and Edit appear with text labels. Share, Favorite, Info and Delete move to the next row when text is large or space is limited. In the gallery grid and single-item viewer, a brief notice appears over the photos after deletion. Recently Deleted shows restore and deletion results in the same way. The photos and controls stay in place as the notice appears and disappears. In 1.17.1 and earlier, Save may appear as an icon at larger text sizes. Info shows capture details and estimates photo export dimensions using the crop and current export size.</p>
 <h2>Edit photos and videos</h2>
 <p>Open an item in Gallery and tap Edit. You can also swipe up on a photo to edit it. Adjust exposure, tone, contrast, saturation, white balance, monochrome, grain, Light Glow, background blur, rotation, flips, straightening and crop. Videos support frame-timeline trimming, removing multiple unwanted middle ranges, fine adjustment by holding a handle, review playback, undo and audio controls. Originals remain unchanged.</p>
@@ -269,7 +270,8 @@
 </ul>
 <h2>Backup and Restore (1.13.0)</h2>
 <p>Open Settings → General → Backup and Restore to save gallery originals, edits and custom presets together as a nuanbackup package in Files. Recently Deleted, unfinished captures, copies in Photos and app control preferences are excluded.</p>
-<p>Restore validates the package before adding items. Matching photo IDs and matching preset IDs or names are skipped without replacing existing data. Restore does not automatically save to or delete from Photos. New backups omit device-specific Photos identifiers and export status. Backups preserve location metadata in originals; check where you store or share them.</p>
+<p>Restore checks the package before adding items. It normally skips items with an existing ID. It also skips custom presets with an existing ID or name. Restore does not automatically save to or delete from Photos. New backups omit device-specific Photos identifiers and export status. Backups preserve location metadata in originals; check where you store or share them.</p>
+<p>If you recorded a Lock Screen video with sound, open Info on the original iPhone before moving it to another iPhone. If the audio is still pending, wait for it to arrive before making a backup. Starting with version 3.3.2 (build 332), backups exclude videos that are still waiting for audio. If you already restored a video that is waiting for audio from an older backup, make a new backup on the original iPhone once the recording is complete. On the receiving iPhone, open the same or a later version of nuan and restore that backup again. If it contains the completed recording with audio from the same capture, nuan updates the video and keeps your edits and favorite status. Items in Recently Deleted are skipped.</p>
 <h2>Gallery search and export settings</h2>
 <h3>Import photos and videos (version 3.1.0 or later)</h3>
 <p>Open Import Photos and Videos in Camera Options, then choose From Photo Library or From Files. Select one photo or video to add it to the nuan gallery.</p>

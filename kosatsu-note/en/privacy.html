@@ -38,7 +38,7 @@
       <h2 id="icloud">2. Optional iCloud backup and sync</h2>
       <p><strong>Automatic iCloud backup is off by default.</strong> When explicitly enabled, complete notebook snapshots, including cover images, reference photos, drafts and trash, are sent to private app-specific iCloud storage associated with your Apple Account.</p>
       <p>The notebook remains stored locally. Backup snapshots do not merge edits from different devices. The developer has no feature for viewing your private backups.</p>
-      <p>Separately, when you explicitly enable iCloud sync on each device, the notebook, including images, drafts and trash, is sent to your Apple Account's private CloudKit storage to merge changes between devices. Conflicts stop automatic overwriting. Both versions are retained locally before applying your chosen version. Turning sync off does not delete saved data.</p>
+      <p>Separately, when you explicitly enable iCloud sync on each device, the notebook, including images, drafts, trash, unfiled quick memos, saved searches and viewing or reading ranges, is sent to your Apple Account's private CloudKit storage to merge changes between devices. Conflicts stop automatic overwriting. Both versions are retained locally before applying your chosen version. Turning sync off does not delete saved data.</p>
       <p>New backup generations are created only when content changes. The latest five generations from this installation, plus the last generation for each of the latest seven days with a backup, are kept. Older generations are cleaned up after a new upload is confirmed. Legacy-format backups and those from other installations are not automatically removed. You can review dates and counts before choosing a generation to restore.</p>
       <p>Backup and restore require iCloud Drive, a network connection and sufficient iCloud space. Restoring after reinstalling requires the same Apple Account and a completed backup. Pending or uploading changes are not guaranteed to be recoverable.</p>
       <p>Empty initial data does not automatically overwrite an existing backup. Restoring replaces all current data and keeps the previous data locally. Stopping automatic backup keeps existing backups; removing the app also leaves completed iCloud backups.</p>
@@ -74,7 +74,7 @@
       <p>For privacy questions, contact <a class="mail" href="mailto:25ri.apps.studio@gmail.com?subject=Theory%20Notes%20Privacy">25ri.apps.studio@gmail.com</a>.</p>
       <p>This policy and its update date are reviewed when app features or information handling change.</p>
     </section>
-    <p>Photo text recognition is processed on this device. Photos and recognized text are not sent to the developer or an external AI service. Only text you confirm is added to a note or supplement and then follows your existing backup and sync settings. Saved search names and filters are device preferences, outside notebook backup and sync.</p>
+    <p>Photo text recognition is processed on this device. Photos and recognized text are not sent to the developer or an external AI service. Only text you confirm is added to a note or supplement and then follows your existing backup and sync settings. Saved search names and filters are stored on your device and can sync between devices on the same Apple Account when iCloud sync is enabled.</p>
   </main>
   <footer>
     <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Guide & support</a><a href="privacy.html">Privacy policy</a></nav>

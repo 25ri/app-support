@@ -25,7 +25,7 @@
     <p class="lead">Theory Notes is a notebook for the things you notice in stories and themes. It runs on iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Mac with macOS 26 or later. Notes are saved on each device. To continue writing on another device, turn on iCloud Sync on each one.</p>
     <p class="updated">For iPhone, iPad and Mac versions 1.19.0 and 1.20.0 · Updated December 5, 2026. Features identified as 1.20.0 require that version.</p>
     <nav class="contents" aria-label="On this page"><ul>
-      <li><a href="#language">Language and guided practice</a></li><li><a href="#basics">Write and review notes</a></li><li><a href="#mac">Write and search on Mac</a></li><li><a href="#search">Search</a></li><li><a href="#review-through">Review So Far</a></li><li><a href="#connections">Connections and the map</a></li><li><a href="#ai">AI suggestions</a></li><li><a href="#import">Import text</a></li><li><a href="#photos">Reference photos</a></li><li><a href="#sharing">Export and share</a></li><li><a href="#backup">Sync, backup and restore</a></li><li><a href="#faq">Troubleshooting</a></li><li><a href="#contact">Contact</a></li>
+      <li><a href="#language">Language and guided practice</a></li><li><a href="#basics">Write and review notes</a></li><li><a href="#mac">Write and search on Mac</a></li><li><a href="#search">Search</a></li><li><a href="#review-through">Review So Far</a></li><li><a href="#connections">Connections and the map</a></li><li><a href="#ai">AI suggestions</a></li><li><a href="#import">Import text</a></li><li><a href="#quick-and-ranges">Quick Memo and ranges</a></li><li><a href="#photos">Reference photos</a></li><li><a href="#sharing">Export and share</a></li><li><a href="#backup">Sync, backup and restore</a></li><li><a href="#faq">Troubleshooting</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
     <section aria-labelledby="language">
       <h2 id="language">Language and guided practice</h2>
@@ -74,7 +74,7 @@
       <h2 id="search">Search</h2>
       <p>In 1.20.0, sort all notes by when you wrote them, even across works. Search also includes supplemental notes. A saved search for another work opens in its original work. To view notes about one character, open the person from the work’s People and Tags screen.</p>
       <p>In Library, search work titles, filter by type and progress, and sort manually, by recently opened, or by title. Manual reordering is available with no filters in manual order.</p>
-      <p>In Notes, open the bookmark button “Saved searches” to name and save the current query and filters, apply a saved search, rename it, or delete it. These preferences stay on this device and are not included in notebook backup or sync. Unavailable destinations are retained until you adjust or reset the filter. Matching note text is highlighted with a surrounding excerpt.</p>
+      <p>In the Notes tab, Saved Searches lets you name, apply, rename and delete search criteria. Saved searches can travel between devices with iCloud sync enabled. Open a result to jump to a match in the note or supplement.</p>
       <p>Use the search field above the list on the Notes tab to search the <strong>entire saved note body</strong>, titles, people and tags. Work, episode and type filters, as well as the option to hide resolved notes, also affect results. Use Show all to clear the search and filters.</p>
       <p>Select an episode heading in Notes to expand or collapse that group. Starting in version 1.18.0 build 125, the work title appears below the episode heading when browsing across works. Starting in build 127, use the heading below the search field to expand or collapse the group while scrolling. Search shows matching notes and keeps your usual expanded or collapsed groups for when you clear the search.</p>
       <p>In an episode’s note list, tap Pinned or Open clues and questions to narrow the results while keeping your search text and other filters. Tap the same filter again to turn it off. Payoffs and answers in this episode opens the pairs of notes for the whole episode, showing each original clue or question alongside its payoff or answer.</p>
@@ -128,20 +128,27 @@
       </ol>
       <p>If you import only part of the text, you can resume the remainder from Text Waiting to Be Imported. To discard an item, swipe left on its row or touch and hold it, then choose Remove from Pending Imports and confirm. This removes only the pending text in that row. Notes you already imported and the original text in the other app stay in place.</p>
     </section>
+    <section aria-labelledby="quick-and-ranges">
+      <h2 id="quick-and-ranges">Quick Memo and ranges</h2>
+      <p>These steps apply to version 1.22.0. Update the devices you sync to 1.22.0 or later to use the new sync items.</p>
+      <p>Use Write a Quick Memo in Library or the Quick Memo shortcut to capture text before choosing a work or episode. Open the Quick Memo inbox later to select a recent destination or file multiple items together. Unfiled memos can travel between devices when iCloud sync is enabled.</p>
+      <p>Set a viewing range for a series or anime, or a reading range for a book or manga. Search, the connection map, reviews and exports use that range. If an open episode falls outside it, return to notes in range or change the range settings.</p>
+      <p>In a work, resume the last note you read or return to a draft. To move a saved note, use the Note Actions menu. Select Undo immediately after moving a note to Trash to restore it.</p>
+    </section>
     <section aria-labelledby="photos">
       <h2 id="photos">Reference photos</h2>
       <p>In 1.20.0, the editor shows attachments already on the note even if new photo controls are tucked away in the input settings.</p>
       <p>Each note can hold up to 10 photos. On Mac, open the note on the right and drag images from Finder or Photos into the Drop images here area. You can drag several at once or click the area to choose files. While reading, the images are attached to the open note. While writing, they are added to the note you’re editing. On iPhone or iPad, use the photo button in the editor or details to pick, take or paste a photo. Open an attachment and choose “Recognize Text in Photo”. Recognition runs on this device and does not require Apple Intelligence. Select the lines to include, correct recognition errors, then choose “Append to Body” while writing or “Add as a Supplement” for a saved note. Canceling leaves the note unchanged. The original photo and existing text are kept; recognized text may contain errors.</p>
       <p>Photos keep their original proportions. Uniform black bars may be hidden for display only. Tap to enlarge; where bars are hidden, switch to the original photo to see the full image. This does not change the saved image or backups.</p>
       <p>Starting with Mac version 1.18.2 and iPhone and iPad version 1.18.1, photo thumbnails appear in note lists, on the connection map, and when selecting notes to link. A stack with a count shows when a note has several photos. The app can hide black bars in dark scenes if there is a clear boundary between the bars and the picture.</p>
-      <p>Copy places the saved image on this device's clipboard. The app does not save it to Photos or send it directly through the share sheet. Removing an attachment keeps the note body and the original in Photos. Reference photos are included in complete backups and enabled iCloud sync, but not text exports.</p>
+      <p>Copy puts the saved image on this device’s clipboard. To share reference photos with notes, choose the photos from Export and Share. Removing an attachment keeps the note body and the original in Photos.</p>
       <p>Please respect the rights and usage terms of any images you use or copy.</p>
     </section>
     <section aria-labelledby="sharing">
       <h2 id="sharing">Export and share</h2>
-      <p>To share one note, open its Note actions menu and choose Export or share text. To share several, use the work’s menu or open Note display and sharing in the Notes tab with a work or episode selected. An export for a work or episode includes all its saved notes, even if a search or other filters narrow the list you’re viewing.</p>
+      <p>To share one note, open Note Actions and choose Export or Share Text. To share several, use the work’s menu or Note Display and Sharing in Notes. Choose Share Current Search Results to send only the visible results, or Share Notes in Range to keep the current viewing or reading limit.</p>
       <p>Choose Text Only to share just the note body. The first time you tap Choose Fields, Included Fields opens with only the body selected. Turn on any other details you want, such as titles or characters. Your selection is remembered for next time. Check the preview, then share the text or save a plain text (.txt) or Markdown (.md) file. If you include connections in a Markdown export, you can jump to related notes in the same file, even when their headings contain square brackets or backslashes.</p>
-      <p>Only the saved text shown in the preview is exported. Photos, drafts and trash are excluded. A text export is not a complete restorable backup.</p>
+      <p>The preview shows the saved text you’re about to share. When photos are available, choose which ones to attach. Saving a text file includes only the text and fields selected. Use a backup for a complete restore.</p>
     </section>
     <section aria-labelledby="backup">
       <h2 id="backup">Sync, backup and restore</h2>
@@ -149,7 +156,7 @@
       <h3>Sync between devices</h3>
       <p>Sign in to the same Apple Account on each iPhone, iPad or Mac you want to use. In Theory Notes on each device, open Settings → iCloud Sync and turn it on. On Mac, Settings is at the bottom of the sidebar. Sync includes notes, reference photos, drafts and trash. Incoming changes wait until you close the editor. Turning sync off keeps the data already saved.</p>
       <p>If sync reports a conflict, look under Differences by work on the same screen. Each work shows how many records exist only on this device, only in iCloud, or on both with different content. Expand a work to compare the changed passages, character names, tags or playback times. For supplements, you can compare the text and its source. A timestamp difference alone does not cause a conflict. Photo changes show the photo count on each side.</p>
-      <p>Choose Use All Data from This Device or Use All Data from iCloud and confirm. <strong>The entire notebook will use the selected side’s data, including records without a conflict.</strong> If the data changes during review and a conflict remains, compare the updated differences and choose again. Before applying the choice, the app keeps a copy of each side on this device. You can export either copy as JSON under Recovery Data from the Last Conflict.</p>
+      <p>For records changed on both sides, expand Differences by Work and choose which version to keep for each conflicting record. If the entries change during review, check the updated comparison. Both sides are retained on this device before applying a conflict resolution.</p>
       <h3>Automatic backup</h3>
       <p>Open Settings → Backup → iCloud. Enabling automatic backup stores complete snapshots, including works, episodes, notes, connections, classifications, cover images, reference photos, drafts and trash, in your private app-specific iCloud storage. It requires iCloud Drive, a network connection and sufficient iCloud space.</p>
       <p>A new generation is created only when content changes. An unreadable backup in the list does not cause the app to keep saving copies of the same content. The app keeps this installation's latest five generations and the last generation for each of the latest seven days with a backup. Older generations are cleaned up after a new upload is confirmed. Legacy-format backups and backups from other installations are not automatically cleaned up.</p>
@@ -165,7 +172,7 @@
       <p>Turning automatic backup off stops future automatic uploads and keeps existing backups. To remove one, select it in the app and confirm the action to stop automatic backup and delete it. Notes on the device and other backups remain.</p>
       <h3>Local backups</h3>
       <p>Use Settings → Backup → Local to save a complete JSON backup, including cover images, reference photos, drafts and trash. Select a local backup file to review and restore it. Restoring replaces all current data.</p>
-      <p>Version 1.17.0 can restore backup formats v1, v2, v3, v5, v6, v7 and v8. The format depends on what you save. For example, page numbers use v7 or later, and a draft with a preselected connection uses v8. To retrieve the notebook that was on your device just before the last restore, choose Export Backup from Before Last Restore on the Local screen. If a later restore fails, you can still export the copy from before the last successful restore.</p>
+      <p>Before restoring, review which records the backup brings back and which current records will be removed. To retrieve the notebook from just before the last restore, choose Export Backup from Before Last Restore on the Local screen.</p>
     </section>
     <section aria-labelledby="faq">
       <h2 id="faq">Troubleshooting</h2>
@@ -176,7 +183,7 @@
       <details><summary>iCloud backup is not progressing</summary><p>Check automatic backup settings, your Apple Account, iCloud Drive, network and available iCloud space. Review the in-app status and try backing up now. Do not remove the app while the latest upload is pending.</p></details>
       <details><summary>A cover image or official page does not load</summary><p>Check the URL and network. A page may lack a shared image, have been removed or restrict access. You can select a visible page area from the work's editor to set a cover image.</p></details>
       <details><summary>Do I need an internet connection?</summary><p>Local writing, organization and search work offline. Official pages, cover retrieval, iCloud sync, and iCloud backup and restore require a connection.</p></details>
-      <details><summary>I cannot share a reference photo</summary><p>Direct photo sharing and saving to Photos are not provided, and text exports exclude photos. Use Copy in the photo viewer to paste on this device, subject to the image's usage terms.</p></details>
+      <details><summary>I cannot share a reference photo</summary><p>Open Choose Photos to Attach in Export and Share. Save Text Only leaves the photos out. Check the image’s usage terms before sharing.</p></details>
     </section>
     <section class="contact" aria-labelledby="contact">
       <h2 id="contact">Contact</h2>

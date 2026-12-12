@@ -80,18 +80,48 @@
         <details><summary>ログ保存間隔は正確な周期ですか？</summary><p>1秒・5秒・15秒・30秒は、受信した有効な位置情報をログ／GPXへ採用する最小間隔です。iOSへその周期での測位を強制するものではなく、環境により実際の間隔は長くなる場合があります。</p></details>
         <details><summary>位置が大きく飛びました</summary><p>建物内や高層建築の周辺では測位が乱れることがあります。GPS設定の徒歩向け位置飛び補正を有効にすると、移動速度・直前の軌跡・精度を使って不自然な飛びを抑えます。補正は推定であり、完全な位置を保証するものではありません。</p></details>
         <details><summary>GPXはどこにありますか？</summary><p>端末内の履歴から共有できます。iCloud Driveの自動保存を有効にした場合は、ファイルAppの「iCloud Drive」内にある「Fotrail」フォルダ直下にも保存します。</p></details>
-        <details><summary>iCloud Driveへ保存できません</summary><p>Apple Accountへのサインイン、iCloud Drive、空き容量、FotrailのiCloud権限をご確認ください。端末内のGPSログとGPXは残ります。設定のiCloud Drive画面で未完了の件数を確認し、「iCloud保存を再試行」を選びます。件数が「確認できません」と表示されたら「件数を再読み込み」を選んでください。</p></details>
+        <details><summary>「中断した記録」からGPXを作れますか？</summary><p>2.5.2以降では、記録地点が残っていれば「履歴」で対象の記録を開き、「GPXを再書き出し」→「GPXを共有」の順に選べます。中断後に記録できなかった区間は復元されません。</p></details>
+        <details>
+          <summary>経路の一部と、その間の撮影メモだけを共有するには？</summary>
+          <p>記録の詳細で「開始・終了のトリミング」の時刻を調整し、「適用」をタップします。「GPXを共有」で渡す経路、目印、撮影メモは選択範囲内に限られます。「元に戻す」で全区間に戻せます。</p>
+          <p>2.5.2以降では、撮影メモ一覧も同じ範囲に絞られます。範囲内にメモがある場合は「追加の共有ファイル」→「共有ファイルを準備」から、閲覧用のHTMLまたは表計算用のCSVを選んでください。</p>
+          <p><strong>完全バックアップには範囲外の経路やメモも含まれます。</strong>一部だけを渡したい場合は、共有前にファイルの種類をご確認ください。</p>
+        </details>
+        <details><summary>iCloud Driveへ保存できません</summary><p>Apple Accountへのサインイン、iCloud Drive、空き容量、FotrailのiCloud権限をご確認ください。端末内のGPSログとGPXは残ります。設定のiCloud Drive画面で未完了の件数を確認し、「iCloud保存を再試行」を選びます。件数が「確認できません」と表示されたら「件数を再読み込み」を選んでください。記録ごとの結果は、履歴の詳細にある「iCloud保存状態」で確認できます。</p></details>
         <details><summary>どの写真へアクセスしますか？</summary><p>写真へ位置情報を追加するとき、または撮影ルートへ写真を添付するときに、ユーザーが選んだ項目だけを処理します。写真ライブラリ全体を自動検索したり、未選択の写真を収集したりしません。</p></details>
         <details><summary>写真アプリの写真はどのように変更されますか？</summary><p>候補地点と既存の位置情報を確認して実行した場合だけ、選択した写真の位置情報を更新します。既存の位置情報がある写真は初期状態でスキップします。画像そのものを作り直す処理ではありません。</p></details>
-        <details><summary>位置情報の変更を取り消せますか？</summary><p>写真アプリの写真は、変更前の位置情報を処理履歴に保持し、その履歴が残っている間は完了画面から直前の値へ戻せます。保存した画像の複製やXMPを削除したいときは、ファイルアプリで対象を選んでください。</p></details>
+        <details>
+          <summary>写真への位置情報の追加が途中で止まったら？</summary>
+          <p>2.5.2以降では、写真の一部だけを選んで再開できます。「履歴」で同じ記録を開き、「写真へ位置情報を追加」を選びます。「前回の未完了作業があります」と表示されたら、続きを処理したい写真だけを選び直してください。残りの未完了分は後から再開できます。</p>
+          <p>照合結果が表示されたら、位置情報を追加する写真だけにチェックを付けて「出力方法を確認」へ進みます。「処理結果」が表示された場合は、必要に応じて「失敗・未完了の項目を再試行」を選びます。自動での再書き込みはありません。</p>
+        </details>
+        <details>
+          <summary>位置情報の変更を取り消せますか？</summary>
+          <p>写真アプリの写真は「処理結果」で「写真アプリの変更を元に戻す」を選び、確認画面で「記録してある変更前の位置へ戻す」をタップします。元の位置情報がない写真は「位置情報なし」に戻ります。</p>
+          <p>2.5.2以降では、履歴から記録を削除すると、その記録の照合結果と取り消し用の情報も削除されます。写真アプリの位置情報は自動で元に戻りません。<strong>取り消しは記録を削除する前に行ってください。</strong></p>
+        </details>
         <details><summary>元の画像ファイルをそのままにして位置情報を保存できますか？</summary><p>ファイルから選んだ写真は、位置情報付きの複製または新しいXMPで保存します。XMPは、撮影場所を元画像とは別に保存する小さなファイルです。RAWではこの方式を使います。</p></details>
         <details><summary>外部GPXや完全バックアップを読み込むには？</summary><p>「履歴」タブ左上の「ファイル操作」で「GPX・バックアップを読み込む」を選びます。ファイル選択画面でGPX（.gpx）またはFotrailバックアップ（.fotrail）を1つ選ぶと、新しい記録として履歴に追加されます。読み込んだGPXは写真の撮影時刻との照合にも使えます。</p></details>
         <details><summary>複数の記録を1つのGPXとして共有するには？</summary><p>「履歴」タブ左上の「ファイル操作」で「GPXを結合」を選び、対象の記録を2件以上選択します。内容を確認して「結合して共有」をタップすると、元の時刻と区間を保ったGPXを共有できます。対象の記録が見当たらない場合は、履歴の検索語と右上の表示条件を確認してください。</p></details>
         <details><summary>撮影時刻と位置が一致しません</summary><p>写真のタイムゾーン、カメラ時計のずれ、記録範囲、一時停止やGPS欠落区間をご確認ください。候補地点は撮影時刻とGPSログに基づく目安で、厳密な撮影地点を保証するものではありません。</p></details>
         <details><summary>Live Photosはどのように共有されますか？</summary><p>原本を含む形式では静止画とペア動画を保持します。ルートカードやHTMLアルバムでは表示用の派生画像を使用します。不完全なLive Photoは静止画へ黙って変換せず、対象外として案内します。</p></details>
         <details><summary>4つの共有形式の違いは？</summary><p>ルートカードは最大6枚の写真を載せた画像、GPX＋原本ZIPは経路と原本をまとめたファイル、個別項目は共有先へ原本等を個別に渡す形式、オフラインHTMLアルバムはブラウザでルートと写真を閲覧する形式です。原本を含む形式では解像度とメタデータを保持します。</p></details>
-        <details><summary>記録データや添付写真を削除するには？</summary><p>履歴の削除操作から、GPSログ、GPX、メモ、アプリ内の参考写真や添付写真を削除できます。iCloud Drive上の対応GPXも同時に削除するか選択できます。写真アプリへ追加・更新した項目、Filesへ作成したコピーやXMP、共有済みファイルは別に残るため、それぞれのアプリから削除してください。</p></details>
-        <details><summary>完全バックアップには何が含まれますか？</summary><p>選んだ記録のGPSログ、GPX、メモ、参考写真、撮影ルート共有用の原本、Live Photosのペア動画、サムネイルが含まれる場合があります。読み込むと既存の記録を変更せず、新しい記録として復元します。</p></details>
+        <details><summary>記録データや添付写真を削除するには？</summary><p>履歴から記録を削除すると、端末内のGPSログ、GPX、メモ、参考写真、添付写真が削除されます。2.5.2以降では、写真の位置情報の変更履歴も削除されます。iCloud Drive上の対応GPXも同時に削除するか選べます。写真アプリへ追加・更新した項目、「ファイル」に作成したコピーやXMP、共有済みのファイルは各保存先に残ります。</p></details>
+        <details>
+          <summary>トリミング前の経路もバックアップできますか？</summary>
+          <p>2.5.2以降では、トリミングした記録でも、元のGPSログと撮影メモを選択範囲の設定と一緒に保存できます。完了した記録の詳細で「完全バックアップを作成」→「完全バックアップを共有」を選び、保存先を指定します。</p>
+          <p>完全バックアップ（.fotrail）にはGPX、参考写真、撮影ルート共有用の原本、Live Photosのペア動画、サムネイルも含まれる場合があります。読み込むと別の記録として復元されます。写真アプリの位置情報を取り消すための履歴は復元されません。</p>
+        </details>
+        <details lang="en">
+          <summary>How do I resume photo tagging or undo location changes? (2.5.2 or later)</summary>
+          <p>Open the same recording in History and tap <span lang="ja">「写真へ位置情報を追加」</span>. If you see an unfinished task, reselect just the photos you want to work on. You can resume the rest later. Check your selections before writing, or tap <span lang="ja">「失敗・未完了の項目を再試行」</span> on the results screen to retry failed and pending items. Fotrail never reapplies photo locations automatically.</p>
+          <p>To restore the previous locations in Photos, tap <span lang="ja">「写真アプリの変更を元に戻す」</span> on the results screen and confirm. <strong>Undo changes before deleting the recording.</strong> Deleting it removes the matching and undo history. Locations in Photos stay as they are, and copies and XMP files in Files remain in place. A full backup cannot restore the undo history.</p>
+        </details>
+        <details lang="en">
+          <summary>How do I share a trimmed route or back up the entire recording? (2.5.2 or later)</summary>
+          <p>Set the start and end times under <span lang="ja">「開始・終了のトリミング」</span> and tap <span lang="ja">「適用」</span>. The GPX includes only track points, waypoints and shooting notes in that range. If the range contains notes, tap <span lang="ja">「共有ファイルを準備」</span> to share them as HTML or CSV. For an interrupted recording with saved points, tap <span lang="ja">「GPXを再書き出し」</span> to recreate the GPX.</p>
+          <p><strong>A full backup includes the original GPS log and notes outside the selected range.</strong> To save a completed recording, tap <span lang="ja">「完全バックアップを作成」</span>, then <span lang="ja">「完全バックアップを共有」</span> and choose a destination. Importing the .fotrail backup creates a separate recording.</p>
+        </details>
       </div>
     </section>
 

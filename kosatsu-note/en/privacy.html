@@ -22,11 +22,11 @@
   </header>
   <main id="main">
 <h1>Privacy policy</h1>
-    <p class="updated">Last updated: November 17, 2026</p>
+    <p class="updated">Last updated: December 12, 2026</p>
     <p>This policy describes information handling in Theory Notes (考察ノート), an iPhone and iPad app provided by YUTA NIGORIKAWA, and on this support website.</p>
     <section aria-labelledby="local">
       <h2 id="local">1. Information stored on your device</h2>
-      <p>The app stores work and theme names, episodes, note text, titles, timestamps or page numbers, classifications, people, tags, connections, viewing or reading status, cover images, reference photos, drafts and trash on your device to support writing, organization, search and restoration.</p>
+      <p>The app stores work and theme names, episodes, note text, titles, timestamps or page numbers, classifications, people, tags, connections, viewing or reading status, cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash on your device to support writing, organization, search and restoration.</p>
       <p>The app has no separate account registration, advertising or analytics/tracking SDKs. The developer does not operate a server that receives notebooks and does not automatically receive your note text, photos or backups.</p>
     </section>
     <section aria-labelledby="ai">
@@ -36,9 +36,10 @@
     </section>
     <section aria-labelledby="icloud">
       <h2 id="icloud">2. Optional iCloud backup and sync</h2>
-      <p><strong>Automatic iCloud backup is off by default.</strong> When explicitly enabled, complete notebook snapshots, including cover images, reference photos, drafts and trash, are sent to private app-specific iCloud storage associated with your Apple Account.</p>
+      <p><strong>Automatic iCloud backup is off by default.</strong> When explicitly enabled, complete notebook snapshots, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash, are sent to private app-specific iCloud storage associated with your Apple Account.</p>
+      <p>Starting with version 1.23.3 on iPhone and iPad, the app stores a hash of the iCloud identity token on this device while automatic backup is on. It uses this value to check the backup destination. If automatic backup was already on when you updated, the first account the app can identify after the update becomes the reference. If the app detects an Apple Account change, automatic backup stops until you turn it on again.</p>
       <p>The notebook remains stored locally. Backup snapshots do not merge edits from different devices. The developer has no feature for viewing your private backups.</p>
-      <p>Separately, when you explicitly enable iCloud sync on each device, the notebook, including images, drafts, trash, unfiled quick memos, saved searches and viewing or reading ranges, is sent to your Apple Account's private CloudKit storage to merge changes between devices. Conflicts stop automatic overwriting. Both versions are retained locally before applying your chosen version. Turning sync off does not delete saved data.</p>
+      <p>Separately, when you explicitly enable iCloud sync on each device, the notebook, including images, drafts, trash, unfiled Quick Memos, text awaiting import, saved searches and viewing or reading ranges, is sent to your Apple Account's private CloudKit storage to merge changes between devices. Conflicts stop automatic overwriting. Both versions are retained locally before applying your chosen version. Turning sync off does not delete saved data.</p>
       <p>New backup generations are created only when content changes. The latest five generations from this installation, plus the last generation for each of the latest seven days with a backup, are kept. Older generations are cleaned up after a new upload is confirmed. Legacy-format backups and those from other installations are not automatically removed. You can review dates and counts before choosing a generation to restore.</p>
       <p>Backup and restore require iCloud Drive, a network connection and sufficient iCloud space. Restoring after reinstalling requires the same Apple Account and a completed backup. Pending or uploading changes are not guaranteed to be recoverable.</p>
       <p>Empty initial data does not automatically overwrite an existing backup. Restoring replaces all current data and keeps the previous data locally. Stopping automatic backup keeps existing backups; removing the app also leaves completed iCloud backups.</p>
@@ -46,8 +47,8 @@
     </section>
     <section aria-labelledby="photos">
       <h2 id="photos">3. Reference photos</h2>
-      <p>Images you select, capture or paste are attached to notes in the app. Using the camera requires iOS permission. Images are resized as JPEGs while preserving readability; associated metadata such as location and capture time is not retained. The app does not write images to Photos.</p>
-      <p>Reference photos are included in local and iCloud backups and in iCloud sync when enabled. They are excluded from text exports and are not sent directly through the share sheet.</p>
+      <p>Images you select, capture or paste are attached to notes in the app. Using the camera requires iOS permission. Images are resized as JPEGs while preserving readability. The app discards metadata such as location and capture time. The app does not write images to Photos.</p>
+      <p>Reference photos are included in local and iCloud backups and in iCloud sync when enabled. You can select photos to share on their own or with text. You choose the photos each time and select the destination in the system share sheet.</p>
       <p>Only when you choose Copy is a saved photo placed on this device's clipboard, with transfer through Universal Clipboard disabled. Once pasted, handling is governed by the destination app or service. Please check the image owner's rights and applicable usage terms.</p>
     </section>
     <section aria-labelledby="web">
@@ -59,8 +60,8 @@
     </section>
     <section aria-labelledby="files">
       <h2 id="files">5. Exporting, sharing and deleting</h2>
-      <p>When you choose text or Markdown export or sharing, the system save or share interface passes the previewed text to the destination you select. You can choose the body only or include selected fields. Reference photos, drafts and trash are excluded.</p>
-      <p>A local JSON backup includes the complete notebook, including cover images, reference photos, drafts and trash. Exported files and shared content are then managed by the chosen destination service or recipient.</p>
+      <p>When you choose text or Markdown export or sharing, the system save or share interface passes the previewed text to the destination you select. You can choose the body only or include selected fields. Text files do not contain photos. Drafts and items in the trash are excluded from exports and sharing.</p>
+      <p>A local JSON backup includes the complete notebook, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash. Exported files and shared content are then managed by the chosen destination service or recipient.</p>
       <p>Notes can be restored or permanently deleted from the app's trash. Removing the app deletes its local app data, including data retained before restoration. iCloud data and exported files require separate management; removing the app does not delete saved iCloud backups.</p>
     </section>
     <section aria-labelledby="site">
@@ -78,7 +79,7 @@
   </main>
   <footer>
     <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Guide & support</a><a href="privacy.html">Privacy policy</a></nav>
-    <p>Developer: YUTA NIGORIKAWA · Updated November 17, 2026</p>
+    <p>Developer: YUTA NIGORIKAWA · Updated December 12, 2026</p>
     <p>Not affiliated with any author, broadcaster, production company or streaming service. All works and trademarks belong to their respective owners.</p>
     <a class="studio-return" href="../../index.html"><span class="studio-return-icon" aria-hidden="true"></span><span>25ri App Studio</span><span class="studio-return-label">All apps</span></a>
   </footer>

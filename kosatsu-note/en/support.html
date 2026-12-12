@@ -23,7 +23,7 @@
   <main id="main">
 <h1>Guide & support</h1>
     <p class="lead">Theory Notes is a notebook for the things you notice in stories and themes. It runs on iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Mac with macOS 26 or later. Notes are saved on each device. To continue writing on another device, turn on iCloud Sync on each one.</p>
-    <p class="updated">For iPhone, iPad, and Mac · Updated December 8, 2026. Version-specific instructions apply to the versions indicated.</p>
+    <p class="updated">For iPhone, iPad, and Mac · Updated December 12, 2026. Version-specific instructions apply to the versions indicated.</p>
     <nav class="contents" aria-label="On this page"><ul>
       <li><a href="#language">Language and guided practice</a></li><li><a href="#basics">Write and review notes</a></li><li><a href="#watch-status">Watch status</a></li><li><a href="#mac">Write and search on Mac</a></li><li><a href="#search">Search</a></li><li><a href="#review-through">Review So Far</a></li><li><a href="#connections">Connections and the map</a></li><li><a href="#ai">AI suggestions</a></li><li><a href="#import">Import text</a></li><li><a href="#quick-and-ranges">Quick Memo and ranges</a></li><li><a href="#photos">Reference photos</a></li><li><a href="#sharing">Export and share</a></li><li><a href="#backup">Sync, backup and restore</a></li><li><a href="#faq">Troubleshooting</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
@@ -97,6 +97,7 @@
     <section aria-labelledby="connections">
       <h2 id="connections">Connections and the map</h2>
       <p>In 1.20.0, choose Link Notes in a note’s details and select one other note. Use Link as Related to save right away, or Choose Relationship to set a specific kind. You can still choose several notes and set each relationship separately.</p>
+      <p>On iPhone and iPad with version 1.23.2, choose Browse list from Link notes, then tap View note on a search result to read it. Tap Select this note to return to the list, choose a relationship and save. Close the map and scroll to Connections in the original note to open the linked note.</p>
       <p>In 1.20.0, use Find Memos while browsing the map to jump to a note, including one without connections. Choose Show as List to navigate using text rows. From a line’s details, choose Open This Memo on either note, then go back to the same relationship. If you remove a connection, choose Undo to restore it.</p>
       <p>On iPhone and iPad with version 1.18.1 or later, touch and hold a note in the list and choose View on map to open the map centered on that note. Choose Link notes from the same menu to select another note directly.</p>
       <ol>
@@ -125,6 +126,8 @@
       </ol>
       <p>In Settings → Note Input Settings, Automatically Search for AI Connections controls whether the app looks for suggestions as you write or save a new note. With the Simple input style and automatic search off, you can start by typing the note body.</p>
       <p>To run a search yourself, enter the note text and open Details → Find AI suggestions for this note. This runs one search with the current text, both for a new note and while editing a saved note. Progress and suggestions appear at the top of the editor.</p>
+      <p>In version 1.22.1 or later, AI can use character names, saved aliases, previous note titles, tags and supplements as clues. If you rename a note from “The Guide” to a character’s real name, the app can still compare it with earlier notes that use the previous name. When a viewing range is set, AI uses aliases and supplements visible within that range.</p>
+      <p>Previous titles overwritten before the update cannot be recovered. If you remember the earlier name, you can edit the character and add it as an alias.</p>
       <p>AI compares beginning excerpts of long notes. This differs from full-text search and may miss connections. If AI is unavailable, fails or finds nothing, search and link notes manually.</p>
     </section>
     <section aria-labelledby="import">
@@ -141,11 +144,13 @@
     </section>
     <section aria-labelledby="quick-and-ranges">
       <h2 id="quick-and-ranges">Quick Memo and ranges</h2>
-      <p>These steps apply to version 1.22.0. Update the devices you sync to 1.22.0 or later to use the new sync items.</p>
-      <p>Use Write a Quick Memo in Library or the Quick Memo shortcut to capture text before choosing a work or episode. Open the Quick Memo inbox later to select a recent destination or file multiple items together. Unfiled memos can travel between devices when iCloud sync is enabled.</p>
+      <p>To sync unfiled Quick Memos and ranges, update each device to version 1.22.0 or later.</p>
+      <p>Use Write a Quick Memo in Library or the Quick Memo shortcut to capture text before choosing a work or episode. Open Organize Quick Memos later to select a recent destination or file multiple items together. Unfiled memos can travel between devices when iCloud sync is enabled.</p>
       <p>Set a viewing range for a series or anime, or a reading range for a book or manga. Search, the connection map, reviews and exports use that range. If an open episode falls outside it, return to notes in range or change the range settings.</p>
       <p>In a work, resume the last note you read or return to a draft. To move a saved note, use the Note Actions menu. Select Undo immediately after moving a note to Trash to restore it.</p>
       <p>While writing within a range, you can resume an existing draft or start a separate note while keeping that draft. For books with a page limit, enter the actual page within that range.</p>
+      <p>On iPhone and iPad with version 1.23.3 or later, tap Save progress and close to pause while editing a Quick Memo. In Organize Quick Memos, open items marked Resume Editing one at a time. Review your edits and save each memo.</p>
+      <p>If a draft links to a note beyond your viewing or reading range, extend the range to include that episode or page before resuming the draft.</p>
     </section>
     <section aria-labelledby="photos">
       <h2 id="photos">Reference photos</h2>
@@ -170,11 +175,15 @@
       <h2 id="backup">Sync, backup and restore</h2>
       <div class="notice"><p><strong>iCloud sync and automatic backup are separate features. Both are off by default.</strong> Your notebook is stored locally. Enable each feature explicitly in Settings if you want to use it.</p></div>
       <h3>Sync between devices</h3>
+      <p>On iPhone and iPad with version 1.22.2 or later, go to Settings → iCloud Sync to check the sync status. Connection errors and conflicts appear briefly at the top of the screen. Open iCloud Sync to review conflicting records and choose what to keep.</p>
+      <p>On iPhone and iPad with version 1.22.1, tap the sync banner at the bottom to open its details. You can switch tabs while it is visible.</p>
       <p>Sign in to the same Apple Account on each iPhone, iPad or Mac you want to use. In Theory Notes on each device, open Settings → iCloud Sync and turn it on. On Mac, Settings is at the bottom of the sidebar. Sync includes notes, reference photos, drafts and trash. Incoming changes wait until you close the editor. Turning sync off keeps the data already saved.</p>
       <p>If sync reports a conflict, look under Differences by work on the same screen. Each work shows how many records exist only on this device, only in iCloud, or on both with different content. Expand a work to compare the changed passages, character names, tags or playback times. For supplements, you can compare the text and its source. A timestamp difference alone does not cause a conflict. Photo changes show the photo count on each side.</p>
       <p>For records changed on both sides, expand Differences by Work and choose which version to keep for each conflicting record. If the entries change during review, check the updated comparison. Both sides are retained on this device before applying a conflict resolution.</p>
-      <p>In 1.22.0, select Review Sync Conflicts in the banner at the bottom of the app to open the affected records and choose what to keep.</p>
+      <p>On iPhone and iPad with versions 1.22.0–1.22.1, and on Mac with version 1.22.0 or later, select Review Sync Conflicts in the banner at the bottom to open the affected records.</p>
+      <p>On iPhone and iPad with version 1.23.3 or later, you can also compare character aliases, previous titles and the episode or page where a supplement appears.</p>
       <h3>Automatic backup</h3>
+      <p>On iPhone and iPad with version 1.23.3 or later, automatic backup turns off if the app detects an Apple Account change. To resume, check which account you’re signed in to, then go to Settings → Backup → iCloud and turn Automatic Backup back on. If it was already on when you updated, the app uses the first account it can identify after the update as the reference.</p>
       <p>Open Settings → Backup → iCloud. Enabling automatic backup stores complete snapshots, including works, episodes, notes, connections, classifications, cover images, reference photos, drafts and trash, in your private app-specific iCloud storage. It requires iCloud Drive, a network connection and sufficient iCloud space.</p>
       <p>A new generation is created only when content changes. An unreadable backup in the list does not cause the app to keep saving copies of the same content. The app keeps this installation's latest five generations and the last generation for each of the latest seven days with a backup. Older generations are cleaned up after a new upload is confirmed. Legacy-format backups and backups from other installations are not automatically cleaned up.</p>
       <p>Check the status and last confirmed upload time. Pending, uploading or failed does not mean the latest content is safely in iCloud. Confirm completion before removing the app. Backup snapshots do not merge edits between devices.</p>
@@ -182,14 +191,14 @@
       <ol>
         <li>For iCloud, sign in with the same Apple Account on the device you’re restoring to and enable iCloud Drive. For a file, have your backup ready.</li>
         <li>If the Library is empty in 1.20.0, choose Restore from Backup and select iCloud or a file. In 1.19.0, use Restore from iCloud Backup, or open Settings → Backup to restore a file. For an existing library, choose your backup source in Settings → Backup.</li>
-        <li>Check the date and record counts, then tap Review Backup Contents for the backup you want. Choose Replace All Data and confirm. <strong>Restoring replaces the entire current notebook.</strong> You can export the previous notebook from Settings → Backup → Local.</li>
+        <li>Check the date and record counts, then tap Review Backup Contents for the backup you want. Choose Replace All Data and confirm. <strong>Restoring replaces the entire current notebook.</strong> You can export the previous notebook from Settings → Backup → File.</li>
       </ol>
       <p>Only a completed backup can be used after reinstalling. Local-only data and pending uploads are not guaranteed to be recoverable. Empty initial data does not automatically overwrite an existing iCloud backup.</p>
       <h3>Stop or delete automatic backups</h3>
       <p>Turning automatic backup off stops future automatic uploads and keeps existing backups. To remove one, select it in the app and confirm the action to stop automatic backup and delete it. Notes on the device and other backups remain.</p>
       <h3>Local backups</h3>
-      <p>Use Settings → Backup → Local to save a complete JSON backup, including cover images, reference photos, drafts and trash. Select a local backup file to review and restore it. Restoring replaces all current data.</p>
-      <p>Before restoring, review which records the backup brings back and which current records will be removed. To retrieve the notebook from just before the last restore, choose Export Backup from Before Last Restore on the Local screen.</p>
+      <p>Use Settings → Backup → File to save a complete JSON backup, including cover images, reference photos, drafts and trash. Select a local backup file to review and restore it. Restoring replaces all current data.</p>
+      <p>Before restoring, review which records the backup brings back and which current records will be removed. To retrieve the notebook from just before the last restore, choose Export Backup from Before Last Restore under Settings → Backup → File.</p>
       <p>In 1.22.0, an empty Library offers both iCloud Sync and backup restore. The restore preview compares changes to existing records, including photo and connection changes. If sync is on, choose whether to restore on this device and turn off sync on it or apply the restored notebook across synced devices. Text waiting to be imported is included in backup and sync.</p>
     </section>
     <section aria-labelledby="faq">
@@ -212,7 +221,7 @@
   </main>
   <footer>
     <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Guide & support</a><a href="privacy.html">Privacy policy</a></nav>
-    <p>Developer: YUTA NIGORIKAWA · Updated November 23, 2026</p>
+    <p>Developer: YUTA NIGORIKAWA · Updated December 12, 2026</p>
     <p>Not affiliated with any author, broadcaster, production company or streaming service. All works and trademarks belong to their respective owners.</p>
     <a class="studio-return" href="../../index.html"><span class="studio-return-icon" aria-hidden="true"></span><span>25ri App Studio</span><span class="studio-return-label">All apps</span></a>
   </footer>

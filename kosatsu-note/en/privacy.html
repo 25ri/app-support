@@ -23,7 +23,7 @@
   <main id="main">
 <h1>Privacy policy</h1>
     <p class="updated">Last updated: December 12, 2026</p>
-    <p>This policy describes information handling in Theory Notes (考察ノート), an iPhone and iPad app provided by YUTA NIGORIKAWA, and on this support website.</p>
+    <p>This policy describes information handling in Theory Notes (考察ノート), an app for iPhone, iPad and Mac provided by YUTA NIGORIKAWA, and on this support website.</p>
     <section aria-labelledby="local">
       <h2 id="local">1. Information stored on your device</h2>
       <p>The app stores work and theme names, episodes, note text, titles, timestamps or page numbers, classifications, people, tags, connections, viewing or reading status, cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash on your device to support writing, organization, search and restoration.</p>
@@ -32,28 +32,30 @@
     <section aria-labelledby="ai">
       <h2 id="ai">On-device AI and text import</h2>
       <p>AI connection suggestions and text splitting use Apple Intelligence on a supported device and run locally. Note bodies and titles used for comparison, and text you import, are not sent to the developer's server or an external AI service. Beginning excerpts are used when comparing long notes. Suggestions do not create connections until you review and save your choices.</p>
-      <p>When you start an import by sharing or pasting, the received plain text and unsaved candidates are kept on the device so you can resume. AI splitting preserves original wording and line breaks. You can review the text and destination before saving. Changing between Japanese and English does not translate your saved writing.</p>
+      <p>When you start an import by sharing or pasting, the received plain text and unsaved candidates are kept on the device so you can resume. AI splitting preserves original wording and line breaks. You can review the text and destination before saving.</p>
+      <p>Starting with Mac version 1.23.1, removing a pending import or unfiled Quick Memo also removes its unfinished edits from this Mac. Saved notes and the original text in the source app are kept. Changing between Japanese and English does not translate your saved writing.</p>
     </section>
     <section aria-labelledby="icloud">
       <h2 id="icloud">2. Optional iCloud backup and sync</h2>
       <p><strong>Automatic iCloud backup is off by default.</strong> When explicitly enabled, complete notebook snapshots, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash, are sent to private app-specific iCloud storage associated with your Apple Account.</p>
-      <p>Starting with version 1.23.3 on iPhone and iPad, the app stores a hash of the iCloud identity token on this device while automatic backup is on. It uses this value to check the backup destination. If automatic backup was already on when you updated, the first account the app can identify after the update becomes the reference. If the app detects an Apple Account change, automatic backup stops until you turn it on again.</p>
+      <p>Starting with version 1.23.1 on Mac and 1.23.3 on iPhone and iPad, the app stores a hash of the iCloud identity token on this device while automatic backup is on. It uses this value to check the backup destination. If automatic backup was already on when you updated, the first account the app can identify after the update becomes the reference. If the app detects an Apple Account change, automatic backup stops until you turn it on again.</p>
       <p>The notebook remains stored locally. Backup snapshots do not merge edits from different devices. The developer has no feature for viewing your private backups.</p>
       <p>Separately, when you explicitly enable iCloud sync on each device, the notebook, including images, drafts, trash, unfiled Quick Memos, text awaiting import, saved searches and viewing or reading ranges, is sent to your Apple Account's private CloudKit storage to merge changes between devices. Conflicts stop automatic overwriting. Both versions are retained locally before applying your chosen version. Turning sync off does not delete saved data.</p>
+      <p>Starting with version 1.23.1 on Mac, the app saves the CloudKit user identifier on your Mac as soon as it identifies the account during the first sync. It checks this identifier before syncing again. Even if the first sync was interrupted after this step, the app will not send the notebook to a different account.</p>
       <p>New backup generations are created only when content changes. The latest five generations from this installation, plus the last generation for each of the latest seven days with a backup, are kept. Older generations are cleaned up after a new upload is confirmed. Legacy-format backups and those from other installations are not automatically removed. You can review dates and counts before choosing a generation to restore.</p>
       <p>Backup and restore require iCloud Drive, a network connection and sufficient iCloud space. Restoring after reinstalling requires the same Apple Account and a completed backup. Pending or uploading changes are not guaranteed to be recoverable.</p>
-      <p>Empty initial data does not automatically overwrite an existing backup. Restoring replaces all current data and keeps the previous data locally. Stopping automatic backup keeps existing backups; removing the app also leaves completed iCloud backups.</p>
-      <p>To remove a backup, select it in the app and confirm the action to stop automatic backup and delete it. Local notes and other backups remain. Apple's information handling also applies; see <a href="https://www.apple.com/legal/privacy/en-ww/">Apple's Privacy Policy</a>.</p>
+      <p>Empty initial data does not automatically overwrite an existing backup. Restoring replaces all current data and keeps the previous data locally. Stopping automatic backup keeps existing backups.</p>
+      <p>To remove a backup, select it in the app and confirm the action to stop automatic backup and delete it. Local notes and other backups remain. For details about how Apple handles iCloud data, see <a href="https://www.apple.com/legal/privacy/en-ww/">Apple's Privacy Policy</a>.</p>
     </section>
     <section aria-labelledby="photos">
       <h2 id="photos">3. Reference photos</h2>
-      <p>Images you select, capture or paste are attached to notes in the app. Using the camera requires iOS permission. Images are resized as JPEGs while preserving readability. The app discards metadata such as location and capture time. The app does not write images to Photos.</p>
+      <p>The app attaches images you select or paste to your notes. On Mac, you can also select image files or drop images from Finder or Photos. Capturing a photo in the app is available only on iPhone and iPad and requires camera permission. Images are resized as JPEGs while preserving readability. The app discards metadata such as location and capture time. The app does not write images to Photos.</p>
       <p>Reference photos are included in local and iCloud backups and in iCloud sync when enabled. You can select photos to share on their own or with text. You choose the photos each time and select the destination in the system share sheet.</p>
       <p>Only when you choose Copy is a saved photo placed on this device's clipboard, with transfer through Universal Clipboard disabled. Once pasted, handling is governed by the destination app or service. Please check the image owner's rights and applicable usage terms.</p>
     </section>
     <section aria-labelledby="web">
       <h2 id="web">4. Official pages and cover images</h2>
-      <p>Opening an official site or character chart uses the standard in-app Safari browser and connects to that site and any external services it loads. Selecting a visible page area as a cover uses a temporary web view. Those sites may process IP addresses, browser information and cookies under their own policies.</p>
+      <p>Opening an official site or character chart connects your browser to that site and any external services it loads. Selecting a visible page area as a cover uses a temporary web view. Those sites may process IP addresses, browser information and cookies under their own policies.</p>
       <p>Apple's Link Presentation may retrieve a URL's shared image and metadata when you register an official URL. This also contacts the destination site. Your note text is not sent to the image source.</p>
       <p>Retrieved or selected cover images are stored on the device and used for normal lists. They are included in local backups and in iCloud backup or sync when enabled. Images are not automatically published to this support website.</p>
       <p>All works and images belong to their rights holders. Check permissions and site terms before using images. The app is not an official service of an author, broadcaster, production company or streaming provider.</p>
@@ -62,7 +64,7 @@
       <h2 id="files">5. Exporting, sharing and deleting</h2>
       <p>When you choose text or Markdown export or sharing, the system save or share interface passes the previewed text to the destination you select. You can choose the body only or include selected fields. Text files do not contain photos. Drafts and items in the trash are excluded from exports and sharing.</p>
       <p>A local JSON backup includes the complete notebook, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash. Exported files and shared content are then managed by the chosen destination service or recipient.</p>
-      <p>Notes can be restored or permanently deleted from the app's trash. Removing the app deletes its local app data, including data retained before restoration. iCloud data and exported files require separate management; removing the app does not delete saved iCloud backups.</p>
+      <p>Notes can be restored or permanently deleted from the app's trash. The app stores a copy of your previous notebook on the device before a restore. Removing the app leaves completed iCloud backups and files you exported elsewhere in place. You can delete those copies separately at their destinations.</p>
     </section>
     <section aria-labelledby="site">
       <h2 id="site">6. This support website</h2>

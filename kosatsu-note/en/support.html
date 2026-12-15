@@ -23,7 +23,7 @@
   <main id="main">
 <h1>Guide & support</h1>
     <p class="lead">Theory Notes is a notebook for the things you notice in stories and themes. It runs on iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Mac with macOS 26 or later. Notes are saved on each device. To continue writing on another device, turn on iCloud Sync on each one.</p>
-    <p class="updated">For iPhone, iPad, and Mac · Updated December 15, 2026. This guide includes instructions for versions 1.25.0 and 1.26.0. Available features depend on your installed version.</p>
+    <p class="updated">For iPhone, iPad and Mac · Updated December 16, 2026. Includes instructions for 1.27.0. Available features depend on your version.</p>
     <nav class="contents" aria-label="On this page"><ul>
       <li><a href="#language">Language and guided practice</a></li><li><a href="#basics">Write and review notes</a></li><li><a href="#watch-status">Watch status</a></li><li><a href="#mac">Write and search on Mac</a></li><li><a href="#search">Search</a></li><li><a href="#review-through">Review So Far</a></li><li><a href="#connections">Connections and the map</a></li><li><a href="#chat">AI Chat and web searches</a></li><li><a href="#ai">AI suggestions</a></li><li><a href="#import">Import text</a></li><li><a href="#quick-and-ranges">Quick Memo and ranges</a></li><li><a href="#references">Chart images, links and documents</a></li><li><a href="#photos">Reference photos</a></li><li><a href="#sharing">Export and share</a></li><li><a href="#backup">Sync, backup and restore</a></li><li><a href="#faq">Troubleshooting</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
@@ -170,13 +170,14 @@
       <p>If a draft links to a note beyond your viewing or reading range, extend the range to include that episode or page before resuming the draft.</p>
     </section>
     <section aria-labelledby="references">
-      <h2 id="references">Chart images, links and documents (1.26.0)</h2>
+      <h2 id="references">Chart images, links and documents (1.27.0)</h2>
       <h3>Keep character charts by season</h3>
       <p>Open a work and choose Work actions → Work information → Character chart images. Choose a season, then Add chart (+). Pick photos or image files, select Before the premiere or an episode and save. You can still keep a link to the character chart website.</p>
       <p>Each season can hold up to 20 images. Add a new image as the story develops to keep earlier versions in Chart history. Images added together share the same point in the story, title and notes. Choose the pencil next to an image to change these later. Setting a viewing range hides images beyond that range and images without a point in the story.</p>
       <h3>Add sources and documents to a main note</h3>
       <p>In the note editor, choose Details → Add link. Each note can have up to 20 links. “Save link only” stores the address without contacting the site. “Add and check for a document” contacts the site and attaches a copy when a supported document is available for direct download. For ordinary web pages, sign-in pages or files over the limit, only the link is saved. <a href="privacy.html#web">Learn about requests to websites.</a></p>
-      <p>To attach a copy from your device, choose Details → Add files. Supported files include PDF, Word, Excel, PowerPoint, iWork, OpenDocument, plain text, CSV, Markdown, EPUB, BibTeX and RIS. Each note can hold <strong>up to 10 files, 20 MB per file and 25 MB in total</strong>, including documents saved from links. You can remove links and files separately.</p>
+      <p>To attach a copy from your device, choose Details → Add files. Supported files include PDF, Word, Excel, PowerPoint, iWork, OpenDocument, plain text, CSV, Markdown, EPUB, BibTeX and RIS. Each note can hold <strong>up to 10 files, up to 100 MB each in 1.27.0</strong>, including documents saved from links. You can remove links and files separately.</p>
+      <p>Open Settings → Data → Attachment Storage for a breakdown by work, including drafts and Trash. New charts are stored at up to 4,096 pixels on the longer side and 3 MB each. The gallery shows thumbnails. Open a chart to see the saved image. Existing images keep their original stored resolution.</p>
       <p>Select a file name to open a PDF in the app, zoom in or move between pages. Other documents can be previewed if your device supports them in Quick Look. If there is no preview, choose Save to Files and open the copy in a compatible app. AI Chat does not automatically read chart images or the contents of attachments.</p>
     </section>
     <section aria-labelledby="photos">
@@ -201,7 +202,8 @@
     </section>
     <section aria-labelledby="backup">
       <h2 id="backup">Sync, backup and restore</h2>
-      <p>In 1.26.0, backups and iCloud sync include chart images, links and attached files. The 50 MB limit applies to the entire notebook. Encoded backup data may be larger than the original files combined. Use version 1.26.0 or later on every device that will use these materials.</p>
+      <p><strong>Before syncing, update every device to 1.27.0 or later.</strong> After the first sync in the new format, older versions pause syncing until updated. Notes stay on each device. Keep the app installed and avoid restoring an earlier backup while changes are pending. After updating, check sync status on both devices and resolve any conflicts. Backups and sync include chart images, links and documents. Version 1.27.0 removes the previous 50 MB limit for the notebook. In 1.26.0 the limits were 20 MB per document and 25 MB per note.</p>
+      <p>The initial transfer includes all attachments. Later transfers reuse unchanged parts. Use Wi-Fi and allow space on the device and in iCloud. An older app cannot read the new format. If a download is pending, allow it to finish, refresh the list and select the backup again. Keep the backup parts together.</p>
       <div class="notice"><p><strong>iCloud sync and automatic backup are separate features. Both are off by default.</strong> Your notebook is stored locally. Enable each feature explicitly in Settings if you want to use it.</p></div>
       <h3>Sync between devices</h3>
       <p>On iPhone and iPad with version 1.22.2 or later, go to Settings → iCloud Sync to check the sync status. Connection errors and conflicts appear briefly at the top of the screen. Open iCloud Sync to review conflicting records and choose what to keep.</p>
@@ -227,7 +229,7 @@
       <h3>Stop or delete automatic backups</h3>
       <p>Turning automatic backup off stops future automatic uploads and keeps existing backups. To remove one, select it in the app and confirm the action to stop automatic backup and delete it. Notes on the device and other backups remain.</p>
       <h3>Local backups</h3>
-      <p>Use Settings → Backup → File to save a complete JSON backup, including cover images, reference photos, drafts and trash. Select a local backup file to review and restore it. Restoring replaces all current data.</p>
+      <p>Use Settings → Backup → File to save a complete .dramanotes backup, including cover images, reference photos, drafts and trash. Older JSON backups can still be restored. Select a local backup file to review and restore it. Restoring replaces all current data.</p>
       <p>Before restoring, review which records the backup brings back and which current records will be removed. To retrieve the notebook from just before the last restore, choose Export Backup from Before Last Restore under Settings → Backup → File.</p>
       <p>In 1.22.0, an empty Library offers both iCloud Sync and backup restore. The restore preview compares changes to existing records, including photo and connection changes. If sync is on, choose whether to restore on this device and turn off sync on it or apply the restored notebook across synced devices. Text waiting to be imported is included in backup and sync.</p>
     </section>
@@ -251,7 +253,7 @@
   </main>
   <footer>
     <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Guide & support</a><a href="privacy.html">Privacy policy</a></nav>
-    <p>Developer: YUTA NIGORIKAWA · Updated December 15, 2026</p>
+    <p>Developer: YUTA NIGORIKAWA · Updated December 16, 2026</p>
     <p>Not affiliated with any author, broadcaster, production company or streaming service. All works and trademarks belong to their respective owners.</p>
     <a class="studio-return" href="../../index.html"><span class="studio-return-icon" aria-hidden="true"></span><span>25ri App Studio</span><span class="studio-return-label">All apps</span></a>
   </footer>

@@ -27,6 +27,7 @@
     <section aria-labelledby="local">
       <h2 id="local">1. Information stored on your device</h2>
       <p>The app stores work and theme names, episodes, note text, titles, timestamps or page numbers, classifications, people, tags, connections, viewing or reading status, cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash on your device to support writing, organization, search and restoration.</p>
+      <p>In 1.26.0, the app also stores compressed copies of character chart images, their season and episode details, links added to notes, file names and copies of attached documents on your device. Documents may contain metadata such as author names. AI Chat does not automatically read chart images or the contents of attachments.</p>
       <p>The app has no separate account registration, advertising or analytics/tracking SDKs. The developer does not operate a server that receives notebooks and does not automatically receive your note text, photos or backups.</p>
     </section>
     <section aria-labelledby="chat">
@@ -43,6 +44,7 @@
     </section>
     <section aria-labelledby="icloud">
       <h2 id="icloud">2. Optional iCloud backup and sync</h2>
+      <p>In 1.26.0, local backup files include chart images, note URLs, file names and attached documents. Enabling iCloud backup or sync also sends this information to your iCloud account.</p>
       <p><strong>Automatic iCloud backup is off by default.</strong> When explicitly enabled, complete notebook snapshots, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash, are sent to private app-specific iCloud storage associated with your Apple Account.</p>
       <p>Starting with version 1.23.1 on Mac and 1.23.3 on iPhone and iPad, the app stores a hash of the iCloud identity token on this device while automatic backup is on. It uses this value to check the backup destination. If automatic backup was already on when you updated, the first account the app can identify after the update becomes the reference. If the app detects an Apple Account change, automatic backup stops until you turn it on again.</p>
       <p>The notebook remains stored locally. Backup snapshots do not merge edits from different devices. The developer has no feature for viewing your private backups.</p>
@@ -60,14 +62,16 @@
       <p>Only when you choose Copy is a saved photo placed on this device's clipboard, with transfer through Universal Clipboard disabled. Once pasted, handling is governed by the destination app or service. Please check the image owner's rights and applicable usage terms.</p>
     </section>
     <section aria-labelledby="web">
-      <h2 id="web">4. Official pages and cover images</h2>
-      <p>Opening an official site or character chart connects your browser to that site and any external services it loads. Selecting a visible page area as a cover uses a temporary web view. Those sites may process IP addresses, browser information and cookies under their own policies.</p>
+      <h2 id="web">4. Website requests and cover images</h2>
+      <p>Opening an official site, a chart URL or a link in a main or additional note connects your browser to that site and any external services it loads. Selecting a visible page area as a cover uses a temporary web view. Those sites may process IP addresses, browser information and cookies under their own policies.</p>
+      <p>When adding a link in 1.26.0, “Save link only” does not contact the site. “Add and check for a document” contacts the site, follows redirects and downloads a supported document if available. Each site receives your IP address and details of the requested URL, including any query parameters. This check does not use browser cookies or saved login credentials. It does not send note text or existing attachments.</p>
       <p>Apple's Link Presentation may retrieve a URL's shared image and metadata when you register an official URL. This also contacts the destination site. Your note text is not sent to the image source.</p>
       <p>Retrieved or selected cover images are stored on the device and used for normal lists. They are included in local backups and in iCloud backup or sync when enabled. Images are not automatically published to this support website.</p>
       <p>All works and images belong to their rights holders. Check permissions and site terms before using images. The app is not an official service of an author, broadcaster, production company or streaming provider.</p>
     </section>
     <section aria-labelledby="files">
       <h2 id="files">5. Exporting, sharing and deleting</h2>
+      <p>In 1.26.0, the app displays attached PDFs directly and uses temporary files and the system’s Quick Look for other document previews. Save to Files creates a copy at the destination you select. Removing an attachment from a note leaves the original and any exported copies in place.</p>
       <p>When you choose text or Markdown export or sharing, the system save or share interface passes the previewed text to the destination you select. You can choose the body only or include selected fields. Text files do not contain photos. Drafts and items in the trash are excluded from exports and sharing.</p>
       <p>A local JSON backup includes the complete notebook, including cover images, reference photos, drafts, unfiled Quick Memos, text awaiting import and items in the trash. Exported files and shared content are then managed by the chosen destination service or recipient.</p>
       <p>Notes can be restored or permanently deleted from the app's trash. The app stores a copy of your previous notebook on the device before a restore. Removing the app leaves completed iCloud backups and files you exported elsewhere in place. You can delete those copies separately at their destinations.</p>

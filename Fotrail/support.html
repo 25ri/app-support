@@ -97,7 +97,7 @@
         </details>
         <details>
           <summary>位置情報の変更を取り消せますか？</summary>
-          <p>写真アプリの写真は「処理結果」で「写真アプリの変更を元に戻す」を選び、確認画面で「記録してある変更前の位置へ戻す」をタップします。元の位置情報がない写真は「位置情報なし」に戻ります。</p>
+          <p>写真アプリの写真は「処理結果」で「写真アプリの変更を元に戻す」を選び、確認画面で「元に戻す」（2.5.2以前は「記録してある変更前の位置へ戻す」）をタップします。元の位置情報がない写真は「位置情報なし」に戻ります。</p>
           <p>2.5.2以降では、履歴から記録を削除すると、その記録の照合結果と取り消し用の情報も削除されます。写真アプリの位置情報は自動で元に戻りません。<strong>取り消しは記録を削除する前に行ってください。</strong></p>
         </details>
         <details><summary>元の画像ファイルをそのままにして位置情報を保存できますか？</summary><p>ファイルから選んだ写真は、位置情報付きの複製または新しいXMPで保存します。XMPは、撮影場所を元画像とは別に保存する小さなファイルです。RAWではこの方式を使います。</p></details>
@@ -106,7 +106,12 @@
         <details><summary>撮影時刻と位置が一致しません</summary><p>写真のタイムゾーン、カメラ時計のずれ、記録範囲、一時停止やGPS欠落区間をご確認ください。候補地点は撮影時刻とGPSログに基づく目安で、厳密な撮影地点を保証するものではありません。</p></details>
         <details><summary>Live Photosはどのように共有されますか？</summary><p>原本を含む形式では静止画とペア動画を保持します。ルートカードやHTMLアルバムでは表示用の派生画像を使用します。不完全なLive Photoは静止画へ黙って変換せず、対象外として案内します。</p></details>
         <details><summary>4つの共有形式の違いは？</summary><p>ルートカードは最大6枚の写真を載せた画像、GPX＋原本ZIPは経路と原本をまとめたファイル、個別項目は共有先へ原本等を個別に渡す形式、オフラインHTMLアルバムはブラウザでルートと写真を閲覧する形式です。原本を含む形式では解像度とメタデータを保持します。</p></details>
-        <details><summary>記録データや添付写真を削除するには？</summary><p>履歴から記録を削除すると、端末内のGPSログ、GPX、メモ、参考写真、添付写真が削除されます。2.5.2以降では、写真の位置情報の変更履歴も削除されます。iCloud Drive上の対応GPXも同時に削除するか選べます。写真アプリへ追加・更新した項目、「ファイル」に作成したコピーやXMP、共有済みのファイルは各保存先に残ります。</p></details>
+        <details>
+          <summary>記録データや添付写真を削除するには？</summary>
+          <p>「履歴」で記録を左にスワイプして「削除」を選ぶか、記録の詳細でごみ箱をタップします。2.5.3以降では、ごみ箱は詳細画面の右上にあります。「記録を削除」画面で記録名と開始日時を確認できます。すべての項目が見えないときは上にスクロールしてください。</p>
+          <p>「端末内だけ削除」を選ぶと、端末内のGPSログ、GPX、メモ、参考写真、添付写真が削除されます。「端末とiCloud Driveから削除」を選ぶと、Fotrailがその記録からiCloud Driveに保存したファイルも削除されます。削除せずに戻るには左上の×をタップします。</p>
+          <p>2.5.2以降では、写真の位置情報の変更履歴も削除されます。位置情報を元に戻すには、記録を削除する前に取り消してください。写真アプリへ追加・更新した項目、「ファイル」に作成したコピーやXMP、共有済みのファイルは各保存先に残ります。</p>
+        </details>
         <details>
           <summary>トリミング前の経路もバックアップできますか？</summary>
           <p>2.5.2以降では、トリミングした記録でも、元のGPSログと撮影メモを選択範囲の設定と一緒に保存できます。完了した記録の詳細で「完全バックアップを作成」→「完全バックアップを共有」を選び、保存先を指定します。</p>
@@ -115,7 +120,12 @@
         <details lang="en">
           <summary>How do I resume photo tagging or undo location changes? (2.5.2 or later)</summary>
           <p>Open the same recording in History and tap <span lang="ja">「写真へ位置情報を追加」</span>. If you see an unfinished task, reselect just the photos you want to work on. You can resume the rest later. Check your selections before writing, or tap <span lang="ja">「失敗・未完了の項目を再試行」</span> on the results screen to retry failed and pending items. Fotrail never reapplies photo locations automatically.</p>
-          <p>To restore the previous locations in Photos, tap <span lang="ja">「写真アプリの変更を元に戻す」</span> on the results screen and confirm. <strong>Undo changes before deleting the recording.</strong> Deleting it removes the matching and undo history. Locations in Photos stay as they are, and copies and XMP files in Files remain in place. A full backup cannot restore the undo history.</p>
+          <p>To restore the previous locations in Photos, tap <span lang="ja">「写真アプリの変更を元に戻す」</span> on the results screen. In version 2.5.3 or later, tap <span lang="ja">「元に戻す」</span> to confirm. <strong>Undo changes before deleting the recording.</strong> Deleting it removes the matching and undo history. Locations in Photos stay as they are, and copies and XMP files in Files remain in place. A full backup cannot restore the undo history.</p>
+        </details>
+        <details lang="en">
+          <summary>How do I delete a recording? (2.5.3 or later)</summary>
+          <p>Swipe left on a recording in History and choose Delete, or tap the trash icon in the upper right of the recording details. Check the name and start time. Scroll up if needed to see both options. To cancel, tap the × in the upper left.</p>
+          <p>Choose <span lang="ja">「端末内だけ削除」</span> to delete the log, GPX, notes and attached photos from this device. Choose <span lang="ja">「端末とiCloud Driveから削除」</span> to also remove the files Fotrail saved to iCloud Drive for this recording. Both options remove the location change history. Photos in your library and exported copies stay as they are.</p>
         </details>
         <details lang="en">
           <summary>How do I share a trimmed route or back up the entire recording? (2.5.2 or later)</summary>

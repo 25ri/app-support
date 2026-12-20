@@ -7,6 +7,10 @@
 <h1>nuan サポート</h1>
 <p>ここでは、写真の起動時プレビュー、クラシックレンズと絞りの選び方、プリセットの調整、ロック画面で撮った写真や動画の取り込みを案内します。アプリ内でも「設定」→「ヘルプ」→「操作ガイド」から使い方を確認できます。</p>
 <p>nuanは、RAW・HEIF・JPEG写真や動画を撮影し、好きな色と質感に仕上げるiPhone向けカメラ・編集アプリです。iOS 26以降に対応します。買い切りで、RAW現像を含むすべての機能を利用できます。サブスクリプション・アプリ内課金はありません。</p>
+<h2 id="nuan-3100">RAWや動画をiCloudバックアップから外すには（3.10.0以降）</h2>
+<p>nuanの「設定」→「保存・共有」→「バックアップと復元」で、<strong>「ライブラリを含める」</strong>をオフにし、「除外する」をタップします。初期設定はオンです。</p>
+<p>RAWを含む写真・動画の原本、編集情報、自作プリセットがまとめて対象になります。保存済みの項目にも、これから追加する項目にも適用されます。オフにしても、このiPhoneのデータは消えません。</p>
+<p>この設定はパソコンへの端末バックアップにも適用されます。iCloudバックアップの実行はiPhone側の設定に従います。iCloud写真の同期には影響しません。機種変更や紛失に備えて、オフのときも<a href="#backup-file-ja">「バックアップを作成」</a>で別の場所に保存できます。</p>
 <h2 id="nuan-391">nuan 3.9.1の録画時間表示</h2>
 <p>「写真」への保存待ちがあっても、画面上部の赤いタイマーで録画時間を1行で確認できます。保存待ちの操作は「…」から開けます。音声をオフにしたときは「録画設定」に斜線付きのマイクが表示されます。</p>
 <p>録画中は仕上がりの調整ボタンと、ロック画面の「解除して撮影」が一時的に隠れます。録画を止めるとボタンが戻り、原本の保存が終わるとアプリに切り替えられます。</p>
@@ -167,8 +171,8 @@
 <li>アプリ内で削除した項目は「最近削除した項目」から30日間復元できます。今回「nuan内だけ削除」を選んだ項目は、復元時もアプリ内だけに戻ります。「両方から削除」で写真ライブラリのコピーも削除した場合は、復元時の再保存がオンのときに限り、現在の編集内容で新しいコピーを保存します。</li>
 <li>アプリ内での完全削除は元に戻せません。完全削除と30日経過による整理では、写真ライブラリを変更しません。</li>
 </ul>
-<h2>バックアップと復元（1.13.0）</h2>
-<p>「設定」→「保存・共有」→「バックアップと復元」で、ギャラリーの原本・編集情報・自作プリセットを一つのnuanbackupパッケージにまとめ、「ファイル」へ保存できます。最近削除した項目、未完了の撮影、写真ライブラリのコピー、アプリの操作設定は含みません。</p>
+<h2 id="backup-file-ja">ファイルへの手動バックアップと復元</h2>
+<p>「設定」→「保存・共有」→「バックアップと復元」→「バックアップを作成」で、ギャラリーの原本・編集情報・自作プリセットを一つのnuanbackupパッケージにまとめ、「ファイル」へ保存できます。最近削除した項目、未完了の撮影、写真ライブラリのコピー、アプリの操作設定は含みません。</p>
 <p>復元では内容を検証してから追加し、通常は同じIDの項目をスキップします。同名または同じIDの自作プリセットも置き換えません。写真ライブラリへの自動保存・削除は行いません。新しく作成するバックアップには、この端末の写真ライブラリの識別子や書き出しの状態は含みません。バックアップには原本の位置情報も含まれるため、保管先や共有相手をご確認ください。</p>
 <p>ロック画面で撮った動画を別のiPhoneへ移すときは、元のiPhoneで動画の「情報」を開いてください。音声が「到着待ち」の間は取り込みが終わるまで待ち、動画と、別に回収された区間があればその区間も再生してからバックアップします。マイクをオフにして撮った動画は無音のまま移行できます。3.5.0以降では音声の到着を待っている動画はバックアップの対象外です。旧版のバックアップから「到着待ち」の動画をすでに復元した場合は、元のiPhoneで完成版のバックアップを作り、移行先でも同じバージョン以降のnuanを開き、そのバックアップをもう一度復元してください。同じ撮影の完成版があれば、移行先の編集とお気に入りを残したまま動画を更新します。「最近削除した項目」は更新対象外です。</p>
 <h2>ギャラリー検索と書き出し設定</h2>
@@ -196,6 +200,10 @@
 <section id="english" lang="en"><h2>nuan Support</h2>
 <p>This page covers the camera preview at launch, classic lenses and aperture settings, preset adjustments, and importing photos and videos from the Lock Screen camera. You can also find the in-app guides under Settings → Help → Guides.</p>
 <p>nuan is a RAW, HEIF and JPEG camera and photo/video editor for iPhone on iOS 26 or later. One purchase includes all features, including RAW development. There are no subscriptions or in-app purchases.</p>
+<h2 id="nuan-3100-en">How to exclude RAW photos and videos from iCloud Backup (3.10.0 or later)</h2>
+<p>In nuan, go to Settings → Save &amp; Share → Backup and Restore. Turn off <strong>Include Library</strong> and tap Exclude Library. The switch is on by default.</p>
+<p>One switch covers all photo and video originals (including RAW files), edits, and custom presets. It applies to existing items and anything you add later. Turning it off keeps your files on this iPhone.</p>
+<p>The switch also applies to device backups on a computer. Your iPhone settings control whether iCloud Backup runs. iCloud Photos sync is unaffected. Even with Include Library off, you can use <a href="#backup-file-en">Create Backup</a> to keep a separate copy in case you lose or replace your iPhone.</p>
 <h2 id="nuan-391-en">Recording time in nuan 3.9.1</h2>
 <p>The red timer at the top stays on one line even when an item is waiting to be saved to Photos. Tap the ellipsis to see the available save actions. A crossed-out microphone in Recording Settings indicates that audio is off.</p>
 <p>During recording, nuan hides the look adjustment button and the Lock Screen’s Unlock to Capture button. Both return when you stop recording. You can switch to the main app once the original has been saved.</p>
@@ -357,8 +365,8 @@
 <li>Items deleted in the app can be restored from Recently Deleted for 30 days. If you chose Delete from nuan Only for this deletion, restoring the item brings it back in nuan only. If Delete from Both also removed the copy in Photos, turning on saving on restore creates a new copy in Photos with the current edits.</li>
 <li>Permanent deletion in nuan cannot be undone. Permanent deletion and expiry after 30 days do not change Photos.</li>
 </ul>
-<h2>Backup and Restore (1.13.0)</h2>
-<p>Open Settings → Save &amp; Share → Backup and Restore to save gallery originals, edits and custom presets together as a nuanbackup package in Files. Recently Deleted, unfinished captures, copies in Photos and app control preferences are excluded.</p>
+<h2 id="backup-file-en">Manual backup and restore with a file</h2>
+<p>Go to Settings → Save &amp; Share → Backup and Restore and tap Create Backup to save gallery originals, edits and custom presets together as a nuanbackup package in Files. Recently Deleted, unfinished captures, copies in Photos and app control preferences are excluded.</p>
 <p>Restore checks the package before adding items. It normally skips items with an existing ID. It also skips custom presets with an existing ID or name. Restore does not automatically save to or delete from Photos. New backups omit device-specific Photos identifiers and export status. Backups preserve location metadata in originals; check where you store or share them.</p>
 <p>Before moving a Lock Screen recording to another iPhone, open Info on the original iPhone. If audio is pending, wait for the import to finish. Play the video and any separately recovered clip before making your backup. A video recorded with the microphone off can be transferred without audio. Starting with version 3.5.0, backups exclude videos that are still waiting for audio. If you already restored a video that is waiting for audio from an older backup, make a new backup on the original iPhone once the recording is complete. On the receiving iPhone, open the same or a later version of nuan and restore that backup again. If it contains the completed recording from the same capture, nuan updates the video and keeps your edits and favorite status. Items in Recently Deleted are skipped.</p>
 <h2>Gallery search and export settings</h2>

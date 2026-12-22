@@ -33,3 +33,32 @@
     --accent: #a7c4ff;
   }
 }
+
+h1, h2, .help-list dt {
+  text-wrap: balance;
+}
+
+.product-main {
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+
+#topics {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 4px 28px;
+}
+
+#topics a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: clamp(1.55rem, 7.7vw, 2rem); }
+  h2 { font-size: 1.35rem; }
+  .product-nav { gap: 8px 14px; }
+  #topics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; margin-top: 20px; }
+}

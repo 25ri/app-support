@@ -179,7 +179,7 @@
   <div class="nav-section">
     <div class="nav-heading">設定・その他</div>
     <a class="nav-link" href="#settings"><span class="icon">⚙️</span>各種設定</a>
-    <a class="nav-link" href="#theme"><span class="icon">🌓</span>テーマ（外観）</a>
+    <a class="nav-link" href="#theme"><span class="icon">🌓</span>外観とカラーテーマ</a>
     <a class="nav-link" href="#faq"><span class="icon">❓</span>よくある質問</a>
     <a class="nav-link" href="#changelog"><span class="icon">📝</span>更新履歴</a>
     <a class="nav-link" href="support.html"><span class="icon">💬</span>サポート</a>
@@ -204,7 +204,7 @@
         基本機能はオフラインで使え、必要な場合だけiCloud同期を有効にできます。
       </p>
       <div class="studio-store-action"><a class="studio-store-link" href="https://apps.apple.com/jp/app/id6759157626">App Storeで見る</a></div>
-      <p style="font-size:13px;color:var(--text2);">v3.10.3（ビルド517）対応。v3.10.5（ビルド518）の変更は配信後にご利用いただけます。配信状況はApp Storeでご確認ください。</p>
+      <p style="font-size:13px;color:var(--text2);">v3.10.3（ビルド517）対応。v3.10.5（ビルド520）の変更は配信後にご利用いただけます。配信状況はApp Storeでご確認ください。</p>
       <div class="tab-badges">
         <span class="tab-badge">👤 プロフィール</span>
         <span class="tab-badge">📊 統計</span>
@@ -280,7 +280,7 @@
         </div>
         <div class="card">
           <h4>🌓 ライト／ダーク両モード</h4>
-          <p>設定でテーマ（ダーク／ライト／システム）を選択可能。OSの外観設定にも追従。</p>
+          <p>ダーク・ライト・システムから外観を選べます。v3.10.5からは、外観を変えずにアクセントカラーを選ぶこともできます。</p>
         </div>
         <div class="card">
           <h4>🔐 プライバシー重視</h4>
@@ -614,7 +614,7 @@
       <h3 id="set-actions" style="scroll-margin-top:88px">セットを続けて入力する</h3>
       <p>同じ重量で回数だけ変えるときは、元の行の「複製」をタップします。入力中の重量も引き継ぎ、複製したセットの完了チェックは外れます。「新しい順」では元の行の上、「古い順」では下に入ります。</p>
       <p>毎回、回数を入れ直す場合は、プロフィール → 設定 → ワークアウト設定 →「セット複製時に回数を空にする」をオンにします。元の行の回数は残ります。</p>
-      <p><strong>v3.10.5から</strong>　追加・複製した行を短く強調します。テキスト入力モードで筋力種目の重量や回数を入力中にその行を複製すると、新しい行の回数を続けて入力できます。別のセットを削除しても、編集中の数値欄を維持します。</p>
+      <p><strong>v3.10.5から</strong>　追加・複製した行を短く強調します。完了状態は行の右端のチェックマークで確認できます。テキスト入力モードで筋力種目の重量や回数を入力中にその行を複製すると、新しい行の回数を続けて入力できます。別のセットを削除しても、編集中の数値欄を維持します。</p>
       <p>「削除して今後表示しない」を選ぶと、以降は同じ種類の削除確認を省略します。「削除の取り消し」がオンなら、削除直後に「元に戻す」をタップできます。未保存の種目はゴミ箱には入りません。</p>
       <h3>セット行のボタン</h3>
       <p>各セット行には、操作用のボタンが並びます（v2.6.0 でタイマーは種目ヘッダーへ移動）。</p>
@@ -1002,7 +1002,8 @@
       <h3>一般設定</h3>
       <table>
         <tr><th>項目</th><th>内容</th></tr>
-        <tr><td>テーマ <span class="badge-new">NEW</span></td><td>ダーク / ライト / システム の3択。詳細は「<a href="#theme" style="color:var(--accent)">テーマ</a>」参照</td></tr>
+        <tr><td>テーマ</td><td>ダーク / ライト / システム の3択。詳細は「<a href="#theme" style="color:var(--accent)">テーマ</a>」参照</td></tr>
+        <tr><td>カラーテーマ（v3.10.5から）</td><td><a href="#color-theme" style="color:var(--accent)">6色から選択</a>。セット入力の見本で色を確認できます。</td></tr>
         <tr><td>重量単位</td><td>キログラム（kg）またはポンド（lb）。入力・履歴・統計・グラフ・共有画像・ウィジェットへ連動</td></tr>
         <tr><td>スプラッシュスクリーン</td><td>起動時のスプラッシュ画面の表示/非表示</td></tr>
         <tr><td>触覚フィードバック</td><td>ボタン操作時の振動フィードバックのON/OFF（v2.6.0 から即時反映）</td></tr>
@@ -1024,19 +1025,23 @@
 
     <section id="theme">
       <div class="section-label">Settings</div>
-      <h2>🌓 テーマ（外観） <span class="badge-new">NEW</span></h2>
+      <h2>🌓 外観とカラーテーマ <span class="badge-new">NEW</span></h2>
       <div class="accent-line"></div>
 
-      <p>v2.6.0 から、アプリの外観モードを選択できるようになりました。これまでダーク固定だったところから、ライト／ダーク／システム追従の3択に。</p>
+      <p>「プロフィール」→「設定」→「一般」で、画面の明るさとアクセントカラーを別々に選べます。</p>
 
-      <h3>選択肢</h3>
+      <h3 id="color-theme" style="scroll-margin-top:88px">カラーテーマ（v3.10.5から）</h3>
+      <p>「カラーテーマ」を開き、ブルー、ミント、コーラル、ピンク、パープル、カッパーのいずれかをタップします。初期色はブルーです。選んだ色にチェックが付き、上部の「セット入力の例」で入力欄や完了チェックの色を確認できます。</p>
+      <p>選んだ色はこの端末に保存され、次に開いたときも引き継がれます。iPhoneとiPadで別々の色を選べます。記録の内容や集計は変わりません。</p>
+
+      <h3>テーマ（画面の明るさ）</h3>
       <div class="grid-2">
         <div class="card"><h4>🌑 ダーク</h4><p>従来のダークモード固定。黒基調のUIで、ジムの暗めの環境でも目に優しい。</p></div>
         <div class="card"><h4>☀️ ライト</h4><p>白基調のUI。明るい環境やライトモード好みの方向け。両モードで視認性が最適化されています。</p></div>
         <div class="card"><h4>📱 システム</h4><p>iOSのシステム設定（コントロールセンターやおやすみモード等）に追従。時間帯で自動切替したい方向け。</p></div>
       </div>
 
-      <p>設定方法：プロフィール → 設定 → 一般 → テーマ（セグメントピッカーで切替）</p>
+      <p>「システム」を選ぶと、端末の外観に合わせて明るさが変わります。選択したカラーテーマは維持されます。</p>
     </section>
 
     <section id="faq">
@@ -1104,7 +1109,11 @@
       <p>主要なバージョンの更新内容です。配信状況はApp Storeでご確認ください。3.0.0以降の番号は見直し後の番号を記載し、過去の配布時の番号を括弧内に併記しています。</p>
 
       <div class="changelog-entry" id="v3105">
-        <div class="ver-head"><span class="ver-num">v3.10.5</span><span class="ver-date">配信後に利用可能 · ビルド518</span></div>
+        <div class="ver-head"><span class="ver-num">v3.10.5</span><span class="ver-date">配信後に利用可能 · ビルド520</span></div>
+        <div class="change-group"><div class="group-label group-fix">表示と配色</div><ul>
+          <li><a href="#color-theme" style="color:var(--accent)">6色から選べるカラーテーマの追加</a></li>
+          <li>入力中の数値と休憩時間の強調、セット行の配色と統計グラフの見やすさの改善</li>
+        </ul></div>
         <div class="change-group"><div class="group-label group-fix">セット入力と休憩</div><ul>
           <li><a href="#set-actions" style="color:var(--accent)">追加・複製した行の強調と、複製後の回数入力の改善</a></li>
           <li>別のセットを削除したときの数値入力の継続と、<a href="#interval-timer" style="color:var(--accent)">ミニタイマーの操作性の改善</a></li>

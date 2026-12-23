@@ -23,7 +23,7 @@
   <main id="main">
 <h1>Guide & support</h1>
     <p class="lead">Theory Notes is a notebook for the things you notice in stories and themes. It runs on iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Mac with macOS 26 or later. Notes are saved on each device. To continue writing on another device, turn on iCloud Sync on each one.</p>
-    <p class="updated">For iPhone, iPad and Mac · Updated December 21, 2026. Includes instructions for 1.28.0. Available features depend on your version.</p>
+    <p class="updated">For iPhone, iPad and Mac · Updated December 23, 2026. Available features depend on your version. For 1.28.2, see <a href="#work-covers">covers and note headings</a>, <a href="#chat-progress">AI Chat progress and replies</a>, and <a href="#chat-source">saving sources</a>.</p>
     <nav class="contents" aria-label="On this page"><ul>
       <li><a href="#language">Language and guided practice</a></li><li><a href="#basics">Write and review notes</a></li><li><a href="#watch-status">Watch status</a></li><li><a href="#mac">Write and search on Mac</a></li><li><a href="#search">Search</a></li><li><a href="#review-through">Review So Far</a></li><li><a href="#connections">Connections and the map</a></li><li><a href="#chat">AI Chat and web searches</a></li><li><a href="#ai">AI suggestions</a></li><li><a href="#import">Import text</a></li><li><a href="#quick-and-ranges">Quick Memo and ranges</a></li><li><a href="#references">Chart images, links and documents</a></li><li><a href="#photos">Reference photos</a></li><li><a href="#sharing">Export and share</a></li><li><a href="#backup">Sync, backup and restore</a></li><li><a href="#faq">Troubleshooting</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
@@ -55,7 +55,10 @@
       <h3 id="watch-status">Change watch status from the list</h3>
       <p>Choose the progress button with a down arrow next to a work or an episode to change its watch or reading status. Open an episode title to read its notes or choose Write to add a note. To edit an episode, touch and hold its title or right-click it on Mac.</p>
       <p>Mark Watched Through This Episode follows the current order within the same season. Review which episodes will change before you confirm. Choose Undo immediately afterward to restore their previous statuses. If the app offers to show notes through the updated episode, select that action to change the viewing range for search and the map.</p>
-      <p>Resume Draft opens the unfinished note shown in the Library. Writing at the last destination starts a new note there. Open the list of drafts across works to pick another draft. Select the ellipsis on a note or saved search row to see its actions.</p>
+      <h3 id="work-covers">Covers and note headings (1.28.2)</h3>
+      <p>The Library and AI Chat show the same cover for each work. If there’s no artwork, you’ll see a book cover with the first character of the title. In the notes list, look above each heading for the note type and any playback time you recorded.</p>
+      <p>On iPhone and iPad, the button at the top of the Library shows where your next note will go. For a series, it shows the episode or No specific episode. For a movie, it shows Main feature. Episodes share the same artwork. If there’s no artwork or you use a large text size, the button uses the full width for text.</p>
+      <p>Choose Resume draft to open the unfinished note shown in the Library or Write in the last location to start a new note there. Open the list of drafts across works to pick another draft. Select the ellipsis on a note or saved search row to see its actions.</p>
       <h3>Cards and shortcuts on iPhone and iPad</h3>
       <p>In version 1.25.0, open Settings → List appearance. Choose Cards to separate entries or Classic list to see more at once. This applies to works, the episodes within a work, and notes.</p>
       <p>Touch and hold a note to preview it. To tag multiple notes, use Select to choose notes from the same work and then choose Add Tag. If the actions do not fit across the screen, open Bulk Actions.</p>
@@ -128,13 +131,22 @@
     <section aria-labelledby="chat">
       <h2 id="chat">AI Chat and web searches</h2>
       <p>Version 1.25.0 adds AI Chat on supported devices with Apple Intelligence enabled. Add a work, select it in AI Chat and ask a question such as “Who read the letter first in episode two?” Choose Summarize as Note to review your ideas and save a note.</p>
+      <p>Using character names helps AI Chat keep track of who did what. In version 1.28.0, replies use names or known roles to avoid guessing a character’s gender. Direct quotations retain their original wording.</p>
+      <p>In Settings → AI Chat → Reply tone, choose Friendly (the default), Polite, Calm, or Concise. The example changes as you choose. New replies use this tone across works on this device. Your chat history stays as it was.</p>
+      <h3 id="chat-progress">AI Chat progress and replies (1.28.2)</h3>
+      <p>After you send a question, look below your message for updates such as “Searching the web…”, “Reading web pages…” or “Writing a reply…”. To cancel, choose Stop on the same line.</p>
+      <p>The steps depend on your question and source settings. When the app compares your notes with articles, you’ll see “Comparing notes with sources…”. If you choose Chat only, the app skips web searches and note comparisons.</p>
+      <p>Your messages appear in bubbles on the right and AI replies on the left. When a reply arrives, the chat shows the start of your latest question, with the reply directly below it. Scroll down to read the rest of a long reply.</p>
       <h3>Choose what the chat can use</h3>
       <p>In Settings → AI Chat, choose Chat only, Chat and notes, or Notes and work details. The last option includes the synopsis and episode information. Watched episodes only also excludes notes without an episode for works with episodes.</p>
       <p>If you choose Search the web automatically, check the search range. Choose Suggest topics to explore your notes alongside public articles. Naming an episode or asking about another theory can trigger a further search. Results may contain spoilers. Check replies and sources before saving.</p>
       <h3>Compare articles with your notes and save a source (1.28.0)</h3>
+      <p>Each topic starts with one question from a note, even if the title is blank. If a note and an article share only one word, the note can appear on its own. Link notes directly if you want to discuss them together.</p>
+      <p>To compare a recorded answer with other perspectives, go to Settings → AI Chat, choose Search the web automatically and turn on Include answered questions and resolved clues. This option is off by default. Discussing a topic leaves its recorded status unchanged.</p>
+      <p>With an empty message field, choosing a topic sends it immediately. Your question appears in a bubble while you wait. Type a follow-up to stay on the same topic. To switch topics, open the top-right menu and select “Choose a different topic”.</p>
       <p>Choose a suggested topic or describe a scene. When several articles cover the same event, ask “Where do these accounts disagree with my note?” Follow up with “What else?” to explore another theory about the same topic.</p>
-      <h3 id="chat-source">Save a source from a reply (changes in 1.28.1)</h3>
-      <p>In 1.28.0, open the ellipsis menu next to the source to choose Add to Notes or Copy Link. Follow these steps once you update to 1.28.1.</p>
+      <h3 id="chat-source">Save a source from a reply (1.28.2)</h3>
+      <p>In 1.28.0, open the ellipsis menu next to the source to choose Add to Notes or Copy Link. In 1.28.2, follow these steps.</p>
       <ol>
         <li>Choose a work in the AI Chat tab on iPhone or iPad, or select AI Chat in the Mac sidebar and choose a work. Under a reply, expand Original note and source or Material shared with the AI.</li>
         <li>Tap or click Add to Notes below a linked source. The draft includes the excerpt and URL. Check the work and episode, then edit the text as needed.</li>
@@ -266,7 +278,7 @@
   </main>
   <footer>
     <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Guide & support</a><a href="privacy.html">Privacy policy</a></nav>
-    <p>Developer: YUTA NIGORIKAWA · Updated December 16, 2026</p>
+    <p>Developer: YUTA NIGORIKAWA · Updated December 23, 2026</p>
     <p>Not affiliated with any author, broadcaster, production company or streaming service. All works and trademarks belong to their respective owners.</p>
     <a class="studio-return" href="../../index.html"><span class="studio-return-icon" aria-hidden="true"></span><span>25ri App Studio</span><span class="studio-return-label">All apps</span></a>
   </footer>

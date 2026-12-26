@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FotrailのGPS記録、写真への位置情報追加、写真付きルート共有、iCloud Driveに関する使い方とよくある質問。">
+  <meta name="description" content="Fotrailのカラーテーマ、GPS記録、写真への位置情報追加、GPXの結合、ルート共有、iCloud Driveの使い方とよくある質問。">
   <title>サポート — Fotrail</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="../assets/studio-link.css">
@@ -25,12 +25,12 @@
       <div class="content-card faq">
         <h2 id="sample-walk">作例写真の撮影場所を探す</h2>
         <p>2.5.0では、履歴が空のときに「記録」タブの「サンプルで試す」を選べます。有楽町の散歩ルートで「写真へ位置情報を追加」をタップし、作例写真を選ぶと、撮影時刻の14:02にいた場所を地図で確認できます。</p>
-        <p>サンプルには位置情報や写真ライブラリの許可は不要です。自分の写真や記録履歴は変わりません。すぐに出発するときは「記録を開始」をタップしてください。案内を閉じた後も「設定」→「アプリ情報」→「使い方」→「サンプルで試す」から何度でも試せます。</p>
+        <p>サンプルには位置情報や写真ライブラリの許可は不要です。自分の写真や記録履歴は変わりません。すぐに出発するときは「記録を開始」をタップしてください。案内を閉じた後も「設定」→「バージョン・プライバシー」→「使い方」→「サンプルで試す」から何度でも試せます。</p>
         <p>2.5.1以降は、作例写真の選択画面と照合結果の「戻る」から、前の手順を見直せます。</p>
         <details lang="en">
           <summary>How to try the sample walk (version 2.5.0 or later)</summary>
           <p>With an empty recording history, open the Record tab and tap <span lang="ja">「サンプルで試す」</span>. On the map of the sample walk in Yurakucho, tap <span lang="ja">「写真へ位置情報を追加」</span>, then select the sample photo. A pin marks the spot on the route where the photo was taken at 14:02.</p>
-          <p>The sample needs no location or photo library permission and leaves your own photos and recording history untouched. To start your own walk, tap <span lang="ja">「記録を開始」</span> on the Record tab. To replay the sample, go to Settings → App Info → Usage Guide and tap <span lang="ja">「サンプルで試す」</span>.</p>
+          <p>The sample needs no location or photo library permission and leaves your own photos and recording history untouched. To start your own walk, tap <span lang="ja">「記録を開始」</span> on the Record tab. To replay the sample, go to Settings → <span lang="ja">「バージョン・プライバシー」</span> → <span lang="ja">「使い方」</span> and tap <span lang="ja">「サンプルで試す」</span>.</p>
           <p>In version 2.5.1 or later, tap <span lang="ja">「戻る」</span> (Back) from the photo selection screen or the match result to revisit the previous step.</p>
         </details>
       </div>
@@ -47,7 +47,7 @@
           <li><strong>安全な場所で終了する</strong> — 端末内へGPSログとGPXを保存します。</li>
           <li><strong>記録の詳細を開く</strong> — 終了直後は「記録の詳細」をタップします。次に開くときは「記録」タブの「前回の記録」、以前の記録は「履歴」タブから、ルートや撮影メモを確認してGPXを共有できます。</li>
         </ol>
-        <p>2.3.12では、完了画面の「履歴」を開いて記録を選んでください。GPXとバックアップの読み込みは履歴左上、GPXの結合は右上のメニューにあります。</p>
+        <p>GPXの結合やバックアップの読み込みは、「履歴」タブ左上の「ファイル操作」から行います。2.3.12をお使いの場合は、完了画面の「履歴」から記録を開きます。GPXの結合は履歴右上にあります。</p>
       </div>
       <div class="content-card">
         <h2>写真へ位置情報を追加する</h2>
@@ -55,7 +55,7 @@
           <li><strong>記録を選ぶ</strong> — 履歴で使いたい記録を開き、地図の下の「写真へ位置情報を追加」を選びます。読み込んだ外部GPXも使えます。</li>
           <li><strong>写真を選ぶ</strong> — 写真アプリまたはファイルから対象だけを選択します。</li>
           <li><strong>時刻を確認する</strong> — タイムゾーンとカメラ時計のずれを必要に応じて補正します。</li>
-          <li><strong>候補地点を確認する</strong> — 一致方法、信頼度、既存の位置情報を確認します。</li>
+          <li><strong>候補地点を確認する</strong> — 一致方法、信頼度、既存の位置情報を確認します。2.6.0以降は、標高がわからない地点でも緯度と経度だけを写真に追加できます。</li>
           <li><strong>出力を確認して実行する</strong> — 写真アプリから選んだ写真は位置情報を更新します。ファイルから選んだJPEG・HEICなどは位置情報付きの新しい画像かXMPを、RAWはXMPを作成します。</li>
         </ol>
       </div>
@@ -73,6 +73,16 @@
     <section class="section faq">
       <div class="section-head"><span class="section-label">よくある質問</span><h2>困ったときは</h2></div>
       <div class="content-card">
+        <details>
+          <summary>記録ボタンやタブの色を変えるには？（2.6.0以降）</summary>
+          <p>「設定」の「外観」にある「カラーテーマ」を開きます。ブルー、ミント、コーラル、ピンク、パープル、カッパーの6色から選べます。初期色はブルーです。</p>
+          <p>色をタップすると、上部の「記録の例」と下のタブにすぐ反映されます。記録開始ボタンや記録完了画面にも同じ配色が使われ、アプリを開き直しても選んだ色が残ります。</p>
+          <p>ライト・ダークの切り替えと、ダイナミックアイランドやロック画面の記録色は「外観」で個別に設定できます。地図の経路の色は変わりません。</p>
+        </details>
+        <details lang="en">
+          <summary>How do I change the app colors?</summary>
+          <p>In version 2.6.0 or later, open Settings and tap <span lang="ja">「カラーテーマ」</span> under Appearance. Choose Blue, Mint, Coral, Pink, Purple, or Copper. The example and tabs update immediately. Fotrail remembers your choice for the recording button and the recording summary. You can set Light or Dark Mode and the Live Activity color separately. The route colors on the map stay the same.</p>
+        </details>
         <details open><summary>「常に許可」は必要ですか？</summary><p>必要ありません。Fotrailは「このAppの使用中」の許可で、ユーザーが開始した記録中だけバックグラウンド位置情報セッションを維持します。記録を終了すると測位を停止します。</p></details>
         <details><summary>バックグラウンドで記録されません</summary><p>iOSの位置情報設定、低電力モード、Appのバックグラウンド更新、端末の再起動状態をご確認ください。FotrailをAppスイッチャーから強制終了した後は、iOSの制約により記録を継続できません。</p></details>
         <details><summary>誤って終了した記録の続きを取りたいときは？</summary><p>対象の記録の詳細で「記録を再開」を選び、確認画面で「再開」をタップします。停止中の時間と移動を除き、現在地から同じ記録に続きを追加します。別の記録が進行中の場合は先に終了してください。記録地点がない場合や、開始・終了の範囲を限定している場合は再開できません。</p></details>
@@ -87,22 +97,33 @@
           <p>2.5.2以降では、撮影メモ一覧も同じ範囲に絞られます。範囲内にメモがある場合は「追加の共有ファイル」→「共有ファイルを準備」から、閲覧用のHTMLまたは表計算用のCSVを選んでください。</p>
           <p><strong>完全バックアップには範囲外の経路やメモも含まれます。</strong>一部だけを渡したい場合は、共有前にファイルの種類をご確認ください。</p>
         </details>
-        <details><summary>iCloud Driveへ保存できません</summary><p>Apple Accountへのサインイン、iCloud Drive、空き容量、FotrailのiCloud権限をご確認ください。端末内のGPSログとGPXは残ります。設定のiCloud Drive画面で未完了の件数を確認し、「iCloud保存を再試行」を選びます。件数が「確認できません」と表示されたら「件数を再読み込み」を選んでください。記録ごとの結果は、履歴の詳細にある「iCloud保存状態」で確認できます。</p></details>
+        <details>
+          <summary>自動保存をオフにした後、履歴を編集するとどうなりますか？</summary>
+          <p>2.6.0以降では、「設定」→「自動保存」で「記録終了・GPX更新時に自動保存」をオフにすると、編集した内容は端末内のGPXにだけ反映されます。以前にiCloud Driveへ保存したコピーはそのまま残ります。</p>
+          <p>未完了の保存がある場合は、自動保存がオフでも「iCloud保存を再試行」を選べます。再試行で送るのは、保存を依頼した時点のGPXです。</p>
+        </details>
+        <details><summary>iCloud Driveへ保存できません</summary><p>Apple Accountへのサインイン、iCloud Drive、空き容量、FotrailのiCloud権限をご確認ください。端末内のGPSログとGPXは残ります。「設定」→「自動保存」を開き、「未完了のiCloud保存」の件数を確認してから、「iCloud保存を再試行」を選びます。件数が「確認できません」と表示されたら「件数を再読み込み」を選んでください。記録ごとの結果は、履歴の詳細にある「iCloud保存状態」で確認できます。</p></details>
         <details><summary>どの写真へアクセスしますか？</summary><p>写真へ位置情報を追加するとき、または撮影ルートへ写真を添付するときに、ユーザーが選んだ項目だけを処理します。写真ライブラリ全体を自動検索したり、未選択の写真を収集したりしません。</p></details>
         <details><summary>写真アプリの写真はどのように変更されますか？</summary><p>候補地点と既存の位置情報を確認して実行した場合だけ、選択した写真の位置情報を更新します。既存の位置情報がある写真は初期状態でスキップします。画像そのものを作り直す処理ではありません。</p></details>
         <details>
           <summary>写真への位置情報の追加が途中で止まったら？</summary>
           <p>2.5.2以降では、写真の一部だけを選んで再開できます。「履歴」で同じ記録を開き、「写真へ位置情報を追加」を選びます。「前回の未完了作業があります」と表示されたら、続きを処理したい写真だけを選び直してください。残りの未完了分は後から再開できます。</p>
-          <p>照合結果が表示されたら、位置情報を追加する写真だけにチェックを付けて「出力方法を確認」へ進みます。「処理結果」が表示された場合は、必要に応じて「失敗・未完了の項目を再試行」を選びます。自動での再書き込みはありません。</p>
+          <p>照合結果が表示されたら、位置情報を追加する写真だけにチェックを付けて「出力方法を確認」へ進みます。結果画面が表示された場合は、必要に応じて「失敗・未完了の項目を再試行」を選びます。自動での再書き込みはありません。</p>
         </details>
         <details>
           <summary>位置情報の変更を取り消せますか？</summary>
-          <p>写真アプリの写真は「処理結果」で「写真アプリの変更を元に戻す」を選び、確認画面で「元に戻す」（2.5.2以前は「記録してある変更前の位置へ戻す」）をタップします。元の位置情報がない写真は「位置情報なし」に戻ります。</p>
+          <p>写真アプリの写真は「書き込み結果」（2.5.3以前は「処理結果」）で「写真アプリの変更を元に戻す」を選び、確認画面で「元に戻す」（2.5.2以前は「記録してある変更前の位置へ戻す」）をタップします。元の位置情報がない写真は「位置情報なし」に戻ります。</p>
+          <p>2.6.0以降では、取り消しが途中で止まっても再開できます。「履歴」で同じ記録を開き、「写真へ位置情報を追加」から元に戻したい残りの写真を選び直します。「書き込み結果」で「写真アプリの変更を元に戻す」を選び、確認画面で「元に戻す」をタップしてください。</p>
           <p>2.5.2以降では、履歴から記録を削除すると、その記録の照合結果と取り消し用の情報も削除されます。写真アプリの位置情報は自動で元に戻りません。<strong>取り消しは記録を削除する前に行ってください。</strong></p>
         </details>
         <details><summary>元の画像ファイルをそのままにして位置情報を保存できますか？</summary><p>ファイルから選んだ写真は、位置情報付きの複製または新しいXMPで保存します。XMPは、撮影場所を元画像とは別に保存する小さなファイルです。RAWではこの方式を使います。</p></details>
         <details><summary>外部GPXや完全バックアップを読み込むには？</summary><p>「履歴」タブ左上の「ファイル操作」で「GPX・バックアップを読み込む」を選びます。ファイル選択画面でGPX（.gpx）またはFotrailバックアップ（.fotrail）を1つ選ぶと、新しい記録として履歴に追加されます。読み込んだGPXは写真の撮影時刻との照合にも使えます。</p></details>
-        <details><summary>複数の記録を1つのGPXとして共有するには？</summary><p>「履歴」タブ左上の「ファイル操作」で「GPXを結合」を選び、対象の記録を2件以上選択します。内容を確認して「結合して共有」をタップすると、元の時刻と区間を保ったGPXを共有できます。対象の記録が見当たらない場合は、履歴の検索語と右上の表示条件を確認してください。</p></details>
+        <details>
+          <summary>複数の記録を1つのGPXとして共有するには？</summary>
+          <p>「履歴」左上の「ファイル操作」から「GPXを結合」を選び、記録を2件以上選択します。2.6.0以降では画面上部の件数を確認し、「結合」をタップします。内容を確認して「結合して共有」を選ぶと、元の時刻と区間を保ったGPXを共有できます。</p>
+          <p>結合に失敗しても元の記録は変わりません。2.6.0以降では、エラーを閉じた後も選択は残ります。対象を選び直すか、もう一度結合を試してください。</p>
+          <p>記録が見当たらないときは、左上の×で選択を解除してから、履歴の検索語と右上の「履歴の絞り込みと並び替え」を確認してください。2.6.0以降では、折りたたんだ月の記録も検索できます。</p>
+        </details>
         <details><summary>撮影時刻と位置が一致しません</summary><p>写真のタイムゾーン、カメラ時計のずれ、記録範囲、一時停止やGPS欠落区間をご確認ください。候補地点は撮影時刻とGPSログに基づく目安で、厳密な撮影地点を保証するものではありません。</p></details>
         <details><summary>Live Photosはどのように共有されますか？</summary><p>原本を含む形式では静止画とペア動画を保持します。ルートカードやHTMLアルバムでは表示用の派生画像を使用します。不完全なLive Photoは静止画へ黙って変換せず、対象外として案内します。</p></details>
         <details><summary>4つの共有形式の違いは？</summary><p>ルートカードは最大6枚の写真を載せた画像、GPX＋原本ZIPは経路と原本をまとめたファイル、個別項目は共有先へ原本等を個別に渡す形式、オフラインHTMLアルバムはブラウザでルートと写真を閲覧する形式です。原本を含む形式では解像度とメタデータを保持します。</p></details>
@@ -120,6 +141,7 @@
         <details lang="en">
           <summary>How do I resume photo tagging or undo location changes? (2.5.2 or later)</summary>
           <p>Open the same recording in History and tap <span lang="ja">「写真へ位置情報を追加」</span>. If you see an unfinished task, reselect just the photos you want to work on. You can resume the rest later. Check your selections before writing, or tap <span lang="ja">「失敗・未完了の項目を再試行」</span> on the results screen to retry failed and pending items. Fotrail never reapplies photo locations automatically.</p>
+          <p>In version 2.6.0 or later, Fotrail adds latitude and longitude without an elevation value when the route has no altitude for the matched point. If undoing location changes is interrupted, open the same recording, tap <span lang="ja">「写真へ位置情報を追加」</span>, and reselect the remaining photos. On the results screen, tap <span lang="ja">「写真アプリの変更を元に戻す」</span> and confirm with <span lang="ja">「元に戻す」</span>.</p>
           <p>To restore the previous locations in Photos, tap <span lang="ja">「写真アプリの変更を元に戻す」</span> on the results screen. In version 2.5.3 or later, tap <span lang="ja">「元に戻す」</span> to confirm. <strong>Undo changes before deleting the recording.</strong> Deleting it removes the matching and undo history. Locations in Photos stay as they are, and copies and XMP files in Files remain in place. A full backup cannot restore the undo history.</p>
         </details>
         <details lang="en">

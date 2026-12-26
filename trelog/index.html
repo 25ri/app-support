@@ -42,9 +42,9 @@
     #main{margin-left:var(--sidebar-w);flex:1;max-width:860px;}
     .top-bar{position:sticky;top:0;z-index:50;background:rgba(10,10,12,0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:14px 32px;}
     .top-bar h1{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:var(--accent);}
-    .top-bar .version-badge{background:var(--accent-dim);border:1px solid var(--border-accent);color:var(--accent);font-size:11px;padding:3px 10px;border-radius:20px;font-family:'Space Mono',monospace;}
+    .top-bar .version-badge{white-space:nowrap;background:var(--accent-dim);border:1px solid var(--border-accent);color:var(--accent);font-size:11px;padding:3px 10px;border-radius:20px;font-family:'Space Mono',monospace;}
     .content{padding:48px 32px 80px;}
-    section{margin-bottom:72px;}
+    section{margin-bottom:72px;scroll-margin-top:88px;}
     .section-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:6px;}
     h2{font-size:28px;font-weight:700;color:var(--text);margin-bottom:16px;line-height:1.25;border-bottom:1px solid var(--border);padding-bottom:14px;}
     h3{font-size:17px;font-weight:600;color:var(--text);margin:28px 0 10px;}
@@ -99,16 +99,17 @@
       #main{margin-left:0;}
       .grid-2{grid-template-columns:1fr;}
       .hero-title{font-size:32px;}
-      .top-bar{padding:14px 16px 14px 64px;}
+      .top-bar{padding:14px 16px 14px 64px;gap:8px;}
+      .top-bar h1{font-size:clamp(14px,4.5vw,20px);letter-spacing:1px;}
       .content{padding:32px 18px 60px;}
     }
     .nav-link.active{color:var(--accent) !important;}
     .accent-line{height:2px;background:linear-gradient(90deg,var(--accent),transparent);margin-bottom:24px;border-radius:1px;}
     .badge-new{display:inline-block;background:linear-gradient(135deg,#00D9FF,#0099cc);color:#000;font-family:'Space Mono',monospace;font-size:9px;font-weight:700;padding:2px 6px;border-radius:4px;vertical-align:middle;margin-left:6px;letter-spacing:0.5px;}
-    .changelog-entry{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;margin-bottom:20px;border-left:3px solid var(--accent);}
+    .changelog-entry{scroll-margin-top:88px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;margin-bottom:20px;border-left:3px solid var(--accent);}
     .changelog-entry .ver-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px;}
     .changelog-entry .ver-num{font-family:'Space Mono',monospace;font-size:16px;font-weight:700;color:var(--accent);letter-spacing:1px;}
-    .changelog-entry .ver-date{font-family:'Space Mono',monospace;font-size:12px;color:var(--text3);}
+    .changelog-entry .ver-date{font-family:'Space Mono',monospace;font-size:12px;color:var(--text2);}
     .changelog-entry .ver-pin{background:var(--accent-dim);border:1px solid var(--border-accent);color:var(--accent);font-family:'Space Mono',monospace;font-size:10px;padding:2px 8px;border-radius:3px;letter-spacing:0.5px;}
     .change-group{margin-top:12px;}
     .change-group .group-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px;display:inline-block;padding:2px 8px;border-radius:3px;}
@@ -192,7 +193,7 @@
 <div id="main">
   <div class="top-bar">
     <h1>USER MANUAL</h1>
-    <span class="version-badge">v3.10.5</span>
+    <span class="version-badge">v3.10.6 対応</span>
   </div>
 
   <div class="content" id="top">
@@ -204,7 +205,7 @@
         基本機能はオフラインで使え、必要な場合だけiCloud同期を有効にできます。
       </p>
       <div class="studio-store-action"><a class="studio-store-link" href="https://apps.apple.com/jp/app/id6759157626">App Storeで見る</a></div>
-      <p style="font-size:13px;color:var(--text2);">v3.10.5（ビルド521）対応。v3.10.6（ビルド522）の変更は配信後にご利用いただけます。配信状況はApp Storeでご確認ください。</p>
+      <p style="font-size:13px;color:var(--text2);">v3.10.5（ビルド521）をお使いの方へ<br><a href="#v3106" style="color:var(--accent)">v3.10.6（ビルド522）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
       <div class="tab-badges">
         <span class="tab-badge">👤 プロフィール</span>
         <span class="tab-badge">📊 統計</span>
@@ -235,11 +236,11 @@
           <p>ベスト記録・部位別ボリューム・トレーニングカレンダー・回復プラン・来週の進行提案などを表示。</p>
         </div>
         <div class="card">
-          <h4>📈 種目別の履歴ビュー <span class="badge-new">NEW</span></h4>
+          <h4>📈 種目別の履歴ビュー</h4>
           <p>種目を選ぶと、最大重量（または距離・時間）の推移チャートと過去のセッション別セット詳細を1画面で確認。</p>
         </div>
         <div class="card">
-          <h4>❤️‍🩹 コンディション分析 <span class="badge-new">NEW</span></h4>
+          <h4>❤️‍🩹 コンディション分析</h4>
           <p>HealthKitのHRV・安静時心拍・睡眠から回復スコアを算出。負荷バランス・オーバートレーニング警告も。</p>
         </div>
         <div class="card">
@@ -389,9 +390,9 @@
       <div class="card"><h4>🧠 日付に合わせた種目の提案</h4><p>日付のすぐ下にある「今日のメニュー」から候補を確認できます。過去日では「この日に種目を追加」と表示されます。提案には選択日までの記録が使われ、その日のワークアウトに種目を追加できます。</p></div>
       <div class="card"><h4>📋 テンプレートから</h4><p>右上メニューの「テンプレートから」でルーティンを選び、種目群をまとめて追加できます。</p></div>
       <div class="card"><h4>📊 ワークアウトサマリー</h4><p>左上の「サマリー」で、選択日の筋トレ・有酸素の実績、レビュー、トレーニング時間を確認できます。</p></div>
-      <div class="card"><h4>⏱️ タイマーボタン（種目ヘッダー） <span class="badge-new">NEW</span></h4><p>v2.6.0 から、タイマーボタンは各セット行ではなく <strong>種目カードのヘッダー</strong> に集約されました。種目ごとに1つだけ表示され、セット行の横幅が広く使えるようになりました。</p></div>
+      <div class="card"><h4>⏱️ タイマーボタン（種目ヘッダー）</h4><p>v2.6.0 から、タイマーボタンは各セット行ではなく <strong>種目カードのヘッダー</strong> に集約されました。種目ごとに1つだけ表示され、セット行の横幅が広く使えるようになりました。</p></div>
       <div class="card"><h4>🪟 フローティングミニタイマー</h4><p>計測中は画面下部で残り時間を確認し、右端で停止できます。もう一度同じ時間で始めるには種目の「タイマー」をタップします。</p></div>
-      <div class="card" id="workout-image-share" style="scroll-margin-top:88px"><h4>📤 トレーニングを画像で共有 <span class="badge-new">NEW</span></h4><p>ワークアウト画面のメニューから「画像で共有」を開き、対象を「日付指定／今週／今月／期間指定」から選びます。表示形式と縦・横・正方形の向きを選んでプレビューを確認し、画像を書き出せます。画像はアプリの外観設定を反映し、記録量によって複数枚になります。画像の作成はオフラインで行えます。日付指定の画像は、統計の概要と同じ種目の並び順で表示します。</p><p>v3.8.5の「サマリー」形式では、総ボリューム、セット数、種目数、重量・レップ、トレーニング時間、メイン部位・サブ部位、種目名を記録に応じて掲載します。有酸素の記録がある場合は、記録済みの時間・距離・消費カロリーも表示します。</p></div>
+      <div class="card" id="workout-image-share" style="scroll-margin-top:88px"><h4>📤 トレーニングを画像で共有</h4><p>ワークアウト画面のメニューから「画像で共有」を開き、対象を「日付指定／今週／今月／期間指定」から選びます。表示形式と縦・横・正方形の向きを選んでプレビューを確認し、画像を書き出せます。画像はアプリの外観設定を反映し、記録量によって複数枚になります。画像の作成はオフラインで行えます。日付指定の画像は、統計の概要と同じ種目の並び順で表示します。</p><p>v3.8.5の「サマリー」形式では、総ボリューム、セット数、種目数、重量・レップ、トレーニング時間、メイン部位・サブ部位、種目名を記録に応じて掲載します。有酸素の記録がある場合は、記録済みの時間・距離・消費カロリーも表示します。</p></div>
 
       <h3>種目カードの操作</h3>
       <div class="steps">
@@ -408,7 +409,7 @@
         <p>セッション全体を削除するには、右上のメニュー →「このセッションを削除」を選択してください。削除したセッションはゴミ箱から復元できます。</p>
       </div>
 
-      <h3>種目メニューの機能 <span class="badge-new">NEW</span></h3>
+      <h3>種目メニューの機能</h3>
       <div class="grid-2">
         <div class="card"><h4>🔗 スーパーセット</h4><p>v2.10.0 から、種目メニューの「次の種目とスーパーセット」で2種目以上をグループ化できます。同じ色の帯でひと目で分かります。</p></div>
         <div class="card"><h4>🧮 プレート計算</h4><p>v2.10.0 から、バーベル種目のメニューから、目標重量に対して片側に付けるプレートの枚数を計算できます。バー重量と使用プレートも設定可能。</p></div>
@@ -418,7 +419,7 @@
       <p>種目カードのヘッダーで前回のセットを確認できます。追加重量のみの種目では体重を加算せず、追加重量と回数を区別して比較します。参照値と次回提案は、種目の記録方式や器具の設定に応じて表示されます。</p>
 
       <h3 id="session-search" style="scroll-margin-top:88px">過去の記録を検索する</h3>
-      <p>ワークアウト右上のメニューで「セッション検索」を開き、種目名やメモで検索します。v3.10.6からは、同じ日付のセッションが複数ある場合も、検索結果から選んだ記録が開きます。</p>
+      <p>ワークアウト右上のメニューから「セッション検索」を開き、種目名やメモの一部を入力します。結果の日付・種目名・メモを確認し、開きたい記録をタップします。v3.10.6からは、同じ日付のセッションが複数ある場合も、選んだ記録が開きます。</p>
 
       <h3 id="training-time" style="scroll-margin-top:88px">同じ日のトレーニング時間を回ごとに記録する</h3>
       <p>同じ日に複数回トレーニングするときは、入力画面の「○回目のトレーニングを始める」から次の回を開始できます。プロフィール → 設定の「ワークアウト設定」または「ヘルスケア連携」から「時間の決め方」を開くと、次の回を案内するまでの時間を調整できます。</p>
@@ -438,14 +439,14 @@
       <h2>📊 統計</h2>
       <div class="accent-line"></div>
 
-      <p>統計タブでは、これまでのトレーニング履歴を多角的に分析・可視化します。<strong>4つのサブタブ</strong>（概要／振り返り／ベスト記録／分析）で情報を切り替えられます。<span class="badge-new">NEW</span></p>
+      <p>統計タブでは、これまでのトレーニング履歴を多角的に分析・可視化します。<strong>4つのサブタブ</strong>（概要／振り返り／ベスト記録／分析）で情報を切り替えられます。</p>
 
       <h3>概要タブ</h3>
       <p>カレンダーを中心に、選択した日のトレーニング内容と日々の実績を確認できます。</p>
       <div class="grid-2">
         <div class="card"><h4>🔥 連続記録ミニカード</h4><p>連続・最長・前回・今週・今月のトレーニング回数を横並びでひと目に確認できます。</p></div>
-        <div class="card"><h4>📆 トレーニングカレンダー</h4><p>月間のトレーニング日をカレンダー上で確認。実施した日は強調表示。「今日」ボタンで当日にジャンプ。日付をタップすると、その日の内容が下に表示されます。</p></div>
-        <div class="card"><h4>🦾 この日に鍛えた部位 <span class="badge-new">NEW</span></h4><p>カレンダーで選んだ日のメイン部位（連続日数・前回からの間隔付き）とサブ部位を表示。休養日は非表示。</p></div>
+        <div class="card"><h4>📆 トレーニングカレンダー</h4><p>日付をタップすると、その日の記録が下に表示されます。「前回」「次回」でトレーニングした日へ移動し、「今日」で当日に戻ります。v3.10.6からは、曜日と日付が収まらないときに横にスクロールできます。VoiceOverでは月を移動するボタンを「前の月」「次の月」、記録がある日を「記録あり」と読み上げます。</p></div>
+        <div class="card"><h4>🦾 この日に鍛えた部位</h4><p>カレンダーで選んだ日のメイン部位（連続日数・前回からの間隔付き）とサブ部位を表示。休養日は非表示。</p></div>
         <div class="card"><h4>📝 選択日のサマリー</h4><p>その日の筋トレ・有酸素の集計サマリーと、各種目の全セットの明細をカードで表示。種目ごとの履歴ボタンから推移グラフや過去の記録も確認できます。概要の明細は閲覧用です。内容を編集するときは、ワークアウトタブで対象の日付を選んでください。</p></div>
         <div class="card"><h4>❤️‍🩹 コンディションとヘルスケア</h4><p>回復スコアやトレーニング負荷と、表示を選んだ睡眠・活動・栄養データを確認できます。</p></div>
       </div>
@@ -491,8 +492,8 @@
       <div class="card"><h4>📅 トレーニング頻度グラフ</h4><p>期間に応じて日別/週別/月別に自動集計し、棒グラフで頻度を可視化。</p></div>
       <div class="card"><h4>📈 セット数推移グラフ</h4><p>期間内の日別セット数の推移を折れ線グラフで表示。</p></div>
       <div class="card"><h4>💪 総ボリューム推移グラフ</h4><p>セットごとの記録方式に応じた重量×回数を集計します。「追加重量のみ」は体重を含まず、追加重量0のセットは重量ボリューム0となります。回数の推移は種目別の履歴で確認できます。</p></div>
-      <div class="card"><h4>🔥 部位ヒートマップ <span class="badge-new">NEW</span></h4><p>期間中の部位別実績を人体図の色の濃さで表示。セット数・ボリューム・レップ数・実施回数から指標を選び、値と前回の実施からの日数を確認できます。</p></div>
-      <div class="card"><h4>📊 部位別セット数の推移 <span class="badge-new">NEW</span></h4><p>部位ごとに直近12週のセット数を、目安レンジ（10〜20）とあわせて折れ線で表示。</p></div>
+      <div class="card"><h4>🔥 部位ヒートマップ</h4><p>期間中の部位別実績を人体図の色の濃さで表示。セット数・ボリューム・レップ数・実施回数から指標を選び、値と前回の実施からの日数を確認できます。</p></div>
+      <div class="card"><h4>📊 部位別セット数の推移</h4><p>部位ごとに直近12週のセット数を、目安レンジ（10〜20）とあわせて折れ線で表示。</p></div>
       <div class="card"><h4>🍩 部位別分布グラフ</h4><p>全体に占める各部位のトレーニング割合を表示。ドーナツ⇄横棒切替可能。</p></div>
       <div class="card"><h4>📊 種目別分布グラフ</h4><p>どの種目を最も多く行ったかを分布グラフで表示。ドーナツ⇄横棒切替可能。</p></div>
 
@@ -523,7 +524,7 @@
       <div class="grid-2">
         <div class="card"><h4>💬 マルチターン対話</h4><p>会話履歴を保持しながら、自然な流れで複数回のやり取りが可能。</p></div>
         <div class="card"><h4>📚 履歴ベースの回答</h4><p>登録種目・最近のトレーニング履歴・コンディション情報を踏まえて回答。</p></div>
-        <div class="card"><h4>❤️‍🩹 コンディション連動 <span class="badge-new">NEW</span></h4><p>v2.5.0 から、回復スコアやトレーニング負荷も端末内のAI処理に使用。体調を踏まえたアドバイスが得られます。</p></div>
+        <div class="card"><h4>❤️‍🩹 コンディション連動</h4><p>v2.5.0 から、回復スコアやトレーニング負荷も端末内のAI処理に使用。体調を踏まえたアドバイスが得られます。</p></div>
         <div class="card"><h4>🔒 完全オンデバイス処理</h4><p>すべての推論はApple Intelligenceのオンデバイスモデルで実行。データは外部に送信されません。</p></div>
       </div>
 
@@ -544,7 +545,7 @@
 
       <p>プリセット種目と自分で追加した種目を検索・管理する画面です。</p>
 
-      <h3>種目の検索と絞り込み <span class="badge-new">NEW</span></h3>
+      <h3>種目の検索と絞り込み</h3>
       <p>v2.6.0 から、フィルターが <strong>2段構成</strong> に整理されました。</p>
       <div class="card"><h4>🔍 検索バー</h4><p>画面上部の検索バーで種目名・主動筋・補助筋を横断検索できます。</p></div>
       <div class="card"><h4>上段フィルター：全て / ジム / 家 / お気に入り</h4><p>所在地（ジムだけ・家だけ）やお気に入り登録した種目のみを表示。組み合わせ可能。</p></div>
@@ -558,7 +559,7 @@
         <tr><td>フォームのポイント</td><td>正しいフォームのコツ・注意点</td></tr>
         <tr><td>器具</td><td>使用する器具（バーベル・ダンベル・マシンなど）</td></tr>
         <tr><td>ベスト記録</td><td>これまでの自己最高重量・回数・推定1RM</td></tr>
-        <tr><td>履歴を見る <span class="badge-new">NEW</span></td><td>種目別の履歴ビューに直接遷移できるボタン</td></tr>
+        <tr><td>履歴を見る</td><td>種目別の履歴ビューに直接遷移できるボタン</td></tr>
         <tr><td>ジム別器具プロファイル</td><td>ジム名・器具名・重量刻み・バー重量・シート位置・メモを種目ごとに保存</td></tr>
       </table>
 
@@ -579,7 +580,7 @@
       <div class="card"><h4>📸 写真</h4><p>撮影日とメモを添えた進捗写真を一覧表示し、2枚を撮影日順で並べて比較できます。</p></div>
       <h3>設定と記録の操作</h3>
       <div class="card"><h4>⚙️ 設定</h4><p>アプリの設定をまとめて開きます。詳細は「<a href="#settings" style="color:var(--accent)">各種設定</a>」をご覧ください。</p></div>
-      <div class="card"><h4>📏 周径囲の記録 <span class="badge-new">NEW</span></h4><p>プロフィールの「＋」→「周径囲を記録」で、腕・胸囲・ウエストなど9部位から測った部位だけをcmで入力します。1部位でも有効な値なら、キーボードを閉じずに保存できます。同じ日・同じ部位の値を再入力すると、その値を更新します。</p></div>
+      <div class="card"><h4>📏 周径囲の記録</h4><p>プロフィールの「＋」→「周径囲を記録」で、腕・胸囲・ウエストなど9部位から測った部位だけをcmで入力します。1部位でも有効な値なら、キーボードを閉じずに保存できます。同じ日・同じ部位の値を再入力すると、その値を更新します。</p></div>
     </section>
 
     <section id="progress-photos">
@@ -637,7 +638,7 @@
       </table>
 
       <h3>前回記録の確認と反映</h3>
-      <p>テキスト入力モードの薄い数字は、前回値や入力例です。薄い数字だけでは記録されません。最初の未入力のワーキングセットに「前回の…を使用」と表示されたら、重量・回数を確認して取り込めます。別の候補がある場合は「同じ順番のセット」も選べます。v3.10.5で「前回の目安」が表示される場合は、タップしてその値を反映できます。前回値の取得方法は設定 → ワークアウト設定で変更できます。</p>
+      <p>テキスト入力モードの薄い数字は、前回値や入力例です。薄い数字だけでは記録されません。最初の未入力のワーキングセットに「前回の…を使用」と表示されたら、重量・回数を確認して取り込めます。別の候補がある場合は「同じ順番のセット」も選べます。「前回の目安」が表示される場合は、タップしてその値を反映できます。前回値の取得方法は設定 → ワークアウト設定で変更できます。</p>
 
       <h3>自動保存とセット完了チェック</h3>
       <p>セットの入力は自動保存されます。完了チェックは保存や統計への反映の必須条件ではなく、セットを終えた目印として使います。「予定／実施」の区分はありません。</p>
@@ -646,7 +647,7 @@
       <h3>Siri・ショートカット・Action Buttonからの操作</h3>
       <p>ワークアウト記録中は「次のセットを完了」「前のセットを反復」「次のセットの重量を調整」をSiriやショートカットから実行できます。保存後は8秒間、操作を取り消せます。</p>
 
-      <h3>セット種別 <span class="badge-new">NEW</span></h3>
+      <h3>セット種別</h3>
       <p>プロフィール → 設定 → ワークアウト設定で「上級者モード」をONにすると、筋力種目のセット行の「種別」ボタンやメニューから5種類の種別を選べます。統計のセット数には種別ごとの内訳が表示されます。</p>
       <table>
         <tr><th>種別</th><th>説明</th></tr>
@@ -717,11 +718,13 @@
       <div class="accent-line"></div>
       <p>初めて作るときは、今日のワークアウト画面で「複数週の計画を作成」を選びます。保存済みのプログラムがある場合は「プログラム」を開き、右上の＋をタップします。</p>
       <div class="steps">
-        <div class="step"><div class="step-num">1</div><div class="step-body"><strong>名前とルーティンを選ぶ</strong><p>名前を入力し、実施順にルーティンを追加します。期間は初期値の4週、頻度は週2回から、それぞれ2〜12週、1〜7回の範囲で変更できます。</p></div></div>
-        <div class="step"><div class="step-num">2</div><div class="step-body"><strong>進め方を選ぶ</strong><p>「同じ条件で続ける」または「回数を伸ばしてから重量を増やす」を選びます。後者では回数の下限・上限、重量刻み、RPE上限を設定します。画面下の「プログラムを登録」をタップします。</p></div></div>
+        <div class="step"><div class="step-num">1</div><div class="step-body"><strong>名前とルーティンを選ぶ</strong><p>名前を入力し、実施順にルーティンを1つ以上追加します。一覧が空なら「基本テンプレートを追加」から選べます。期間は2〜12週、週あたりの回数は1〜7回です。初期設定は4週、週2回です。</p></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-body"><strong>進め方を選ぶ</strong><p>「同じ条件で続ける」または「回数を伸ばしてから重量を増やす」を選びます。後者では回数の下限と上限を入力します。RPE上限は任意です。v3.10.6からは、数値を入力したらキーボードを閉じずに「プログラムを登録」をタップできます。</p></div></div>
         <div class="step"><div class="step-num">3</div><div class="step-body"><strong>記録して振り返る</strong><p>次の「今日のメニュー」を確認して記録し、「今回を振り返る」から次回の目標を確認します。「続きから再開」で進行を再開できます。</p></div></div>
       </div>
       <p>実績を後から変更した場合は、案内に従って次回の目標を確認します。プログラムの進行と計画もiCloud同期・JSONバックアップの対象です。</p>
+      <h3 id="program-input" style="scroll-margin-top:88px">「プログラムを登録」を押せないとき</h3>
+      <p>名前とルーティンを確認します。「回数を伸ばしてから重量を増やす」では、下限を1回以上、上限を下限以上にします。たとえば8〜12回なら下限に8、上限に12を入力します。器具の重量を使う種目で、使用できる重量や刻みを器具に登録していない場合は、「重量刻み」に0より大きい値を入力してください。</p>
     </section>
 
     <section id="templates">
@@ -776,7 +779,7 @@
 
     <section id="exercise-history">
       <div class="section-label">Detail</div>
-      <h2>📈 種目別の履歴ビュー <span class="badge-new">NEW</span></h2>
+      <h2>📈 種目別の履歴ビュー</h2>
       <div class="accent-line"></div>
 
       <p>v2.6.0 で追加された新機能。種目を 1 つ選ぶと、その種目の <strong>時系列推移チャート</strong> と <strong>セッション別のセット詳細</strong> を1画面で振り返れます。</p>
@@ -833,11 +836,11 @@
       <h2>⏱️ インターバルタイマー</h2>
       <div class="accent-line"></div>
 
-      <p>セット間のインターバル（休憩）を計測するタイマー機能です。<span class="badge-new">NEW</span> v2.6.0 から、タイマーボタンは <strong>種目カードのヘッダー</strong> に集約されました（以前は各セット行にありました）。</p>
+      <p>セット間のインターバル（休憩）を計測するタイマー機能です。 v2.6.0 から、タイマーボタンは <strong>種目カードのヘッダー</strong> に集約されました（以前は各セット行にありました）。</p>
 
       <h3>タイマーの起動方法</h3>
       <div class="grid-2">
-        <div class="card"><h4>🏋️ 種目ヘッダーから起動 <span class="badge-new">NEW</span></h4><p>種目カードのヘッダーにある「タイマー」ボタンをタップ。即座にカウントダウンが開始されます（筋トレ種目のみ）。</p></div>
+        <div class="card"><h4>🏋️ 種目ヘッダーから起動</h4><p>種目カードのヘッダーにある「タイマー」ボタンをタップ。即座にカウントダウンが開始されます（筋トレ種目のみ）。</p></div>
         <div class="card"><h4>📋 メニューから起動</h4><p>ワークアウトタブ右上の「⋮」メニュー →「インターバルタイマー」をタップ。タイマーシートが開き、プリセット選択・カスタム時間・停止・リセットが可能。</p></div>
         <div class="card"><h4>🪟 フローティングバナーから</h4><p>画面下の残り時間をタップすると詳細が開きます。詳細を開閉しても計測は続きます。計測中にプリセットを選ぶか、時計のボタンから時間を変更して「設定」を押すと、新しい時間で計測が始まります。v3.10.5からは残り時間と右端の停止ボタンが独立し、入力中にも残り時間を確認できます。</p></div>
       </div>
@@ -923,12 +926,12 @@
       <h3>睡眠・活動・栄養の表示</h3>
       <p>統計の概要にあるヘルスケアの設定から「ヘルスケアの表示」を開き、睡眠時間・歩数・歩行／走行距離・たんぱく質・摂取カロリーを選べます。各項目では7日間・30日間の推移や平均を確認できます。栄養データは食事記録アプリなどからヘルスケアへの保存が必要です。取得状態が表示されるため、記録と読み取り許可を確認してください。</p>
 
-      <h3>身体データとコンディションの同期設定</h3>
+      <h3 id="health-sync" style="scroll-margin-top:88px">身体データとコンディションの同期設定</h3>
       <table>
         <tr><th>設定</th><th>説明</th></tr>
         <tr><td>自動同期</td><td>データ変更時や画面表示時に、BUFFとヘルスケアの差分を同期</td></tr>
         <tr><td>同期プレビュー</td><td>取り込み・書き出し・競合するデータを同期前に確認</td></tr>
-        <tr><td>競合解決</td><td>両方にデータがある日はBUFF側／ヘルスケア側のどちらを採用するか選択</td></tr>
+        <tr><td>競合解決</td><td>同じ日の測定値が異なるとき、どちらを採用するか「データ優先順位」で設定</td></tr>
         <tr><td>同期対象</td><td>体重 / 体脂肪率 / 身長を個別にON/OFF</td></tr>
         <tr><td>コンディション用データ</td><td>HRV・安静時心拍・睡眠（読み取りのみ）</td></tr>
       </table>
@@ -936,7 +939,7 @@
 
       <div class="tip-box">
         <span class="tip-icon">💡</span>
-        <p>v2.13.1 で長期間のヘルスケア同期と統計画面への反映が高速化されました。同期内容はプレビューで確認できるため、意図しない上書きを避けながら運用できます。</p>
+        <p><strong>反映前に確認するには</strong>　プロフィール → 設定 →「ヘルスケア連携」で「手動同期」を選び、「プレビュー表示」をオンにします。「ヘルスケアと同期」を開き、「ヘルスケアへのアクセス」が表示されたら「次へ」をタップして必要な項目へのアクセスを許可します。「双方向同期を実行」をタップし、画面の案内に従います。プレビューで取り込みと書き出しの内容を確認し、競合があれば「アプリ」か「ヘルスケア」を選びます。件数を確認して「適用」をタップするか、見送る場合は「キャンセル」を選びます。</p>
       </div>
     </section>
 
@@ -951,9 +954,9 @@
       <div class="steps">
         <div class="step"><div class="step-num">1</div><div class="step-body"><strong>元の端末で有効にする</strong><p>iCloud同期をONにし、「この端末の内容」を選んで、その端末の記録を使った同期グループを作成します。</p></div></div>
         <div class="step"><div class="step-num">2</div><div class="step-body"><strong>別の端末で参加する</strong><p>同じApple Accountの端末でiCloud同期をONにし、「iCloudの内容」から同期グループを選びます。</p></div></div>
-        <div class="step"><div class="step-num">3</div><div class="step-body"><strong>状態と競合を確認する</strong><p>設定画面で同期状態を確認します。競合がある場合は「同期データを確認」から内容を確認して解決します。</p></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><strong>状態と競合を確認する</strong><p>同期が有効で、同じ記録を両方の端末で変更したときは「同期データを確認」が表示されます。「この端末の内容」と「iCloudの内容」を比べ、反映する側を選びます。判断を保留する場合は「あとで」をタップします。</p></div></div>
       </div>
-      <p>既に記録がある端末でも、iCloudの記録と端末内の記録を残して同期します。同じ記録の内容が異なる場合は確認してから反映します。参加できない案内が出た場合も、参加のために記録を削除せず、先にJSONバックアップを作成してください。</p>
+      <p>既に記録がある端末でも、iCloudの記録と端末内の記録を残して同期します。v3.10.6では、同じ記録で競合が繰り返されたときに、最新の内容を選べない場合がある問題を修正しました。参加できない案内が出た場合も、参加のために記録を削除せず、先にJSONバックアップを作成してください。</p>
 
       <table>
         <tr><th>データ</th><th>取り扱い</th></tr>
@@ -1002,7 +1005,7 @@
         <tr><th>エントリ</th><th>内容</th></tr>
         <tr><td>ワークアウト設定</td><td>場所・器具／いつもの条件・表示順・セット入力（テキスト入力モード／登録重量の候補）・前回値・削除の取り消し・完了チェック・レストタイマー・PR演出・上級者モード・RPE等</td></tr>
         <tr><td>インターバルタイマー プリセット</td><td>休憩時間の追加・削除（最大10件）</td></tr>
-        <tr><td>一般</td><td>テーマ・スプラッシュスクリーン・触覚フィードバック・ダイナミックアイランド</td></tr>
+        <tr><td>一般</td><td>テーマ・カラーテーマ・重量単位・スプラッシュスクリーン・触覚フィードバック・ダイナミックアイランド・リマインダー</td></tr>
         <tr><td>プライバシー・セキュリティ</td><td>アプリロック・バックグラウンド時の画面保護・ウィジェットのプライバシー設定</td></tr>
         <tr><td>AIトレーナー</td><td>AI処理に使用するデータレベル（標準/詳細）・応答スタイル</td></tr>
         <tr><td>ヘルスケア連携</td><td>HealthKitとの同期設定</td></tr>
@@ -1017,17 +1020,21 @@
         <tr><th>項目</th><th>内容</th></tr>
         <tr><td>テーマ</td><td>ダーク / ライト / システム の3択。詳細は「<a href="#theme" style="color:var(--accent)">テーマ</a>」参照</td></tr>
         <tr><td>カラーテーマ（v3.10.5から）</td><td><a href="#color-theme" style="color:var(--accent)">6色から選択</a>。セット入力の見本で色を確認できます。</td></tr>
-        <tr><td>重量単位</td><td>キログラム（kg）またはポンド（lb）。入力・履歴・統計・グラフ・共有画像・ウィジェットへ連動</td></tr>
+        <tr><td>重量単位</td><td>キログラム（kg）またはポンド（lb）。表示を変えても保存データ・ヘルスケア・JSONバックアップ・CSVはkg基準です。</td></tr>
         <tr><td>スプラッシュスクリーン</td><td>起動時のスプラッシュ画面の表示/非表示</td></tr>
         <tr><td>触覚フィードバック</td><td>ボタン操作時の振動フィードバックのON/OFF（v2.6.0 から即時反映）</td></tr>
         <tr><td>ダイナミックアイランド</td><td>インターバルタイマー使用時のDynamic Island表示のON/OFF</td></tr>
       </table>
 
+      <h3 id="reminders" style="scroll-margin-top:88px">曜日と時刻を指定して通知を受け取る</h3>
+      <p>プロフィール → 設定 →「一般」で「トレーニングリマインダー」をオンにし、通知を許可します。「曜日」で通知を受け取る日を選び、「時刻」を設定します。曜日をもう一度タップすると選択を解除できます。v3.10.6からは、選択した曜日に下線が付き、1行に収まらない場合は2段に並びます。</p>
+      <p>記録が3日間空いたときに通知を受け取るには、同じ画面の「連続記録のリマインド」をオンにします。新しい記録を付けると通知予定も先に延びます。</p>
+
       <h3>メンテナンス・データ管理</h3>
       <div class="card"><h4>💾 バックアップ作成</h4><p>「バックアップを作成」を選ぶと、トレーニング記録・種目・計画・身体データ・写真・対象の設定をBUFF内に保存します。保存済みバックアップの共有ボタンから、ファイルアプリなどへJSONを書き出せます。</p></div>
       <div class="card"><h4>📂 バックアップから復元</h4><p>BUFF内のバックアップは保存済み一覧の「内容を確認して復元」から開きます。書き出したJSONは「ファイルから復元」で選びます。表示された内容と件数を確認してから復元に進みます。</p></div>
       <div class="card"><h4>🔄 自動バックアップ</h4><p>設定で有効にすると、ワークアウトの保存に応じて自動バックアップを作成。保持世代数を選択可能（3/5/10/20件）。</p></div>
-      <div class="card"><h4>🔄 統計情報を再計算</h4><p>パーソナルベストや統計データの再計算を強制実行。</p></div>
+      <div class="card"><h4>🔄 全データ再計算</h4><p>保存済みのトレーニング記録から、全種目の最高重量・最高回数・推定1RMなどのベスト記録を計算し直します。元の記録は変更されません。</p></div>
       <div class="card"><h4>🛡️ データ整合性センター</h4><p>保存件数・動作環境・最新バックアップの状態をまとめて確認し、バックアップ内容とSHA-256を検証できます。確認だけでは記録を変更しません。</p></div>
 
       <div class="tip-box">
@@ -1038,7 +1045,7 @@
 
     <section id="theme">
       <div class="section-label">Settings</div>
-      <h2>🌓 外観とカラーテーマ <span class="badge-new">NEW</span></h2>
+      <h2>🌓 外観とカラーテーマ</h2>
       <div class="accent-line"></div>
 
       <p>「プロフィール」→「設定」→「一般」で、画面の明るさとアクセントカラーを別々に選べます。</p>
@@ -1066,7 +1073,7 @@
       <div class="card"><h4>A. ゴミ箱を確認してください</h4><p>誤ってセッションを削除した場合、ワークアウトタブのメニュー →「ゴミ箱」を開き、対象の記録を右にスワイプして「復元」をタップします。</p></div>
 
       <h3>統計グラフが正しく表示されない</h3>
-      <div class="card"><h4>A. 保存状態と集計期間を確認してください</h4><p>完了チェックの有無にかかわらず、保存した記録が統計に反映されます。保存エラーと表示期間を確認し、それでも表示が一致しない場合はプロフィール → 設定 → メンテナンス・データ管理 →「統計情報を再計算」を実行してください。</p></div>
+      <div class="card"><h4>A. 保存状態と集計期間を確認してください</h4><p>完了チェックの有無にかかわらず、保存した記録が統計に反映されます。保存エラーの有無と表示期間を確認してください。ベスト記録が実際の記録と合わない場合は、プロフィール → 設定 → メンテナンス・データ管理 →「全データ再計算」を実行できます。</p></div>
 
       <h3>保存エラーが表示された／入力内容が反映されない</h3>
       <div class="card"><h4>A. エラーの案内を確認してください</h4><p>エラーが表示された場合は保存済みとは扱わず、入力内容を確認して画面の案内に従って再試行してください。問題が続く場合は、BUFFのバージョン・端末・OS・操作手順・エラー文を添えて<a href="support.html" style="color:var(--accent)">サポート</a>へご連絡ください。</p></div>
@@ -1078,7 +1085,7 @@
       <div class="card"><h4>A. v2.6.0 で大幅に視認性を改善しました</h4><p>v2.6.0 ではライト/ダーク両モードでのコントラストを徹底的に調整しています。それでも特定箇所で読みにくい場合は、レビューや連絡先からお知らせください。</p></div>
 
       <h3>HealthKitとデータが一致しない</h3>
-      <div class="card"><h4>A. 同期プレビューで差分を確認してください</h4><p>プロフィール → 設定 → ヘルスケア連携 から手動同期を実行すると、取り込み・書き出し・競合内容を確認できます。両方にデータがある日は、BUFF側またはヘルスケア側のどちらを採用するか選択してください。</p></div>
+      <div class="card"><h4>A. 同期プレビューで差分を確認してください</h4><p>「ヘルスケア連携」で同期対象の項目と「データ優先順位」を確認します。手動同期で「プレビュー表示」をオンにすると、反映前に両方の値を確認できます。<a href="#health-sync" style="color:var(--accent)">手動同期の手順</a></p></div>
 
       <h3>オフラインでも使えますか？</h3>
       <div class="card"><h4>A. 基本機能はオフラインで使えます</h4><p>ワークアウト記録・統計・バックアップなどはインターネット接続なしで利用できます。iCloud同期を有効にした場合だけ、対象データの同期にネットワーク接続を使用します。</p></div>
@@ -1105,7 +1112,7 @@
       <div class="card"><h4>A. 統計の「概要」で日付を選んでください</h4><p>カレンダーで日付を選ぶと、下にその日の集計と全セットの明細が表示されます。記録の確認は概要だけで行えます。編集する場合はワークアウトタブへ移動し、対象の日付を選んでください。</p></div>
 
       <h3>ワークアウトから他のタブへ移動できない・動作が重い</h3>
-      <div class="card"><h4>A. 保存中の表示や保存エラーをご確認ください</h4><p>変更した入力は保存してからタブを移動するため、保存処理中は待ち時間が生じる場合があります。保存に失敗した場合は、入力を守るためワークアウト画面に留まります。問題が続く場合は、アプリのバージョン・ビルド番号、端末・iOS、発生する操作、記録のおおよその件数を添えて<a href="support.html" style="color:var(--accent)">サポート</a>へお問い合わせください。</p></div>
+      <div class="card"><h4>A. 保存中の表示や保存エラーをご確認ください</h4><p>変更した入力は保存してからタブを移動するため、保存処理中は待ち時間が生じる場合があります。保存に失敗した場合は、入力を守るためワークアウト画面に留まります。問題が続く場合は、アプリのバージョン、端末名とOSのバージョン、発生する操作、記録のおおよその件数を添えて<a href="support.html" style="color:var(--accent)">サポート</a>へお問い合わせください。</p></div>
 
       <hr class="divider">
 
@@ -1124,12 +1131,12 @@
       <div class="changelog-entry" id="v3106">
         <div class="ver-head"><span class="ver-num">v3.10.6</span><span class="ver-date">配信後に利用可能 · ビルド522</span></div>
         <div class="change-group"><div class="group-label group-fix">記録と操作</div><ul>
-          <li>セット入力時のちらつきを軽減し、大きな文字でも体重設定とリマインダーの曜日を操作しやすく改善</li>
+          <li>セット入力時のちらつきの軽減、大きな文字での体重設定と<a href="#reminders" style="color:var(--accent)">リマインダーの曜日選択</a>の改善</li>
           <li>同じ日に複数の記録がある場合に、<a href="#session-search" style="color:var(--accent)">セッション検索</a>で選んだ記録を開けるように修正</li>
-          <li>プログラム登録時の数値入力と<a href="#interval-timer" style="color:var(--accent)">タイマープリセット</a>の追加・削除を改善</li>
+          <li><a href="#program-input" style="color:var(--accent)">プログラム登録時の数値入力</a>と<a href="#interval-timer" style="color:var(--accent)">タイマープリセット</a>の追加・削除を改善</li>
         </ul></div>
         <div class="change-group"><div class="group-label group-fix">同期と共有</div><ul>
-          <li>ヘルスケアで同じ日に測定した項目の取り込みと、同期の競合時に最新の内容を選べない場合の修正</li>
+          <li><a href="#health-sync" style="color:var(--accent)">ヘルスケアで同じ日に測定した項目の取り込み</a>と、<a href="#icloud-sync" style="color:var(--accent)">iCloud同期</a>の競合時に最新の内容を選べない場合の修正</li>
           <li><a href="#progress-photos" style="color:var(--accent)">進捗写真</a>に記録する体重を手入力と確認できる値に限定</li>
           <li>記録方式の変更前のデータを含む<a href="#csv-sharing" style="color:var(--accent)">CSVの共有前に確認</a>を追加</li>
         </ul></div>

@@ -121,7 +121,8 @@
       margin-bottom: 8px;
     }
     .hero-title span { color: var(--accent); }
-    .hero-desc { color: var(--text2); font-size: 14px; }
+    .support-links { display: flex; flex-wrap: wrap; column-gap: 20px; font-size: 14px; }
+    .support-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
 
     /* ── Sections ─── */
     section { margin-bottom: 56px; }
@@ -274,21 +275,6 @@
     }
     .page-footer a:hover { text-decoration: underline; }
 
-    /* ── New badge ─── */
-    .badge-new {
-      display: inline-block;
-      background: linear-gradient(135deg, #00D9FF, #0099cc);
-      color: #000;
-      font-family: 'Space Mono', monospace;
-      font-size: 9px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-      vertical-align: middle;
-      margin-left: 6px;
-      letter-spacing: 0.5px;
-    }
-
     /* ── Responsive ─── */
     @media (max-width: 600px) {
       .page-wrap { padding: 28px 20px 60px; }
@@ -307,7 +293,7 @@
       <span style="color:var(--text3);font-size:13px">—</span>
       <span style="color:var(--text2);font-size:13px">サポート</span>
     </div>
-    <a href="index.html" class="back-link" style="color:var(--text3);font-size:13px;text-decoration:none">← マニュアルへ戻る</a>
+    <a href="index.html" class="back-link" style="color:var(--text2);font-size:13px;text-decoration:none">← マニュアル</a>
   </div>
 
   <div class="page-wrap">
@@ -315,8 +301,8 @@
     <!-- Hero -->
     <div class="hero">
       <div class="hero-title">サポート<span>.</span></div>
-      <p class="hero-desc">「BUFF - ワークアウトトラッカー」をご利用いただきありがとうございます。<br>ご不明な点はお気軽にお問い合わせください。</p>
-      <p style="color:var(--text2);font-size:13px">v3.10.5（ビルド521）対応。v3.10.6（ビルド522）の変更は配信後にご利用いただけます。配信状況はApp Storeでご確認ください。</p>
+      <nav class="support-links" aria-label="サポートの目次"><a href="#questions">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+      <p style="color:var(--text2);font-size:13px">v3.10.5（ビルド521）をお使いの方へ<br><a href="index.html#v3106" style="color:var(--accent)">v3.10.6（ビルド522）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
     </div>
 
     <!-- アプリについて -->
@@ -357,7 +343,7 @@
           <p>BUFF内に保存したバックアップの日時と内容を確認して復元できます。ファイルアプリなどに書き出したJSONからの復元にも対応しています。</p>
         </div>
         <div class="card">
-          <h4>❤️ ヘルスケア連携 <span class="badge-new">NEW</span></h4>
+          <h4>❤️ ヘルスケア連携</h4>
           <p>身体データの取り込み・書き出し・競合内容を同期前にプレビューできます。ワークアウト時間はBUFFで計測して保存するか、Apple Watchなどの既存ワークアウトと対応付けます。</p>
         </div>
         <div class="card">
@@ -396,7 +382,7 @@
         <li><strong>セット複製</strong>　— セット行の「複製」ボタンで入力済みのセットを素早く追加</li>
         <li><strong>種目の並び替え</strong>　— 種目カードを長押ししてドラッグで並び替え可能</li>
         <li><strong>種目・セットの表示順</strong>　— プロフィールタブ → 設定 → ワークアウト設定で、それぞれ「新しい順」「古い順」を選択</li>
-        <li><strong>フローティングタイマー</strong><span class="badge-new">NEW</span>　— タイマー起動中はワークアウト画面下部にミニタイマーが常時表示</li>
+        <li><strong>フローティングタイマー</strong>　— タイマー起動中はワークアウト画面下部にミニタイマーが常時表示</li>
         <li><strong>日ごとの記録を確認</strong>　— 統計 → 概要のカレンダーで日付を選択すると、全種目・全セットの明細を閲覧できます。内容の編集はワークアウトタブで対象の日付を選んで行います</li>
         <li><strong>週間目標やレポートを確認</strong>　— 統計 → 振り返りへ移動。「部位バランス」「累計の統計」は必要なときに開けます</li>
         <li><strong>ワークアウト画像を共有</strong>　— ワークアウトのメニュー →「画像で共有」で、テンプレート・サイズとプレビューを確認して共有。記録が多い場合は複数枚に分割します</li>
@@ -404,20 +390,20 @@
         <li><strong>前回・次回ナビゲーション</strong>　— ワークアウト／統計タブで前回・次回のトレーニング日にワンタップ移動</li>
         <li><strong>お気に入り種目</strong>　— よく使う種目・テンプレートをお気に入りに追加して素早くアクセス</li>
         <li><strong>ヘルスケア連携</strong>　— プロフィールタブ → 設定 → ヘルスケア連携からAppleヘルスケアとの同期を設定。手動同期では差分と競合をプレビューできます</li>
-        <li><strong>iCloud同期</strong>　— プロフィールタブ → 設定 → iCloud同期で有効化。設定画面から「今すぐ同期」や「同期データを確認」を利用できます</li>
+        <li><strong>iCloud同期</strong>　— プロフィールタブ → 設定 → iCloud同期で有効化。「今すぐ同期」で手動でも同期できます。競合があるときは「同期データを確認」が表示されます</li>
         <li><strong>場所・器具の登録</strong>　— プロフィール → 設定 → ワークアウト設定 →「場所・器具／いつもの条件」</li>
         <li><strong>登録重量の候補</strong>　— 器具の重量を登録し、設定 → ワークアウト設定 →「登録重量を候補から選ぶ」をON（初期状態はOFF）</li>
         <li><strong>過去の週目標</strong>　— 統計 → 振り返り →「過去の週目標を確認」から保存内容と週の区切りを確認して復元</li>
         <li><strong>タイマープリセット</strong>　— タイマー画面の「プリセットを管理」で、よく使う休憩時間を追加・削除（最大10件）</li>
         <li><strong>入力モード切り替え</strong>　— プロフィールタブ → 設定 → ワークアウト設定 →「テキスト入力モード」で、キーボード入力とダイヤル入力を切り替え</li>
         <li><strong>種目検索</strong>　— 種目タブの検索バーで種目名・主動筋・補助筋を横断検索</li>
-        <li><strong>一括編集</strong><span class="badge-new">NEW</span>　— 種目タブの編集モードで複数種目を選択し、一括アーカイブ・ジム/家設定が可能</li>
+        <li><strong>一括編集</strong>　— 種目タブの編集モードで複数種目を選択し、一括アーカイブ・ジム/家設定が可能</li>
         <li><strong>初期種目の復元</strong>　— 設定 → メンテナンス・データ管理 → 「初期種目を復元」で削除・アーカイブした初期種目を復元</li>
       </ul>
     </section>
 
     <!-- よくある質問 -->
-    <section>
+    <section id="questions" style="scroll-margin-top:80px">
       <div class="section-label">FAQ</div>
       <h2>よくある質問</h2>
 
@@ -436,8 +422,11 @@
       <p class="faq-q">複数週のプログラムはどうやって作りますか？</p>
       <p class="faq-a">今日のワークアウトの「複数週の計画を作成」を選び、名前と実施するルーティンを指定して「プログラムを登録」をタップします。保存済みのプログラムがある場合は「プログラム」の右上の＋から作成します。詳しくは<a href="index.html#programs" style="color:var(--accent)">複数週のプログラム</a>をご覧ください。</p>
 
+      <p class="faq-q">「プログラムを登録」を押せないときは？</p>
+      <p class="faq-a">名前を入力し、ルーティンを1つ以上選んでください。「回数を伸ばしてから重量を増やす」を選んだ場合は、回数の下限・上限と重量刻みを確認します。RPE上限は任意です。<a href="index.html#program-input" style="color:var(--accent)">入力例と重量刻みが必要な場合</a></p>
+
       <p class="faq-q">「種目を追加」はどこにありますか？</p>
-      <p class="faq-a">v3.10.3では、ワークアウトの「今日のメニュー」の下に横幅いっぱいに表示されます。一覧か検索から選ぶと、最初のセットに移ります。</p>
+      <p class="faq-a">ワークアウトの「今日のメニュー」の下に横幅いっぱいに表示されます。一覧か検索から選ぶと、最初のセットに移ります。</p>
 
       <p class="faq-q" id="set-actions" style="scroll-margin-top:80px">同じ重量で回数だけ変えるには？</p>
       <p class="faq-a">入力した行の「複製」を使います。空の行は「セットを追加」、過去の記録を取り込むときは「前回の…を使用」を選びます。薄い数字は入力例や前回値です。v3.10.5からは、テキスト入力モードで筋力種目の重量や回数を入力中にその行を複製すると、新しい行で回数を続けて入力できます。毎回空欄にするには、ワークアウト設定の「セット複製時に回数を空にする」をオンにします。<a href="index.html#set-actions" style="color:var(--accent)">セット入力の手順</a></p>
@@ -449,13 +438,13 @@
       <p class="faq-a">入力した記録は自動保存され、チェックなしでも集計されます。チェックは任意の目印です。プロフィール → 設定 → ワークアウト設定で「セット完了チェックを表示」と「完了でレストタイマー開始」を個別に変更できます。</p>
 
       <p class="faq-q">休憩中に次のセットを入力できますか？</p>
-      <p class="faq-a">はい。完了時の自動開始には種目ごとの休憩時間を使い、未設定なら既定時間を使います。手動で始めるには種目の「タイマー」をタップします。v3.10.5では画面下の残り時間から詳細を開き、右端のボタンから直接停止できます。開閉だけでは計測はやり直しになりません。<a href="index.html#interval-timer" style="color:var(--accent)">時間の変更とプリセット</a></p>
+      <p class="faq-a">はい。完了時の自動開始には種目ごとの休憩時間を使い、未設定なら既定時間を使います。手動で始めるには種目の「タイマー」をタップします。画面下の残り時間から詳細を開き、右端のボタンから直接停止できます。開閉だけでは計測はやり直しになりません。<a href="index.html#interval-timer" style="color:var(--accent)">時間の変更とプリセット</a></p>
 
       <p class="faq-q">v3.10.0で、過去の記録やタイマーはどう変わりましたか？</p>
       <p class="faq-a">v3.10.0では、以前の筋トレ記録も「前回」の最高値選択に使えます。セッション検索からは削除済みの種目名やメモが除かれます。インターバルタイマーは設定した終了時刻まで計測します。身体データ、共有画像、CSV、バックアップの変更は<a href="index.html#v3100" style="color:var(--accent)">v3.10.0の更新履歴</a>をご確認ください。</p>
 
       <p class="faq-q">種目を追加したあと、入力欄が選ばれない</p>
-      <p class="faq-a">v3.10.3では、一覧でも検索でも、選んだ種目の最初のセットが見える位置に移動します。テキスト入力モードでは選択シートを閉じたあと、筋力種目は重量、自重で追加重量がないセットは回数、有酸素種目は時間が対象です。登録重量の候補選択を使っている場合は、その方式で入力します。<a href="index.html#first-input-focus" style="color:var(--accent)">入力方法の説明</a>をご確認ください。症状が続く場合は、入力欄をタップして入力し、端末・iOS・アプリのバージョンと発生した操作を添えてお問い合わせください。</p>
+      <p class="faq-a">一覧でも検索でも、選んだ種目の最初のセットが見える位置に移動します。テキスト入力モードでは選択シートを閉じたあと、筋力種目は重量、自重で追加重量がないセットは回数、有酸素種目は時間が対象です。登録重量の候補選択を使っている場合は、その方式で入力します。<a href="index.html#first-input-focus" style="color:var(--accent)">入力方法の説明</a>をご確認ください。症状が続く場合は、入力欄をタップして入力し、端末・iOS・アプリのバージョンと発生した操作を添えてお問い合わせください。</p>
 
       <p class="faq-q">「トレーニングする場所」の案内を非表示にできますか？</p>
       <p class="faq-a">初回案内で「記録を始める」を選ぶと、そのままワークアウトが開きます。場所や器具はプロフィール → 設定 → ワークアウト設定 →「場所・器具／いつもの条件」で登録・変更できます。以前の版で案内が表示される場合は「スキップ」で閉じられます。</p>
@@ -490,6 +479,9 @@
       <p class="faq-q">統計のレポートや殿堂が見つからない</p>
       <p class="faq-a">週次・月間・年間レポートと週間目標は「振り返り」タブにまとまりました。「部位バランス」「累計の統計」は折りたたみ表示で、開閉状態は次回起動時も保持されます。称号を一覧にした「殿堂」の表示は廃止しました。</p>
 
+      <p class="faq-q">セットの入力中に画面がちらつくときは？</p>
+      <p class="faq-a">v3.10.6では、ワークアウト操作時のちらつきを抑える改善を行いました。更新後も続く場合は、入力・複製・削除など、どの操作でどの部分がちらつくかを<a href="#contact" style="color:var(--accent)">お問い合わせ窓口</a>へお知らせください。記録を消去する必要はありません。</p>
+
       <p class="faq-q">ワークアウトから他のタブへ移動できない・動作が重い</p>
       <p class="faq-a">変更した入力は保存してからタブを移動します。保存中にタブを選び直した場合は、最後に選んだタブへ移動します。保存エラーが表示される場合は、入力を保護するためワークアウト画面に留まります。症状が続く場合は下記の窓口へお問い合わせください。原因確認のためにアプリを削除したり、記録を消去したりする必要はありません。</p>
 
@@ -498,6 +490,9 @@
 
       <p class="faq-q">別の端末でiCloudの記録を使うには？</p>
       <p class="faq-a">同じApple Accountでサインインし、プロフィールタブ → 設定 → iCloud同期を有効にします。初回の選択画面で「iCloudの内容」を選びます。既に記録がある端末でも、端末とiCloudの記録を残して同期します。同じ記録の内容が異なる場合は確認してから反映します。参加できない案内が出た場合は、記録を削除せずバックアップを作成してください。詳しくは<a href="index.html#icloud-sync" style="color:var(--accent)">マニュアルのiCloud同期</a>をご覧ください。</p>
+
+      <p class="faq-q">iPhoneとiPadで変更した内容が異なるときは？</p>
+      <p class="faq-a">同期が有効で競合があるときは、プロフィール → 設定 →「iCloud同期」に「同期データを確認」が表示されます。開いて「この端末の内容」と「iCloudの内容」を比べ、反映する側を選びます。迷ったら「あとで」で保留できます。<a href="index.html#icloud-sync" style="color:var(--accent)">同期の対象と設定方法</a></p>
 
       <p class="faq-q">追加重量0kgなのにボリュームが0になるのは？</p>
       <p class="faq-a">「追加重量のみ」は体重を含めず、追加した重量×回数で集計します。0kgでも回数の実績は保存され、種目の履歴で総回数・1セット最多などの推移を確認できます。3kg×30回なら追加重量ボリュームは90kgです。<a href="index.html#bodyweight" style="color:var(--accent)">記録方式と過去の記録への適用</a>もご確認ください。</p>
@@ -521,10 +516,13 @@
       <p class="faq-a">v3.10.6からは、種目の記録方式を変更する前のデータがCSVに含まれるとき、共有前に確認が表示されます。以前のメモや体重を渡したくない場合は「キャンセル」を選んでください。</p>
 
       <p class="faq-q">ヘルスケアアプリのデータを変更したい場合は？</p>
-      <p class="faq-a">ヘルスケア側のデータを直接変更したい場合は、Appleのヘルスケアアプリ内で編集してください。次回同期時に差分が表示され、BUFFへ取り込む内容を確認できます。</p>
+      <p class="faq-a">ヘルスケア側のデータを直接変更したい場合は、Appleのヘルスケアアプリ内で編集してください。BUFFへの反映前に値を確認するには、手動同期の「プレビュー表示」をオンにしてください。<a href="index.html#health-sync" style="color:var(--accent)">同期前に測定値を確認する方法</a></p>
 
       <p class="faq-q">データを削除するには？</p>
       <p class="faq-a">セッションを削除するには、ワークアウト右上のメニューで「このセッションを削除」→「ゴミ箱に入れる」を選びます。誤って削除したときは同じメニューの「ゴミ箱」を開き、対象を右にスワイプして「復元」をタップします。ヘルスケア側のデータはAppleのヘルスケアアプリで管理してください。</p>
+
+      <p class="faq-q">指定した曜日にリマインダーが届かないときは？</p>
+      <p class="faq-a">プロフィール → 設定 →「一般」で「トレーニングリマインダー」をオンにし、「曜日」と「時刻」を確認します。通知を許可していない場合は、端末の「設定」→「アプリ」→「BUFF」→「通知」で許可してください。<a href="index.html#reminders" style="color:var(--accent)">曜日の選び方と連続記録のリマインド</a></p>
 
       <p class="faq-q">Dynamic Islandにタイマーが表示されない</p>
       <p class="faq-a">プロフィールタブ → 設定 → 一般で「ダイナミックアイランド」を有効にし、iOSの設定アプリでBUFFのライブアクティビティが許可されているか確認してください。Dynamic Islandに対応していない機種では、ロック画面に表示されます。</p>
@@ -545,12 +543,12 @@
     </section>
 
     <!-- お問い合わせ -->
-    <section>
+    <section id="contact" style="scroll-margin-top:80px">
       <div class="section-label">Contact</div>
       <h2>お問い合わせ</h2>
       <p>アプリに関するご質問、ご要望、不具合報告などがございましたら、お気軽にご連絡ください。</p>
 
-      <p>不具合のご連絡には、アプリのバージョン・ビルド番号、端末名・iOSのバージョン、問題が起きる操作、記録のおおよその件数を添えてください。画像を添付する場合は、個人情報が写っていないことをご確認ください。</p>
+      <p>アプリのバージョンは、プロフィール → 設定 →「更新履歴・マニュアル・サポート等」の上部で確認できます。端末名、OSのバージョン、問題が起きる操作とあわせてお知らせください。画像を添付する場合は、氏名や身体データなどが写っていないことをご確認ください。</p>
 
       <div class="contact-card">
         <h3 style="margin-top:0;margin-bottom:12px">📧 メール</h3>

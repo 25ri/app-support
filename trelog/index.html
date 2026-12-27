@@ -193,7 +193,7 @@
 <div id="main">
   <div class="top-bar">
     <h1>USER MANUAL</h1>
-    <span class="version-badge">v3.10.6 対応</span>
+    <span class="version-badge">v3.10.7 対応</span>
   </div>
 
   <div class="content" id="top">
@@ -205,7 +205,7 @@
         基本機能はオフラインで使え、必要な場合だけiCloud同期を有効にできます。
       </p>
       <div class="studio-store-action"><a class="studio-store-link" href="https://apps.apple.com/jp/app/id6759157626">App Storeで見る</a></div>
-      <p style="font-size:13px;color:var(--text2);">v3.10.5（ビルド521）をお使いの方へ<br><a href="#v3106" style="color:var(--accent)">v3.10.6（ビルド522）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
+      <p style="font-size:13px;color:var(--text2);">v3.10.6（ビルド522）をお使いの方へ<br><a href="#v3107" style="color:var(--accent)">v3.10.7（ビルド523）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
       <div class="tab-badges">
         <span class="tab-badge">👤 プロフィール</span>
         <span class="tab-badge">📊 統計</span>
@@ -617,6 +617,7 @@
       <h3 id="first-input-focus" style="scroll-margin-top:88px">種目・セット追加後の入力</h3>
       <p>テキスト入力モードでは、一覧または検索から種目を選ぶと、追加した種目の最初のセットが表示され、入力欄が選ばれます。通常の筋力種目は重量、追加重量のない自重セットは回数、有酸素種目は時間から入力できます。登録重量の候補選択を有効にしている場合は、その入力方法で値を選びます。</p>
       <p>種目・セットの並び順は、プロフィール → 設定 → ワークアウト設定で「新しい順」「古い順」から選べます。どちらの順でも、種目を追加すると最初のセットが見える位置に移動します。</p>
+      <p>「今日の計画」から実際の重量や回数を記録するには、種目を開いて「数値を入力」をタップします。v3.10.7では、種目を追加したときも計画から入力するときも、入力欄まで滑らかにスクロールします。</p>
 
       <h3>登録した重量から選ぶ</h3>
       <p>場所・器具に使える重量を登録すると、重量欄から候補を選べます。プロフィール → 設定 → ワークアウト設定 →「登録重量を候補から選ぶ」をONにすると、テキスト入力モードで器具の重量設定がある場合に候補を表示します。初期状態はOFFで、候補がない場合は有効にできません。手入力にも切り替えられます。</p>
@@ -631,7 +632,7 @@
       <table>
         <tr><th>ボタン</th><th>動作</th></tr>
         <tr><td>完了チェック（表示を有効にした場合）</td><td>完了の目印。設定に応じてレストタイマーを開始</td></tr>
-        <tr><td>メモ</td><td>そのセット専用のメモを記録</td></tr>
+        <tr><td>メモ</td><td>そのセット専用のメモを記録。v3.10.7では、メモ欄を開いた後の余分なスクロールを抑えます。</td></tr>
         <tr><td>種別（上級者モード時）</td><td>通常・ウォームアップ・ドロップ・限界・レストポーズを選択</td></tr>
         <tr><td>複製／前回の値を使用</td><td>入力済みのセットを複製できます。最初の未入力のワーキングセットでは、表示された前回値を使えます</td></tr>
         <tr><td>削除</td><td>そのセットを削除</td></tr>
@@ -1128,8 +1129,15 @@
 
       <p>主要なバージョンの更新内容です。配信状況はApp Storeでご確認ください。3.0.0以降の番号は見直し後の番号を記載し、過去の配布時の番号を括弧内に併記しています。</p>
 
+      <div class="changelog-entry" id="v3107">
+        <div class="ver-head"><span class="ver-num">v3.10.7</span><span class="ver-date">配信後に利用可能 · ビルド523</span></div>
+        <div class="change-group"><div class="group-label group-fix">ワークアウトの入力</div><ul>
+          <li>種目を選んだときや「今日の計画」で「数値を入力」を選んだときに、<a href="#first-input-focus" style="color:var(--accent)">入力欄までのスクロール</a>を滑らかにする改善</li>
+          <li>セットのメモ欄を開いた後の余分なスクロールの軽減</li>
+        </ul></div>
+      </div>
       <div class="changelog-entry" id="v3106">
-        <div class="ver-head"><span class="ver-num">v3.10.6</span><span class="ver-date">配信後に利用可能 · ビルド522</span></div>
+        <div class="ver-head"><span class="ver-num">v3.10.6</span><span class="ver-date">ビルド522</span></div>
         <div class="change-group"><div class="group-label group-fix">記録と操作</div><ul>
           <li>セット入力時のちらつきの軽減、大きな文字での体重設定と<a href="#reminders" style="color:var(--accent)">リマインダーの曜日選択</a>の改善</li>
           <li>同じ日に複数の記録がある場合に、<a href="#session-search" style="color:var(--accent)">セッション検索</a>で選んだ記録を開けるように修正</li>

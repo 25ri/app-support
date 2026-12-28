@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fotrailのプライバシーポリシー。位置情報、選択した写真、Exif撮影情報は端末内で処理し、開発者の独自サーバーへ送信しません。">
+  <meta name="description" content="Fotrailのプライバシーポリシー。位置情報、写真、Exif撮影情報の取り扱いと、3.0.0以降のフォトウォークで任意に利用できる健康データやモーションの履歴について説明します。">
   <title>プライバシーポリシー — Fotrail</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="../assets/studio-link.css">
@@ -18,14 +18,15 @@
     <header class="hero">
       <span class="eyebrow">プライバシーポリシー</span>
       <h1 class="gradient-text">あなたの軌跡は、<br>あなたのもの。</h1>
-      <p class="lead">最終更新日：2026年8月3日</p>
+      <p class="lead">最終更新日：2026年12月28日</p>
     </header>
 
     <section class="section">
       <div class="content-card">
         <h2>1. 基本方針</h2>
         <p>Fotrail（以下「本アプリ」）は、撮影中の位置情報を記録してGPXを生成し、写真の撮影時刻とGPSログの照合、写真への位置情報追加、写真付きルート共有を行うアプリです。本アプリはローカルファーストで動作し、<strong>位置情報、写真、Exif撮影情報、照合結果、GPXを開発者の独自サーバーへ送信しません。</strong></p>
-        <p>本アプリは独自アカウント、広告、第三者追跡、行動分析を使用しません。</p>
+        <p>本アプリは独自アカウントを使用せず、広告の表示、第三者による追跡、アプリの利用状況の分析を行いません。</p>
+        <p><a href="#photo-walk">フォトウォークと健康データの取り扱い（3.0.0以降）</a></p>
       </div>
 
       <div class="content-card">
@@ -37,6 +38,31 @@
 
         <h3>端末内の記録データ</h3>
         <p>位置情報ログ、記録名、記録メモ、カメラ設定、撮影メモ、生成したGPX、iCloud保存状態、写真照合ジョブ、撮影ルート共有用の添付情報を端末内に保存します。</p>
+
+        <h3 id="photo-walk">フォトウォークと健康データ（3.0.0以降）</h3>
+        <p>フォトウォークでは、撮影中の運動量を記録ごとに確認し、月ごと・年ごとに振り返れます。歩いた距離と時間はGPS記録から推定します。撮影日数や写真の枚数は、記録に残した撮影メモ、参考写真、撮影ルートに添付した写真の情報から集計します。</p>
+        <p><strong>Appleの「ヘルスケア」と「モーションとフィットネス」の連携は任意で、初期設定はどちらもオフです。</strong>Fotrailの「設定」→「フォトウォーク」で機能をオンにしたときに、必要な読み取り許可を求めます。許可しなくてもGPS記録、写真の照合、歩行距離と時間の確認ができます。</p>
+        <ul>
+          <li><strong>活動量を表示</strong>　「ヘルスケア」で読み取りを許可した歩数、上った階数、アクティブエネルギーを歩いた区間に合わせて集計します。歩数は歩行の判定にも使います。</li>
+          <li><strong>平均心拍数を表示</strong>　この機能を選んだときだけ、許可された心拍数を読み取り、歩行中の平均を表示します。</li>
+          <li><strong>消費カロリーを推定</strong>　この機能を選んだときだけ、体重の読み取り許可を求めます。アクティブエネルギーが得られない区間では、歩行時点以前に記録された体重と歩行速度、歩行時間から消費カロリーを推定します。</li>
+          <li><strong>モーションとフィットネス</strong>　別途許可すると、iPhoneの動きの履歴をGPS記録と照らし合わせ、歩行、停止、乗り物での移動を区別します。</li>
+        </ul>
+        <p>健康データ、モーションの履歴、活動量の集計結果は表示のために端末内だけで処理します。Fotrailはこれらを保存せず、外部への送信や第三者への提供を行いません。iCloud Driveへの保存、GPX、撮影ルートの共有、完全バックアップにも含めません。「ヘルスケア」への書き込みや元のデータの削除も行いません。</p>
+        <p>各機能をオフにすると、Fotrailでの利用が止まります。iOSのアクセス権は別に管理され、いつでも変更または取り消せます。健康データは「ヘルスケア」アプリのプロフィールから「アプリ」→「Fotrail」を開き、項目ごとに設定できます。モーションはiPhoneの「設定」→「プライバシーとセキュリティ」→「モーションとフィットネス」で設定できます。</p>
+        <details lang="en">
+          <summary>Photo Walk and health data (version 3.0.0 or later)</summary>
+          <p>Photo Walk estimates walking distance and time from your GPS track. You can review your activity for each recording, by month or by year. Fotrail uses shooting notes, reference photos and photos attached to your routes to count shooting days and photos.</p>
+          <p><strong>Apple Health and Motion &amp; Fitness are optional and off by default.</strong> Fotrail requests read access when you turn on a feature in Settings → Photo Walk (<span lang="ja">「設定」→「フォトウォーク」</span>). You can still record routes, match photos to locations and see walking distance and time without granting access.</p>
+          <ul>
+            <li><strong>Activity totals.</strong> Fotrail uses the Apple Health data you allow it to read to total steps, flights climbed and active energy during walking segments. Step counts also help identify when you were walking.</li>
+            <li><strong>Average heart rate.</strong> Fotrail reads heart rate only if you select this option and grant access. It displays your average heart rate while walking.</li>
+            <li><strong>Calorie estimates.</strong> Only this option requests access to your weight. If active energy is missing for a segment, Fotrail estimates calories burned using your walking speed, duration and a weight recorded at or before the time of the walk.</li>
+            <li><strong>Motion &amp; Fitness.</strong> With separate permission, Fotrail compares your iPhone’s motion history with your GPS track to distinguish walking, stops and travel by vehicle.</li>
+          </ul>
+          <p>Fotrail processes health data, motion history and activity summaries on your device for display only. It does not retain them, send them off your device or share them with third parties. It excludes them from iCloud Drive, GPX files, shared routes and Fotrail backups. Fotrail never writes to or deletes data from Apple Health.</p>
+          <p>Turning a feature off stops Fotrail from using the associated data. To change or revoke iOS permissions separately, open your profile in Apple Health and select Apps → Fotrail to manage individual data types. For motion data, go to Settings → Privacy &amp; Security → Motion &amp; Fitness on your iPhone.</p>
+        </details>
 
         <h3>参考写真とカメラ</h3>
         <p>GPS記録中にユーザーがカメラ操作を選んだ場合だけ、デジタルカメラ等で撮る写真の構図や場所を確認するための参考写真を撮影できます。参考写真、撮影時刻、GPS地点、測位精度は、対応する記録へ端末内保存します。</p>
@@ -89,6 +115,7 @@
         <ul>
           <li>現在地に基づく記録名候補の表示</li>
           <li>GPSルートの記録、一時停止、再開、復元、表示</li>
+          <li>フォトウォークでの歩行区間の推定と、記録ごと・月ごと・年ごとの活動量の表示（3.0.0以降）</li>
           <li>GPXの生成、再生成、読み込み、共有</li>
           <li>ユーザーが選んだiCloud Driveへの保存と再試行</li>
           <li>参考写真、撮影メモ、記録メモの保存と表示</li>
@@ -97,13 +124,13 @@
           <li>写真位置情報の変更結果、再試行、取り消し状態の保持</li>
           <li>写真付きルートの作成、共有、完全バックアップと復元</li>
         </ul>
-        <p>本アプリは、取り扱う情報を広告、第三者追跡、行動ターゲティング、行動分析に使用しません。</p>
+        <p>本アプリは、取り扱う情報を広告、第三者追跡、行動ターゲティング、アプリの利用状況の分析に使用しません。</p>
       </div>
 
       <div class="content-card">
         <h2>7. 第三者への提供とAppleのサービス</h2>
-        <p>開発者は、本アプリで扱う位置情報、写真、Exif撮影情報、GPXを第三者へ販売・提供しません。ユーザーがiOSの共有画面を使って項目を共有した場合、その共有先での取り扱いは共有先の規約に従います。</p>
-        <p>ユーザーが選択した機能に応じて、AppleのCore Location、MapKit、写真ライブラリ、iCloud Drive、iOS共有機能を使用します。Appleによる情報の取り扱いにはAppleの規約とプライバシーポリシーが適用されます。</p>
+        <p>開発者は、本アプリで扱う位置情報、写真、Exif撮影情報、GPX、健康データ、モーションの履歴を第三者へ販売・提供しません。ユーザーがiOSの共有画面を使って項目を共有した場合、その共有先での取り扱いは共有先の規約に従います。</p>
+        <p>ユーザーが選択した機能に応じて、AppleのCore Location、MapKit、写真ライブラリ、iCloud Drive、iOS共有機能を使用します。3.0.0以降では「ヘルスケア」と「モーションとフィットネス」も選べます。Appleによる情報の取り扱いにはAppleの規約とプライバシーポリシーが適用されます。</p>
       </div>
 
       <div class="content-card">

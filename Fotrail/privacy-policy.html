@@ -48,7 +48,9 @@
           <li><strong>消費カロリーを推定</strong>　この機能を選んだときだけ、体重の読み取り許可を求めます。アクティブエネルギーが得られない区間では、歩行時点以前に記録された体重と歩行速度、歩行時間から消費カロリーを推定します。</li>
           <li><strong>モーションとフィットネス</strong>　別途許可すると、iPhoneの動きの履歴をGPS記録と照らし合わせ、歩行、停止、乗り物での移動を区別します。</li>
         </ul>
-        <p>健康データ、モーションの履歴、活動量の集計結果は表示のために端末内だけで処理します。Fotrailはこれらを保存せず、外部への送信や第三者への提供を行いません。iCloud Driveへの保存、GPX、撮影ルートの共有、完全バックアップにも含めません。「ヘルスケア」への書き込みや元のデータの削除も行いません。</p>
+        <p>ライブアクティビティの「歩行情報を表示」は初期設定でオフです。オンにするとGPSから判定した歩行時間を表示します。「歩数を表示」を選ぶと「モーションとフィットネス」から記録中のiPhoneの歩数を取得します。「推定カロリーを表示」を選ぶと、記録開始時点までに「ヘルスケア」に記録された体重を一時的にメモリ上で利用し、歩く速さと時間から消費カロリーを推定します。これらは記録終了後の集計とは別に設定できます。</p>
+        <p>歩行時間と選んだ項目の数値は、iOSのライブアクティビティを通じてロック画面やDynamic Island、連携端末にも表示される場合があります。体重や心拍数そのものはライブアクティビティに渡しません。「設定」→「フォトウォーク」で「歩行情報を表示」をオフにすると、歩行情報の表示とそのためのデータ利用を停止します。</p>
+        <p>健康データ、モーションの履歴、活動量の集計結果は表示のために端末内で処理します。Fotrailはこれらをファイルに保存せず、開発者のサーバーへの送信や第三者への提供を行いません。iCloud Driveへの保存、GPX、撮影ルートの共有、完全バックアップにも含めません。「ヘルスケア」への書き込みや元のデータの削除も行いません。</p>
         <p>各機能をオフにすると、Fotrailでの利用が止まります。iOSのアクセス権は別に管理され、いつでも変更または取り消せます。健康データは「ヘルスケア」アプリのプロフィールから「アプリ」→「Fotrail」を開き、項目ごとに設定できます。モーションはiPhoneの「設定」→「プライバシーとセキュリティ」→「モーションとフィットネス」で設定できます。</p>
         <details lang="en">
           <summary>Photo Walk and health data (version 3.0.0 or later)</summary>
@@ -60,7 +62,9 @@
             <li><strong>Calorie estimates.</strong> Only this option requests access to your weight. If active energy is missing for a segment, Fotrail estimates calories burned using your walking speed, duration and a weight recorded at or before the time of the walk.</li>
             <li><strong>Motion &amp; Fitness.</strong> With separate permission, Fotrail compares your iPhone’s motion history with your GPS track to distinguish walking, stops and travel by vehicle.</li>
           </ul>
-          <p>Fotrail processes health data, motion history and activity summaries on your device for display only. It does not retain them, send them off your device or share them with third parties. It excludes them from iCloud Drive, GPX files, shared routes and Fotrail backups. Fotrail never writes to or deletes data from Apple Health.</p>
+          <p><strong>Live Activities.</strong> Walking information is off by default. If enabled, the Live Activity shows GPS-based walking time. Optional step counts use Motion &amp; Fitness data from the iPhone during recording. Optional calorie estimates use walking speed, duration and a weight reading from Apple Health at or before the start of recording. This weight is held temporarily in memory.</p>
+          <p>iOS may show walking time and the metrics you select on the Lock Screen, in the Dynamic Island and on connected devices. Fotrail never passes your weight or heart rate to the Live Activity. In Settings → Photo Walk, turn off <span lang="ja">「歩行情報を表示」</span> to stop showing walking information and using data for this display. The settings for completed recordings are separate.</p>
+          <p>Fotrail processes health data, motion history and activity summaries on your device for display only. It does not save them to files, transmit them to the developer or share them with third parties. It excludes them from iCloud Drive, GPX files, shared routes and Fotrail backups. Fotrail never writes to or deletes data from Apple Health.</p>
           <p>Turning a feature off stops Fotrail from using the associated data. To change or revoke iOS permissions separately, open your profile in Apple Health and select Apps → Fotrail to manage individual data types. For motion data, go to Settings → Privacy &amp; Security → Motion &amp; Fitness on your iPhone.</p>
         </details>
 

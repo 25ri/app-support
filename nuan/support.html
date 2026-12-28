@@ -7,6 +7,18 @@
 <h1>nuan サポート</h1>
 <p>ここでは、写真の起動時プレビュー、クラシックレンズと絞りの選び方、プリセットの調整、ロック画面で撮った写真や動画の取り込みを案内します。アプリ内でも「設定」→「ヘルプ」→「操作ガイド」から使い方を確認できます。</p>
 <p>nuanは、RAW・HEIF・JPEG写真や動画を撮影し、好きな色と質感に仕上げるiPhone向けカメラ・編集アプリです。iOS 26以降に対応します。買い切りで、RAW現像を含むすべての機能を利用できます。サブスクリプション・アプリ内課金はありません。</p>
+<h2 id="nuan-3160">写真で使える3本の新しいレンズ（3.16.0以降）</h2>
+<p>写真モードでシャッター右の「レンズ効果」を開き、中央のレンズ名をタップして選びます。撮影した写真には、ギャラリーで「編集」→「レンズとぼけ」から適用できます。</p>
+<ul>
+<li><strong>Lクラシック 40mm F2</strong>は、中央の細部を残し、周辺を柔らかく描きます。店先の看板にピントを合わせてF2とF4で撮り比べると、F4では画面の端にある窓枠もはっきりします。</li>
+<li><strong>エッジ 80mm F2.8</strong>は、タップした位置を通る帯にピントが合います。街を見下ろして道路をタップし、絞りバーの角度ボタンをタップします。スライダーで帯を道路に沿わせ、もう一度角度ボタンをタップすると絞りの調整に戻ります。絞ると帯が広がります。</li>
+<li><strong>STF 135mm F2.8</strong>は、被写体の手前と奥にある玉ぼけの縁がなめらかに薄れます。手前の花と奥の木漏れ日の間にいる人物にピントを合わせ、F2.8とF8で前後のぼけを比べてみてください。モデルにしたレンズの開放はF2.8で、透過光量はT4.5相当です。nuanでは絞りをF値で表示します。</li>
+</ul>
+<h3>エッジ 80mmで絞りを変えずにぼけを調整するには？</h3>
+<p>角度を調整するときに、スライダー右の「ティルト量」で「弱」「標準」「強」のいずれかを選ぶと、帯の外のぼけ方が変わります。「なし」を選ぶと、タップした被写体と同じ距離にピントが合います。</p>
+<p>撮影後は「レンズとぼけ」でエッジ 80mmを選び、「写真でピントを選ぶ」で帯の位置を、「帯の角度」で向きを変えられます。「ティルト量」も調整できます。</p>
+<h3>長時間露光の写真を現像するときのぼけ</h3>
+<p>3.16.0以降は、長時間露光で撮った写真を現像するときも、撮影時に記録した画角がぼけの大きさに反映されます。</p>
 <h2 id="unfinished-movie">「未完了の動画を読み込めません」と表示されたら？</h2>
 <p>録画が中断されると、動画がギャラリーに表示されないことがあります。nuanは起動時やギャラリーを開いたときに、残っている録画ファイルの取り込みを自動で再試行します。3.15.1以降は、同じ動画を読み込めなくても警告が繰り返し表示されることはありません。</p>
 <p>「設定」→「ヘルプ」→「サポート」→「撮影の取り込み状況」を開き、「取り込みを再試行」をタップしてください。「サポート・診断」と表示されている場合は、そちらから開けます。</p>
@@ -16,11 +28,12 @@
 <h2>設定のスイッチを探すには？（3.15.1以降）</h2>
 <p>設定で「QR」や「プレビュー」を検索し、目的の項目をタップします。該当するスイッチまで移動し、オン・オフの状態はそのままです。</p>
 <h2 id="nuan-3130">シャッターの目盛りが金色になるのはなぜ？（3.13.0以降）</h2>
-<p>写真の現像中は、金色の光が目盛りを時計回りに移動します。現像の残り時間は示しません。「視差効果を減らす」がオンのときは、目盛りの一部が動かずに点灯します。動画の書き出し中は、進み具合に合わせて真上から時計回りに金色の目盛りが増えます。</p>
-<p>原本の保存中や「写真」への保存中は、目盛りが全周にわたって点灯します。保存状況は撮影画面上部でも確認できます。シャッターが有効な間は、次の写真を撮れます。</p>
+<p>3.15.5以降は、写真を現像している間も、原本や「写真」に保存している間も、金色の光が時計回りに流れます。残り時間は示しません。「視差効果を減らす」がオンのときは、目盛りの一部が静止します。動画を1件書き出しているときは、進み具合に合わせて金色の目盛りが増えます。</p>
+<p>写真モードでは、シャッター中央の数字が「写真」への保存残り件数です。2件なら最初の保存が終わると「1」になり、すべて終わると数字が消えます。画面上部で現在の処理を確認できます。シャッターが有効な間は次の写真を撮れます。3.15.3以前は、原本や「写真」への保存中に目盛りが全周点灯します。</p>
 <h2 id="nuan-3120">「料理」プリセットで撮る（3.13.0以降）</h2>
 <p>撮影画面でシャッター左の仕上がり名をタップし、「料理」を選びます。ご飯やクリームの黄ばみを抑え、野菜の彩りや焼き目のつやを引き出します。ギャラリーで写真を開き、編集時に選ぶこともできます。</p>
 <p>3.15.3以降の「料理」は、白い器やご飯を明るく保ちながら、焼き目の色を深め、肉やソースのつやを引き立てます。明るい食卓で丼の一部が影になっても、麺や具材の色が見えやすくなります。以前に保存した写真や動画の仕上がりは変わりません。</p>
+<p>3.16.0以降は、暗い食卓でも食材が明るくなりすぎず、自然な陰影が残ります。</p>
 <p>斜め後ろから光が当たるようにすると、食材のつやが際立ちます。ご飯の粒やクリームの模様が白く飛びそうなときは、撮影前に「±」で少し暗くします。</p>
 <h2 id="nuan-3110">構図を保ってレンズと仕上がりを比べる（3.11.1）</h2>
 <p>以下は3.11.1の操作です。お使いのバージョンは「設定」で確認できます。</p>
@@ -98,9 +111,9 @@
 <h3>Apple ProRAWの手動露出と写真への保存</h3>
 <p>写真モードで「AUTO」をタップすると、対応するカメラ構成でシャッタースピードとISOを設定できます。3.1.0以降は、指定した設定に対応しない場合にAUTOへ戻ります。48MPで撮ったApple ProRAWを「写真」に保存できなかった場合も、DNG原本はnuanのギャラリーに残ります。「設定」→「保存・共有」で「写真の書き出し形式」をHEICまたはJPEGにし、「書き出しの用途」で「保存用」を選びます。ギャラリーで対象の写真を開き、下部の「写真に保存」をタップすると、レンズ描写を適用したまま元の解像度で書き出せます。</p>
 <h3>クラシックレンズと絞りを選ぶ</h3>
-<p>3.9.x〜3.15.3では10本、3.8.0では8本、3.3.0〜3.7.xでは7本のレンズから選べます。3.2.xでは6本、3.1.xでは5本です。「設定」→「仕上がり・編集」→「使用するレンズ」で撮影画面に出したいレンズをオンにします。写真のプレビューを上にスワイプすると「オフ」から焦点距離の短い順に切り替わり、最後のレンズの次で「オフ」に戻ります。下にスワイプすると逆順です。3.0.xでは35mmと50mmを選べます。</p>
+<p>3.16.0では<a href="#nuan-3160">新しい3本</a>を含む13本、3.9.x〜3.15.5では10本、3.8.0では8本、3.3.0〜3.7.xでは7本のレンズから選べます。3.2.xでは6本、3.1.xでは5本です。「設定」→「仕上がり・編集」→「使用するレンズ」で撮影画面に出したいレンズをオンにします。写真のプレビューを上にスワイプすると「オフ」から焦点距離の短い順に切り替わり、最後のレンズの次で「オフ」に戻ります。下にスワイプすると逆順です。3.0.xでは35mmと50mmを選べます。</p>
 <p>シャッター右のレンズボタンを左にスワイプすると次のレンズ、右にスワイプすると前のレンズに切り替わります。プレビューの左右スワイプはプリセットの切り替えです。ピント枠や太陽マークの上で上下にドラッグすると露出を調整できます。</p>
-<p>レンズボタンをタップすると絞りの調整バーが開きます。レンズ名（3.10.0以前では左端の焦点距離）をタップしてレンズを選ぶと、そのレンズの開放絞りから始まります。スライダーで一段ずつ変えるか、右端のF値をタップして一覧から絞りを選びます。効果を外すにはレンズ一覧で「オフ」を選びます。ボタンの表示は「設定」→「仕上がり・編集」→「レンズと絞りのボタンを表示」で切り替えます。</p>
+<p>レンズボタンをタップすると絞りの調整バーが開きます。レンズ名（3.10.0以前では左端の焦点距離）をタップしてレンズを選ぶと、そのレンズの開放絞りから始まります。スライダーを動かすか、右端のF値をタップして一覧から絞りを選びます。効果を外すにはレンズ一覧で「オフ」を選びます。ボタンの表示は「設定」→「仕上がり・編集」→「レンズと絞りのボタンを表示」で切り替えます。</p>
 <ul>
 <li>Lクラシック 28mm F5.6（3.2.0以降）は、建物や街角の細部を残しながら四隅を落とします。F5.6とF11で、四隅の明るさと細部を比べられます。</li>
 <li>Lクラシック 35mm F1.4はF1.4からF16まで半段刻みです。明るい窓越しの被写体をF1.4とF2.8で撮り比べると、光が暗い部分に広がる様子の違いがわかります。絞ると画面の四隅も明るくなります。</li>
@@ -177,6 +190,7 @@
 <p>フローティングを選ぶと「バーの背景の濃さ」と「調整パネルの背景の濃さ」を別々に設定できます。初期値はどちらも70%です。60〜100%で調整でき、数値を下げると写真や映像が透けて見えます。文字やアイコンの濃さは変わりません。</p>
 <p>3.5.0では、現像画面から写真を拡大し、「原本と比較」をタップすると同じ切り抜き・回転で原本を確認できます。「編集に戻る」で仕上がりに戻ります。切り替えても拡大倍率と見ている位置を保つので、ピントやぼけを同じ場所で比べられます。プリセットの一括適用や調整のペーストでは、各写真の背景ぼけを保持します。</p>
 <p>動画の「カット」では、コマの並んだタイムラインで前後を切り詰めたり、途中の不要な範囲を複数選んで削除したりできます。3.5.0では、どちらの枠もドラッグ中は通常の速さで動きます。指を離さず約0.45秒止めると微調整に切り替わり、指を離すと元の表示倍率に戻ります。削除した箇所の確認再生と取り消しもできます。</p>
+<p>3.15.5以降は、枠を長押しすると、タイムラインの上か下の空いている側に拡大表示が出ます。フローティング表示でも時刻を見ながらカット位置を調整できます。</p>
 <p>「カット」「ルック」「調整」「音声」のどの画面でも再生でき、再生中にミュートを切り替えられます。アクセシビリティの大きな文字サイズでは、調整パネル上段の左側でツールを選び、右端の矢印でパネルを開閉します。</p>
 <p>3.5.0では、写真・動画の現像画面右上の「確定」で調整をnuan内に保存します。VoiceOverでは「編集を確定」と読み上げます。共有するには、隣の共有ボタンをタップしてください。以前のバージョンでは「完了」をタップします。「写真に保存」はその時点の仕上がりを写真アプリに書き出します。書き出したあと、アプリ内の編集を破棄しても、写真ライブラリには書き出した仕上がりが残ります。閲覧画面では下部の「写真に保存」（以前のバージョンでは「保存」）からも書き出せます。写真はJPEG・HEIC、動画はMOVで書き出します。ここで選ぶ書き出し形式は撮影形式とは別の設定です。原本と編集情報は別々に保持します。</p>
 <p>1.17.1の「シネマ」は、晴れた空の青緑から地平線の淡い暖色へなめらかにつなぎ、枯草の穂先の明暗差をやわらげます。「ドラマ」は枝越しの空や水面の反射を暖かく仕上げ、木陰の緑には深みを残します。以前に撮った写真でも、編集画面で改めてプリセットを選ぶと新しい仕上がりを試せます。</p>
@@ -231,6 +245,18 @@
 <section id="english" lang="en"><h2>nuan Support</h2>
 <p>This page covers the camera preview at launch, classic lenses and aperture settings, preset adjustments, and importing photos and videos from the Lock Screen camera. You can also find the in-app guides under Settings → Help → Guides.</p>
 <p>nuan is a RAW, HEIF and JPEG camera and photo/video editor for iPhone on iOS 26 or later. One purchase includes all features, including RAW development. There are no subscriptions or in-app purchases.</p>
+<h2 id="nuan-3160-en">Three new lenses for photos (3.16.0 and later)</h2>
+<p>In Photo mode, tap Lens Effect to the right of the shutter, then tap the lens name in the center to choose a lens. To apply a lens to a photo in the gallery, open the photo and choose Edit → Lens &amp; Blur.</p>
+<ul>
+<li><strong>L Classic 40mm F2</strong> keeps fine detail in the center and softens the edges. Focus on a storefront sign and compare f/2 and f/4. Window frames near the edges look sharper at f/4.</li>
+<li><strong>Edge 80mm F2.8</strong> places a band of focus through the point you tap. Try looking down at a street and tapping the road. Tap the angle button on the aperture bar and use the slider to line up the band with the road. Tap the button again to adjust the aperture. Stopping down widens the band.</li>
+<li><strong>STF 135mm F2.8</strong> gives out-of-focus highlights soft, fading edges in both the foreground and background. Focus on a person between nearby flowers and distant sunlit leaves. Compare the blur at f/2.8 and f/8. The original lens opens to f/2.8 with light transmission equivalent to T4.5. nuan displays the aperture in f-numbers.</li>
+</ul>
+<h3>How do I adjust blur on the Edge 80mm without changing the aperture?</h3>
+<p>While adjusting the angle, tap Tilt Amount to the right of the slider. Choose Weak, Standard, or Strong to adjust blur outside the band. Choose Off to bring objects at the same distance as your subject into focus.</p>
+<p>After taking the photo, select Edge 80mm in Lens &amp; Blur. Use Choose Focus on Photo to move the band and Focus Band Angle to rotate it. You can also adjust Tilt Amount here.</p>
+<h3>Blur when editing long exposures</h3>
+<p>In 3.16.0 and later, nuan uses the field of view recorded during a long exposure to determine how much blur to apply when you edit the photo.</p>
 <h2 id="unfinished-movie-en">What if I see “An unfinished video could not be opened”?</h2>
 <p>If a recording was interrupted, the video may be missing from Gallery. When you open nuan or Gallery, nuan automatically tries to import any remaining recording files. Starting in 3.15.1, you won’t see repeated alerts if the same video still can’t be opened.</p>
 <p>Open Settings → Help → Support → Capture import status and tap Retry Import. If you see Support &amp; Diagnostics, open Capture import status from there.</p>
@@ -240,11 +266,12 @@
 <h2>How do I find a switch in Settings? (3.15.1 and later)</h2>
 <p>Search Settings for “QR” or “preview” and tap a result. nuan scrolls to the switch without changing its setting.</p>
 <h2 id="nuan-3130-en">Why do the marks around the shutter turn gold? (3.13.0 and later)</h2>
-<p>Gold marks sweep clockwise while a photo develops. The sweep does not indicate time remaining. With Reduce Motion on, a section stays lit. During video export, the marks fill clockwise from the top to show progress.</p>
-<p>The entire ring lights up while nuan saves an original or adds a copy to Photos. Check the status at the top of the camera screen for details. You can take another photo whenever the shutter is enabled.</p>
+<p>Starting in 3.15.5, gold marks sweep clockwise while nuan develops a photo, saves an original, or adds a copy to Photos. The sweep does not indicate time remaining. With Reduce Motion on, the marks stay still. When exporting a single video, the marks fill clockwise to show progress.</p>
+<p>In Photo mode, the number on the shutter tells you how many items are left to save to Photos. If you have two, the number drops to one after the first save and disappears after the second. Check the top of the camera screen for the current step. You can take another photo whenever the shutter is enabled. In 3.15.3 and earlier, the entire ring lights up while saving.</p>
 <h2 id="nuan-3120-en">Using the Food preset (3.13.0 and later)</h2>
 <p>Tap the preset name to the left of the shutter and choose Food. It reduces yellow casts on rice and cream and brings out fresh greens and the sheen of grilled food. You can also choose Food when editing a photo in the gallery.</p>
 <p>In 3.15.3 and later, Food keeps white plates and rice bright, deepens golden crusts, and brings out the sheen of meat and sauces. At a brightly lit table, it also brings out the color of noodles and toppings on the shaded side of a bowl. Previously saved photos and videos keep their original look.</p>
+<p>In 3.16.0 and later, Food preserves natural shadows in dim light without making the food too bright.</p>
 <p>Let light fall on the food from slightly behind and to one side to bring out its sheen. If individual grains of rice or swirls of cream start to lose detail, tap ± and lower the exposure slightly before taking the photo.</p>
 <h2 id="nuan-3110-en">Compare lenses and looks without reframing (3.11.1)</h2>
 <p>These instructions apply to version 3.11.1. Check your installed version in Settings.</p>
@@ -322,9 +349,9 @@
 <h3>Manual exposure and saving Apple ProRAW to Photos</h3>
 <p>In Photo mode, tap AUTO to set shutter speed and ISO on supported camera configurations. In version 3.1.0 and later, the camera returns to AUTO if the exposure setting is unsupported. If a 48 MP Apple ProRAW shot could not be saved to Photos, its original DNG remains in the nuan gallery. In Settings → Save &amp; Share, choose HEIC or JPEG under Photo export format and set Export Purpose to For Keeping. Open the shot in the gallery and tap Save to Photos at the bottom to export at the original resolution with the lens effect applied.</p>
 <h3>Choose a classic lens and aperture</h3>
-<p>Versions 3.9.x through 3.15.3 offer ten lenses, and 3.8.0 offers eight. Versions 3.3.0 through 3.7.x offer seven, 3.2.x offers six, and 3.1.x offers five. Under Settings → Looks &amp; Editing → Lenses to Use, turn on the lenses you want in the viewfinder. Swipe up in the photo viewfinder to cycle from Off through those lenses in focal-length order and back to Off. Swipe down to reverse the order. Version 3.0.x offers the 35mm and 50mm lenses.</p>
+<p>Version 3.16.0 offers 13 lenses, including the <a href="#nuan-3160-en">three new lenses</a>. Versions 3.9.x through 3.15.5 offer ten lenses, and 3.8.0 offers eight. Versions 3.3.0 through 3.7.x offer seven, 3.2.x offers six, and 3.1.x offers five. Under Settings → Looks &amp; Editing → Lenses to Use, turn on the lenses you want in the viewfinder. Swipe up in the photo viewfinder to cycle from Off through those lenses in focal-length order and back to Off. Swipe down to reverse the order. Version 3.0.x offers the 35mm and 50mm lenses.</p>
 <p>On the lens button to the right of the shutter, swipe left for the next lens or right for the previous one. Swipe sideways in the viewfinder to switch presets. Drag up or down on the focus box or sun icon to adjust exposure.</p>
-<p>Tap the lens button to open the aperture bar. Tap the lens name (the focal length on the left in 3.10.0 or earlier) to select a lens. Each lens starts wide open. Move the slider one stop at a time or tap the f-number on the right to choose a specific aperture. Select Off in the lens menu to remove the effect. To show or hide the button, open Settings → Looks &amp; Editing → Show Lens and Aperture Button.</p>
+<p>Tap the lens button to open the aperture bar. Tap the lens name (the focal length on the left in 3.10.0 or earlier) to select a lens. Each lens starts wide open. Move the slider or tap the f-number on the right to choose a specific aperture. Select Off in the lens menu to remove the effect. To show or hide the button, open Settings → Looks &amp; Editing → Show Lens and Aperture Button.</p>
 <ul>
 <li>L Classic 28mm F5.6 (version 3.2.0 and later) preserves fine detail and darkens the corners. Compare f/5.6 and f/11 on the same building or street scene.</li>
 <li>L Classic 35mm F1.4 offers half stops from f/1.4 to f/16. Photograph a subject in front of a bright window at f/1.4 and f/2.8 to see how light spreads into shadows. Stopping down also brightens the corners.</li>
@@ -402,6 +429,7 @@
 <p>With a floating layout selected, adjust Toolbar Background Opacity and Adjustment Panel Background Opacity separately. Both start at 70% and can be set from 60% to 100%. Lower values reveal more of the photo or video while keeping text and icons opaque.</p>
 <p>In 3.5.0, enlarge a photo in the editor and tap Compare Original to see the original with the same crop and rotation. Tap Return to Edits to see your changes. Your zoom level and viewing position stay the same, so you can compare focus and blur in the same spot. Applying a preset to a selection or pasting adjustments preserves each photo’s own background blur.</p>
 <p>In the video editor, choose Cut to trim the ends or remove one or more sections from the middle of the timeline. In 3.5.0, both kinds of handle move normally as you drag. Pause with your finger on the handle for about 0.45 seconds to make fine adjustments. Lift your finger to return to the previous timeline scale. You can play across a cut to review it or undo a removal.</p>
+<p>Starting in 3.15.5, holding a handle opens a magnified view above or below the timeline, wherever there is more space. The time stays visible while you adjust the cut, even with floating controls.</p>
 <p>You can play the video from any editing tool and toggle mute during playback. At accessibility text sizes, use the tool name on the left of the adjustment panel’s top row to switch tools. Use the arrow on the right to collapse or expand the panel.</p>
 <p>In 3.5.0, tap Apply in the upper-right corner of the photo or video editor to keep your adjustments in nuan. VoiceOver reads this button as Apply Edits. To share, tap the share button next to it. In earlier versions, tap Done. Save to Photos exports the current result to your Photos library. If you then discard the edits in nuan, the exported copy remains in Photos. You can also export from the bottom of the viewer with Save to Photos (Save in earlier versions). Photos export as JPEG or HEIC; videos export as MOV. Export format is independent of capture format. Originals and edit settings are kept separately.</p>
 <p>In 1.17.1, Cinema gives clear skies a smooth transition from muted teal to pale, warm tones at the horizon and softens the contrast in fine, dry grass. Drama warms the sky seen through branches and its reflection on water while keeping the greens in shade deep. To try either updated look on an older photo, select the preset again in the editor.</p>

@@ -77,21 +77,35 @@
           <summary>今月や今年、撮影でどれくらい歩いたかを見るには？（3.0.0以降）</summary>
           <p>「履歴」右上の歩く人のボタンをタップし、「月間」か「年間」を選びます。年月の左右にある矢印で期間を移動できます。記録完了画面や記録の詳細にある「月間・年間の集計を見る」からも開けます。</p>
           <p>歩行距離と時間はGPSだけで確認できます。Fotrailで終了した記録が対象です。外部から読み込んだGPXや一時停止中の移動は含みません。</p>
+          <p>記録に追加した写真のうち、撮影日時が分かるものを撮影した月・年に数えます。立ち止まって位置情報が更新されなくても、最後の測位から記録終了までに撮った写真は対象です。一時停止中の写真は含みません。</p>
         </details>
         <details lang="en">
           <summary>How far did I walk while taking photos this month or year?</summary>
           <p>In version 3.0.0 or later, tap the walking figure at the top right of History, then choose <span lang="ja">「月間」</span> (month) or <span lang="ja">「年間」</span> (year). Use the arrows to change the period. You can also open the summary from a finished recording.</p>
           <p>GPS alone gives you an estimate of walking distance and time. The summary uses completed Fotrail recordings and excludes imported GPX tracks and movement during pauses.</p>
+          <p>Attached photos with a capture date and time count toward the month and year they were taken. If you stop moving, photos taken between the last GPS fix and the end of the recording still count. Photos taken while paused are excluded.</p>
+        </details>
+        <details id="gps-wait">
+          <summary>「GPS更新待ち」や「次の位置情報を待っています」と表示されたら？</summary>
+          <p>立ち止まっていると、次の位置情報が届くまで時間がかかることがあります。この表示だけで記録が止まったわけではありません。「GPSの詳細」で最後の更新を確認できます。移動しても更新されない場合は、空が開けた場所で位置情報の許可と受信状況を確認してください。</p>
+          <p>ライブアクティビティでは、古い位置に撮影メモを付けないよう、次の位置情報が届くまで追加ボタンが使えなくなります。</p>
+        </details>
+        <details lang="en">
+          <summary>What does <span lang="ja">「GPS更新待ち」</span> or <span lang="ja">「次の位置情報を待っています」</span> mean?</summary>
+          <p>Fotrail is waiting for the next location update. This can happen while you stand still and does not by itself mean recording has stopped. Check the last update in <span lang="ja">「GPSの詳細」</span> (GPS details). If updates do not resume as you move, check location access and GPS reception under an open sky.</p>
+          <p>The Live Activity temporarily disables the photo marker button so you do not attach a marker to an old location. It becomes available again after a fresh fix.</p>
         </details>
         <details id="live-walk">
           <summary>記録中にロック画面で消費カロリーを見るには？（3.0.0以降）</summary>
           <p>「設定」→「フォトウォーク」→「歩行情報を表示」をオンにします。「推定カロリーを表示」を選び、「ヘルスケア」で体重の読み取りを許可してください。「歩数を表示」を選ぶと「モーションとフィットネス」からiPhoneの歩数を取得します。歩行時間だけならGPSで確認できます。</p>
+          <p>オフにした項目は表示されません。選んだ項目を取得できないときは「—」が表示されます。歩数計の履歴は直近7日分です。古い記録を再開したときの「一部」は、取得できた区間だけの歩数です。</p>
           <p>記録開始時点までの体重を取得できないときは「—」になります。「ヘルスケア」で体重の記録と許可した期間を確認してください。歩行速度と時間から求めた目安なので、終了後に「ヘルスケア」のアクティブエネルギーで集計した値と異なる場合があります。</p>
           <p>歩行情報は展開したDynamic Islandや連携端末にも表示される場合があります。「歩行情報を表示」をオフにすると距離・地点数・GPS精度に戻ります。終了後の集計設定は変わりません。</p>
         </details>
         <details lang="en">
           <summary>How can I see estimated calories on the Lock Screen during a walk?</summary>
           <p>In version 3.0.0 or later, open Settings → Photo Walk and turn on <span lang="ja">「歩行情報を表示」</span>. Choose <span lang="ja">「推定カロリーを表示」</span> and allow read access to weight in Apple Health. For iPhone step counts, choose <span lang="ja">「歩数を表示」</span> and allow Motion &amp; Fitness. Walking time only needs GPS.</p>
+          <p>Options you turn off are hidden. A dash means a selected value is unavailable. The iPhone pedometer keeps up to seven days of history. When you resume an older recording, <span lang="ja">「一部」</span> means the step count covers only the intervals with available data.</p>
           <p>A dash appears when weight recorded at or before the start is unavailable. Check your weight entries and allowed dates in Health. The live estimate uses walking speed and time. The finished report can use active energy from Health and may differ.</p>
           <p>Walking information can also appear in the expanded Dynamic Island and on connected devices. Turn off <span lang="ja">「歩行情報を表示」</span> to restore distance, point count and accuracy. This leaves your finished report settings unchanged.</p>
         </details>

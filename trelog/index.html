@@ -193,7 +193,7 @@
 <div id="main">
   <div class="top-bar">
     <h1>USER MANUAL</h1>
-    <span class="version-badge">v3.10.8 対応</span>
+    <span class="version-badge">v3.11.0 対応</span>
   </div>
 
   <div class="content" id="top">
@@ -205,7 +205,7 @@
         基本機能はオフラインで使え、必要な場合だけiCloud同期を有効にできます。
       </p>
       <div class="studio-store-action"><a class="studio-store-link" href="https://apps.apple.com/jp/app/id6759157626">App Storeで見る</a></div>
-      <p style="font-size:13px;color:var(--text2);">v3.10.7（ビルド523）をお使いの方へ<br><a href="#v3108" style="color:var(--accent)">v3.10.8（ビルド525）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
+      <p style="font-size:13px;color:var(--text2);">v3.10.8（ビルド525）をお使いの方へ<br><a href="#v3110" style="color:var(--accent)">v3.11.0（ビルド526）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
       <div class="tab-badges">
         <span class="tab-badge">👤 プロフィール</span>
         <span class="tab-badge">📊 統計</span>
@@ -484,7 +484,11 @@
 
       <h3 id="stats-display" style="scroll-margin-top:88px">分析・振り返りの表示を整える</h3>
       <p>「分析」「振り返り」の右上にある「表示する項目」から、項目の表示・非表示と並び順を変更できます。「リセット」で標準の表示へ戻せます。分析の「サブ部位を含む」は、部位別の集計に共通の切り替えです。初期状態はメイン部位のみで、ONにすると種目に設定したサブ部位も集計に含みます。</p>
-      <p>部位ヒートマップには、選んだ指標の値と、前回その部位を鍛えた日からの日数を表示します。グラフは選択した記録の日付や対象期間も確認できます。</p>
+      <p>部位ヒートマップには、選んだ指標の値と、前回その部位を鍛えた日からの日数を表示します。</p>
+
+      <h3 id="chart-inspection" style="scroll-margin-top:88px">推移グラフで記録を見比べる</h3>
+      <p>v3.11.0では、体重や周径囲、種目の記録、コンディション、統計の推移グラフを左右にスクロールできます。折れ線の点と点の間をタップすると、近い方の点に縦線が合い、その記録の日付と値がグラフの上に表示されます。</p>
+      <p>複数の記録を見比べるには、グラフを<strong>長押ししてから、指を離さずに左右に動かします</strong>。指に近い点へ選択が移り、日付と値が切り替わります。トレーニング頻度の棒グラフでは、棒ごとに対象期間と回数を確認できます。</p>
 
       <h3>分析タブ</h3>
       <p>期間を「日・週・月・6ヶ月・年」から選び、以下のグラフとサマリーを確認できます。</p>
@@ -576,7 +580,7 @@
 
       <h3>3つのサブタブ</h3>
       <div class="card"><h4>📜 履歴</h4><p>体重・体脂肪率・身長の記録と、周径囲の測定日・部位別の値を確認できます。</p></div>
-      <div class="card"><h4>📈 グラフ</h4><p>期間を選んで体重・体脂肪率・周径囲の変化を確認します。周径囲は期間内に記録した部位を表示します。</p></div>
+      <div class="card"><h4>📈 グラフ</h4><p>期間を選んで体重・体脂肪率・周径囲の変化を確認します。周径囲は期間内に記録した部位を表示します。<a href="#chart-inspection" style="color:var(--accent)">グラフで記録を見比べる方法</a></p></div>
       <div class="card"><h4>📸 写真</h4><p>撮影日とメモを添えた進捗写真を一覧表示し、2枚を撮影日順で並べて比較できます。</p></div>
       <h3>設定と記録の操作</h3>
       <div class="card"><h4>⚙️ 設定</h4><p>アプリの設定をまとめて開きます。詳細は「<a href="#settings" style="color:var(--accent)">各種設定</a>」をご覧ください。</p></div>
@@ -1130,8 +1134,14 @@
 
       <p>主要なバージョンの更新内容です。配信状況はApp Storeでご確認ください。3.0.0以降の番号は見直し後の番号を記載し、過去の配布時の番号を括弧内に併記しています。</p>
 
+      <div class="changelog-entry" id="v3110">
+        <div class="ver-head"><span class="ver-num">v3.11.0</span><span class="ver-date">配信後に利用可能 · ビルド526</span></div>
+        <div class="change-group"><div class="group-label group-imprv">推移グラフ</div><ul>
+          <li><a href="#chart-inspection" style="color:var(--accent)">推移グラフ</a>を横にスクロールし、長押しで記録点ごとの値を確認できるように改善</li>
+        </ul></div>
+      </div>
       <div class="changelog-entry" id="v3108">
-        <div class="ver-head"><span class="ver-num">v3.10.8</span><span class="ver-date">配信後に利用可能 · ビルド525</span></div>
+        <div class="ver-head"><span class="ver-num">v3.10.8</span><span class="ver-date">ビルド525</span></div>
         <div class="change-group"><div class="group-label group-fix">ワークアウトの入力</div><ul>
           <li>種目を追加したとき、<a href="#first-input-focus" style="color:var(--accent)">最初のセットの入力欄</a>までのスクロールが途中で止まる問題の修正</li>
           <li><a href="#set-actions" style="color:var(--accent)">最初の数値を入力</a>したときや、自己ベストを更新して「NEW PR!」が表示されたときに入力欄が上下にずれる問題の修正</li>

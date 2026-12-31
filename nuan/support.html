@@ -231,7 +231,7 @@
 <p>Apple ProRAW（DNG）の読み込み・現像に対応します。その他のRAWは、使用中のiOSが読み込めるものが対象です。対応は撮影したカメラの機種、圧縮方式、記録形式、iOSバージョンによって異なり、すべてのRAW・DNGファイルに対応するものではありません。</p>
 <p>JPEG・HEIC画像や動画も読み込んで編集できます。撮影日時が記録された動画は、小数秒や時差を含む場合も、その撮影日時でギャラリーに並びます。撮影日時が見つからない場合は読み込み日時を使います。処理済み画像の調整はRAW現像と同じ結果にはなりません。RAW撮影にはRAW対応の端末・カメラが必要ですが、RAW非対応の構成でも、対応するHEIF・JPEG撮影やファイルの読み込み・編集を利用できます。</p>
 <h2>ギャラリーで見る・保存する</h2>
-<p>一覧の写真・動画をタップして開き、左右のスワイプで1件ずつ移動します。写真はサムネイルが先に表示され、読み込みが終わると鮮明になります。1.17.0では、隣の動画に移動するときは代表画像を表示し、選んだ動画の再生を準備します。画面をタップすると操作ボタンを表示・非表示にできます。写真は縦横比を保ち、操作ボタンの間に全体を表示します。ピンチやダブルタップで拡大できます。3.5.0では画面下部の「写真に保存」（以前のバージョンでは「保存」）をタップすると、表示中の仕上がりを写真アプリに書き出せます。1.17.2では、一覧をスクロールするとサムネイルが半透明の上部バーと下部の検索欄の後ろを通ります。閲覧画面では保存と編集のボタンが文字付きで並びます。文字が大きい場合や横幅が足りない場合は、共有・お気に入り・情報・削除が次の段に移ります。ギャラリーの一覧と1枚表示では、削除結果が写真の上に短く表示されます。「最近削除した項目」でも復元・削除の結果を同じように確認できます。通知が出たり消えたりしても、写真や操作ボタンの位置を保ちます。1.17.1以前では、文字を大きくしたときに「保存」がアイコンだけになる場合があります。「情報」では撮影情報と、切り抜き・現在の書き出しサイズを反映した写真の書き出し寸法の目安を確認できます。</p>
+<p>一覧の写真・動画をタップして開き、左右のスワイプで1件ずつ移動します。5.3.0以降は、サムネイルがあれば、仕上がりを読み込む間も写真が画面に残ります。1.17.0では、隣の動画に移動するときは代表画像を表示し、選んだ動画の再生を準備します。画面をタップすると操作ボタンを表示・非表示にできます。写真は縦横比を保ち、操作ボタンの間に全体を表示します。ピンチやダブルタップで拡大できます。3.5.0では画面下部の「写真に保存」（以前のバージョンでは「保存」）をタップすると、表示中の仕上がりを写真アプリに書き出せます。1.17.2では、一覧をスクロールするとサムネイルが半透明の上部バーと下部の検索欄の後ろを通ります。閲覧画面では保存と編集のボタンが文字付きで並びます。文字が大きい場合や横幅が足りない場合は、共有・お気に入り・情報・削除が次の段に移ります。ギャラリーの一覧と1枚表示では、削除結果が写真の上に短く表示されます。「最近削除した項目」でも復元・削除の結果を同じように確認できます。通知が出たり消えたりしても、写真や操作ボタンの位置を保ちます。1.17.1以前では、文字を大きくしたときに「保存」がアイコンだけになる場合があります。「情報」では撮影情報と、切り抜き・現在の書き出しサイズを反映した写真の書き出し寸法の目安を確認できます。</p>
 <h2>写真・動画を編集する</h2>
 <p>ギャラリーで項目を開き、編集ボタンから調整します。写真では上スワイプでも編集画面を開けます。露出、明暗、コントラスト、彩度、ホワイトバランス、モノクロ、粒子、光のにじみ、背景ぼけ、回転・反転・傾き・トリミングを調整できます。原本を残したまま編集できます。</p>
 <p>3.9.xでは「設定」→「仕上がり・編集」→「編集レイアウト」で、写真と動画の編集画面の配置を選べます。</p>
@@ -276,8 +276,16 @@
 <p>3.5.0では、ギャラリー下部の「＋」から読み込めます。一覧が空なら「写真・動画を読み込む」をタップします。撮影オプションの「写真・動画を読み込む」からも同じ操作ができます。「写真ライブラリから」または「ファイルから」を選び、追加する写真か動画を1つ選んでください。</p>
 <h3>写真ライブラリにあるか確認する（3.1.0以降）</h3>
 <p>ギャラリーでは、サムネイルの右下に写真ライブラリとの照合結果が表示されます。3.3.0以降では、複数の写真・動画を選択している間も右下に照合結果を表示します。選択用の丸は右上に表示されます。「表示」→「写真ライブラリの表示マーク」で各マークの意味を確認できます。nuanから保存したものや、読み込み時に写真ライブラリの項目を記録できたものが照合の対象です。フルアクセスがない場合は、アクセス範囲内で確認できた項目が「あり」と表示されます。過去の読み込みなどで照合記録がない項目には、その状態を表示します。</p>
-<h3>写真を表示・共有する（3.1.0以降）</h3>
-<p>ギャラリーで写真を開くと高画質の仕上がりを読み込みます。「原本プレビュー」と表示されたときは、「仕上がりを再読み込み」で現像をやり直せます。書き出しの途中でも原本を共有できます。</p>
+<h3 id="gallery-preview">写真を開くと一時的にぼやけたり、色が変わったりするのはなぜ？</h3>
+<p>ギャラリーで写真を開いたときや左右にスワイプしたときは、サムネイルや「原本プレビュー」が先に表示されることがあります。現像が終わると、色やレンズ効果を反映した高画質の仕上がりに自動で切り替わります。プレビューがない場合は、写真が表示されるまで読み込みマークが出ます。</p>
+<p>「原本プレビュー」とだけ表示されている場合は、そのままお待ちください。読み込みに失敗した場合は、画面に表示されたボタンをタップしてください。</p>
+<ul>
+<li>原本が表示されている場合は「仕上がりを再読み込み」</li>
+<li>サムネイルが表示されている場合は「高画質での表示を再試行」</li>
+<li>「画像を読み込めません」と表示された場合は「再試行」</li>
+</ul>
+<h3>写真・動画を共有する</h3>
+<p>書き出しの途中でも原本を共有できます。</p>
 <p>長い動画を「写真に保存」すると、書き出しの進み具合が％で表示され、写真ライブラリへの登録時に「写真に保存中」に変わります。書き出し中は進捗の「…」から中止できます。原本と編集内容はギャラリーに残ります。Apple Logの原本を渡すには「共有」→「原本を共有」を選びます。仕上がりを共有すると、編集を反映したSDR動画を書き出します。Apple Log 2など現像に対応していない動画は「原本を共有」で取り出せます。</p>
 <h3>保存待ちの項目を確認する・保存を再試行する</h3>
 <p>ギャラリー下部の「ライブラリ管理」→「保存待ち一覧」を開き、サムネイルと撮影日時で項目を探します。保存に失敗した項目は、理由を確認してから「この項目を再試行」をタップします。3.15.1以降では、再試行中に新たに受け付けた保存も順に処理します。</p>
@@ -522,7 +530,7 @@
 <p>You can also import JPEG, HEIC and video files. Gallery sorts imported videos by the recording date stored in the file, including fractional seconds and time zone offsets. If the file has no readable recording date, Gallery uses the import date. Adjustments to processed images differ from RAW development. RAW capture requires a RAW-capable camera. Supported HEIF/JPEG capture, importing and editing remain available in configurations without RAW capture.</p>
 <h2>Browse and save from Gallery</h2>
 <p>Starting in 3.3.0, the Photos status at the bottom right of a Gallery thumbnail stays visible while you select multiple photos or videos. The selection circle appears at the upper right.</p>
-<p>Tap a photo or video in Gallery, then swipe left or right to move one item at a time. Photos can show a thumbnail first and sharpen once loaded. In 1.17.0, a thumbnail appears as you swipe to a video while the selected video gets ready to play. Tap the screen to show or hide controls. Photos retain their aspect ratio and fit between the controls. Pinch or double-tap to zoom. In 3.5.0, tap Save to Photos at the bottom of the viewer to export the current result. In earlier versions, tap Save. In 1.17.2, thumbnails scroll behind the translucent navigation controls and search bar. In the viewer, the save and edit buttons have text labels. Share, Favorite, Info and Delete move to the next row when text is large or space is limited. In the gallery grid and single-item viewer, a brief notice appears over the photos after deletion. Recently Deleted shows restore and deletion results in the same way. The photos and controls stay in place as the notice appears and disappears. In 1.17.1 and earlier, Save may appear as an icon at larger text sizes. Info shows capture details and estimates photo export dimensions using the crop and current export size.</p>
+<p>Tap a photo or video in Gallery, then swipe left or right to move one item at a time. In version 5.3.0 and later, nuan keeps the thumbnail on screen while the finished photo loads, if one is available. In 1.17.0, a thumbnail appears as you swipe to a video while the selected video gets ready to play. Tap the screen to show or hide controls. Photos retain their aspect ratio and fit between the controls. Pinch or double-tap to zoom. In 3.5.0, tap Save to Photos at the bottom of the viewer to export the current result. In earlier versions, tap Save. In 1.17.2, thumbnails scroll behind the translucent navigation controls and search bar. In the viewer, the save and edit buttons have text labels. Share, Favorite, Info and Delete move to the next row when text is large or space is limited. In the gallery grid and single-item viewer, a brief notice appears over the photos after deletion. Recently Deleted shows restore and deletion results in the same way. The photos and controls stay in place as the notice appears and disappears. In 1.17.1 and earlier, Save may appear as an icon at larger text sizes. Info shows capture details and estimates photo export dimensions using the crop and current export size.</p>
 <h2>Edit photos and videos</h2>
 <p>Open an item in Gallery and tap Edit. You can also swipe up on a photo to edit it. Adjust exposure, tone, contrast, saturation, white balance, monochrome, grain, Light Glow, background blur, rotation, flips, straightening and crop. Your original stays in the gallery.</p>
 <p>In 3.9.x, open Settings → Looks &amp; Editing → Editing Layout to choose a layout for both photo and video editing.</p>
@@ -567,8 +575,16 @@
 <p>In 3.5.0, tap the plus button at the bottom of Gallery to import a photo or video. If the gallery is empty, tap Import Photos and Videos instead. You can also choose Import Photos and Videos in Camera Options. Choose From Photo Library or From Files, then select the item to add.</p>
 <h3>Check whether an item is in Photos (version 3.1.0 or later)</h3>
 <p>The icon at the bottom right of each Gallery thumbnail shows its Photo Library status. Open View → Photo Library Status Icons for an explanation. nuan checks items it saved to Photos and imports with a Photo Library link on record. With limited access, the icon can confirm items that nuan is allowed to see. Older imports without a link have their own status.</p>
-<h3>View and share photos (version 3.1.0 or later)</h3>
-<p>Open a photo in Gallery to load the high-quality edited image. If Original Preview appears, choose Reload Edited Photo to try developing it again. You can share the original while an export is in progress.</p>
+<h3 id="gallery-preview-en">Why does a photo look blurry or change color when I open it?</h3>
+<p>When you open a photo or swipe through Gallery, you may see a thumbnail or an Original preview first. Once nuan finishes developing the photo, the full-quality image with your colors and lens effects appears automatically. If no preview is available, a loading indicator appears until the photo is ready.</p>
+<p>If you see only the Original preview label, you don’t need to do anything. If the photo fails to load, tap the button shown on screen.</p>
+<ul>
+<li>If you see the original, tap Reload edited photo.</li>
+<li>If you see a thumbnail, tap Retry High-Quality Preview.</li>
+<li>If you see Could not load the image, tap Try Again.</li>
+</ul>
+<h3>Share photos and videos</h3>
+<p>You can share the original while an export is in progress.</p>
 <p>Long video saves show export progress as a percentage, followed by Saving to Photos. To cancel during export, open the progress menu (…). The original and its edits stay in Gallery. To share an Apple Log recording, choose Share → Share Original. Sharing the finished look exports an edited SDR video. For Apple Log 2 or another unsupported Log format, choose Share Original to retrieve the source file.</p>
 <h3>Check the save queue or retry a save</h3>
 <p>At the bottom of Gallery, open Library Management → Save Queue. Find your item by its thumbnail and capture date. If a save failed, check the reason and tap Retry This Item. In 3.15.1 and later, nuan also processes new save requests made during a retry in the order they arrive.</p>

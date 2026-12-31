@@ -24,7 +24,7 @@
   <main class="product-main">
     <h1>Photo Tail support</h1>
     <p class="product-lead">Open a photo and tap the info button ⓘ to see the camera, lens and exposure settings. Learn how to <a href="#metadata">read the file’s metadata</a> or <a href="#compare">compare two photos</a>.</p>
-    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese button labels in version 2.6.1 of Photo Tail (<span lang="ja">写真のしっぽ</span>). Earlier versions may use different labels or layouts.</p>
+    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese button labels in version 2.6.2 of Photo Tail (<span lang="ja">写真のしっぽ</span>). Earlier versions may use different labels or layouts.</p>
     <nav class="product-actions" id="topics" aria-label="Help topics">
       <a class="product-text-link" href="#guide">Getting started</a>
       <a class="product-text-link" href="#equipment">Cameras and lenses</a>
@@ -45,7 +45,8 @@
         <dt>Open settings or revisit the guide</dt>
         <dd>In Library (<span lang="ja">ライブラリ</span>), tap … at the top right, then Settings (<span lang="ja">設定</span>). Open <span lang="ja">写真のしっぽの使い方</span> to read the guide again. Tap a settings row to change units, coordinates, appearance or copy format.</dd>
         <dt>Change the color theme</dt>
-        <dd>In Settings, tap <span lang="ja">カラーテーマ</span>. Choose blue, mint, coral, pink, purple or copper and check the sample exposure at the top. Blue is the default. Choose copper for the earlier color scheme. Your choice persists across launches. Use <span lang="ja">外観</span> to switch between light and dark.</dd>
+        <dd>In Settings (<span lang="ja">設定</span>), tap Color theme (<span lang="ja">カラーテーマ</span>). Choose blue, mint, coral, pink, purple or copper. Preview the colors in the sample exposure at the top.</dd>
+        <dd>The theme applies to tabs, photo controls, shooting information and the editing screen. Your choice stays in effect when you reopen the app. Blue is the default. Choose copper for the earlier color scheme. To switch between light and dark, use Appearance (<span lang="ja">外観</span>).</dd>
         <dt id="metadata">Switch between shooting details and raw metadata</dt>
         <dd>Open a photo, tap ⓘ at the bottom and choose a view at the top of the details panel. At larger accessibility text sizes, tap the current view name to open a menu.</dd>
         <dd><strong>Shooting info (<span lang="ja">撮影情報</span>)</strong> groups the camera, lens, aperture, shutter speed, ISO and other settings by topic. On iPhone, drag the top edge of the panel upward to see more.</dd>
@@ -65,6 +66,7 @@
         <dd>In Settings, tap <span lang="ja">表示単位</span> and choose mm or the 35 mm equivalent (<span lang="ja">35mm換算</span>). A dash means the equivalent wasn’t recorded.</dd>
         <dt>Copy all shooting details</dt>
         <dd>Tap the copy button at the top right of the details panel. It copies all Shooting info fields, even while you’re viewing raw data. In Settings, use <span lang="ja">コピー形式</span> to include labels, copy values only or use JSON. Set <span lang="ja">座標形式</span> to decimal degrees or degrees, minutes and seconds.</dd>
+        <dd>Values only (<span lang="ja">値のみ</span>) puts each field on one line, even if a camera or lens name contains a line break. Choose JSON to preserve line breaks within values.</dd>
       </dl>
       <p><a href="#topics">Back to topics</a></p>
     </section>
@@ -78,10 +80,17 @@
         <dd>Swipe right on a name or touch and hold it and choose Add to Favorites (<span lang="ja">お気に入りに追加</span>). Open your favorite cameras and lenses directly from the Gear tab.</dd>
         <dt>Change the layout or sort order</dt>
         <dd>Tap the up and down arrows at the top right. Use <span lang="ja">メーカー別に表示</span> to group by manufacturer or <span lang="ja">表示設定</span> to change thumbnails and manufacturer labels. Sort by last capture date, photo count or name. For a custom order, touch and hold a name and select <span lang="ja">手動で並べ替え</span>.</dd>
+        <dt>Change the color of gear folder icons</dt>
+        <dd>In Settings (<span lang="ja">設定</span>), open Gear folders (<span lang="ja">機材フォルダ</span>) and tap Icon color (<span lang="ja">アイコンの色</span>). The default, Match theme (<span lang="ja">テーマに合わせる</span>), updates the icons whenever you change the color theme.</dd>
+        <dd>If you previously chose a specific icon color, the app keeps it after the update. To have the icons follow your theme, select <span lang="ja">テーマに合わせる</span>.</dd>
         <dt>Combine different names for the same gear</dt>
         <dd>Touch and hold a name and choose <span lang="ja">表示を統合</span>. If entries appear under different manufacturers, choose where to display them with <span lang="ja">主な表示先</span>. To separate them, touch and hold the combined name, select <span lang="ja">統合を編集</span>, then <span lang="ja">統合を解除</span>. This changes the grouping in Photo Tail and leaves the photos’ EXIF data intact.</dd>
         <dt>Recheck camera and lens information</dt>
-        <dd>In Gear, tap Organize (<span lang="ja">整理</span>), then <span lang="ja">機材情報を再確認</span>. Check the number of photos before starting. Turn on <span lang="ja">iCloudからの取得を許可</span> to include photos stored only in iCloud. Downloads can use a lot of data. Photo Tail can only retrieve values that the camera or file recorded.</dd>
+        <dd>In Gear, tap Organize (<span lang="ja">整理</span>), then <span lang="ja">機材情報を再確認</span>. A photo with lens specifications but no lens name may qualify for a check. Photo Tail can only retrieve details recorded in the file.</dd>
+        <dd>Turn on <span lang="ja">iCloudからの取得を許可</span> to include photos stored only in iCloud. Downloads can use a lot of data. Check the number of photos, then tap the button labeled with the count followed by <span lang="ja">枚を再確認</span>. This leaves the photos and their EXIF data unchanged.</dd>
+        <dt>Resume a paused check</dt>
+        <dd>Open <span lang="ja">整理</span> and tap <span lang="ja">再確認の状況</span>. If you see <span lang="ja">再開を待っています</span>, follow the instructions on the screen, then tap Resume (<span lang="ja">再開</span>) to continue where you left off.</dd>
+        <dd>Stopping a check (<span lang="ja">再確認を中止</span>) keeps the results so far. If you see <span lang="ja">終了を再試行</span>, tap it to end the check.</dd>
         <dt>See what changed</dt>
         <dd>During a check, open <span lang="ja">整理</span> and tap <span lang="ja">再確認の状況</span> for progress. If anything changed, open <span lang="ja">整理</span> on the main Gear screen and select <span lang="ja">更新した写真</span> to compare the previous and current values.</dd>
       </dl>
@@ -159,6 +168,7 @@
         <dd>Tap the speed indicator, such as 1×, beside the playback bar. Choose a speed, repeat playback or skip 10 seconds in either direction. Full screen (<span lang="ja">フルスクリーン</span>) appears in the same menu when the video is ready.</dd>
         <dt>Start a slideshow</dt>
         <dd>Choose <span lang="ja">スライドショー</span> from an album menu, or select items in Library and choose <span lang="ja">スライドショーを開始</span>. Tap the screen during playback and open the adjustment controls to set duration, repeat or shuffle. Tap <span lang="ja">音楽ファイルを選ぶ</span> to choose audio from Files.</dd>
+        <dd>If you hide a photo or change photo access during playback, the slideshow may close. Select photos the app can still access and start the slideshow again.</dd>
       </dl>
       <p><a href="#topics">Back to topics</a></p>
     </section>
@@ -182,9 +192,12 @@
         <dt>Keep editing a caption or lens information</dt>
         <dd>If you’re asked to discard changes, tap Continue editing (<span lang="ja">編集を続ける</span>) to return with your text intact. Discard changes (<span lang="ja">変更を破棄</span>) removes your unsaved work.</dd>
         <dt>Adjust brightness or color</dt>
-        <dd>Open a photo and tap Edit (<span lang="ja">編集</span>) to adjust it, apply a filter or crop it. Tap <span lang="ja">調整前を見る</span> to see the photo before the current adjustments. Tap <span lang="ja">編集に戻る</span> to keep editing, then Done (<span lang="ja">完了</span>) to save.</dd>
-        <dd>To revert, reopen Edit, open <span lang="ja">編集オプション</span> and choose <span lang="ja">元に戻す</span>. Photo Tail may download the original from iCloud.</dd>
+        <dd>Open a photo and tap Edit (<span lang="ja">編集</span>) to adjust it, apply a filter or crop it. Tap <span lang="ja">調整前を見る</span> to see the photo before the current adjustments. Tap <span lang="ja">編集に戻る</span> to keep editing.</dd>
+        <dd>Tap Save (<span lang="ja">保存</span>) at the top right. While you’re viewing the photo before adjustments, this button reads Save edits (<span lang="ja">編集を保存</span>) and saves your adjustments.</dd>
+        <dd>To undo saved edits, reopen Edit, open <span lang="ja">編集オプション</span> and choose <span lang="ja">元の写真に戻す</span>. Tap <span lang="ja">元に戻す</span> to confirm. Photo Tail may download the original from iCloud.</dd>
         <dd>In a wide landscape iPad window, the photo appears on the left and the tools on the right. In a narrow window or at accessibility text sizes, tools appear below the photo.</dd>
+        <dt>Switch between landscape and portrait crops</dt>
+        <dd>In Edit (<span lang="ja">編集</span>), tap Crop (<span lang="ja">切り抜き</span>) and choose a ratio such as 16:9. To swap width and height, tap <span lang="ja">縦横比を入れ替える</span> next to Flip (<span lang="ja">反転</span>). Check the orientation in the preview, especially on nearly square photos, then tap Save (<span lang="ja">保存</span>).</dd>
         <dt>Move a crop with VoiceOver</dt>
         <dd>Under Crop (<span lang="ja">切り抜き</span>), select an aspect ratio such as 1:1. Move VoiceOver focus to the editing preview (<span lang="ja">編集プレビュー</span>). Choose a directional action such as <span lang="ja">切り抜き位置を左へ</span> to move the crop left.</dd>
         <dt>Apply edits to more photos</dt>
@@ -194,9 +207,10 @@
         <dt>Copy text or lift a subject</dt>
         <dd>On supported devices, open a photo, tap … and choose <span lang="ja">テキスト認識と被写体の切り抜き</span>. Touch and hold the text or subject. Recognition depends on the image.</dd>
         <dt>Share an edited photo</dt>
-        <dd>Tap Done (<span lang="ja">完了</span>) to save, then tap Share and choose <span lang="ja">通常の共有</span>. The shared photo includes edits such as crops and color changes. It may also include the capture date and location.</dd>
+        <dd>Tap Save (<span lang="ja">保存</span>), then tap Share and choose <span lang="ja">通常の共有</span>. The shared photo includes edits such as crops and color changes. It may also include the capture date and location.</dd>
         <dt>Share without location metadata</dt>
-        <dd>Select only still photos. Tap Share and choose <span lang="ja">撮影情報を除いて共有</span>. The same option is available under Export (<span lang="ja">書き出し</span>). This creates a JPEG without shooting metadata such as capture time or coordinates. Faces, signs and other details visible in the picture remain.</dd>
+        <dd>Touch and hold a still photo in the grid. Tap Share (<span lang="ja">共有</span>) and choose <span lang="ja">撮影情報を除いて共有</span>. You can also open a photo and use the Share button or the Export menu (<span lang="ja">書き出し</span>). If you select several items, deselect any videos first.</dd>
+        <dd>Tap Share (<span lang="ja">共有</span>) on the confirmation screen and choose a destination. The JPEG omits shooting metadata such as capture time and coordinates. Faces, signs and other details visible in the picture remain.</dd>
         <dt>Export the unmodified original</dt>
         <dd>Under Export (<span lang="ja">書き出し</span>), choose <span lang="ja">未編集のオリジナルを書き出す</span>. Original files may include location and other metadata. A Live Photo exports as a separate image and video.</dd>
       </dl>
@@ -208,6 +222,7 @@
       <dl class="help-list">
         <dt>A photo or album is missing</dt>
         <dd>In your device’s Settings, check which photos Photo Tail can access. Albums you created require full photo access. Hidden photos stay out of the grid and search results. To show one again, open Hidden in Apple’s Photos app and unhide it.</dd>
+        <dd>When you change photo access, Photo Tail updates album covers and gear history to show only photos it can still access.</dd>
         <dt>A photo won’t load</dt>
         <dd>If you see <span lang="ja">写真を読み込めませんでした</span>, check your connection and tap Reload (<span lang="ja">再読み込み</span>). With limited access, check that the photo is included in your selection.</dd>
         <dt>I can’t edit or share a selected photo</dt>

@@ -7,6 +7,15 @@
 <h1>nuan サポート</h1>
 <p>フィルムやレンズの選び方、撮影後の見比べ方、写真や動画の保存方法を紹介します。アプリの「設定」→「ヘルプ」→「操作ガイド」からも使い方を確認できます。</p>
 <p>nuanは、RAW・HEIF・JPEG写真や動画を撮影し、好きな色と質感に仕上げるiPhone向けカメラ・編集アプリです。iOS 26以降に対応します。買い切りで、RAW現像を含むすべての機能を利用できます。サブスクリプション・アプリ内課金はありません。</p>
+<h2 id="nuan-552">写真はどのタイミングで撮れますか？（5.5.2以降）</h2>
+<p>通常の写真は、画面のシャッターに触れた瞬間、音量ボタンを押した瞬間、またはカメラコントロールを深く押した瞬間に撮影が始まります。ロック画面でも同じです。指を離しても、もう1枚撮影されることはありません。</p>
+<p>タイマー撮影はカウントが終わってから始まります。長時間露光と動画の開始・停止の操作も従来どおりです。</p>
+<h2 id="slow-motion-ja">スローで撮る・動画の一部を遅くする（5.5.2以降）</h2>
+<p>iPhoneのロックを解除してnuanを開き、対応するカメラで「スロー」を選びます。画面上部の「録画設定」で、使える解像度とフレームレートを選べます。「スロー」は標準（SDR）で録画します。初期設定では、動画の中央の区間を120fpsなら1/4倍速、240fpsなら1/8倍速で再生します。</p>
+<p>ギャラリーで動画を開き、「編集」→「スロー」で速度を選びます。両端のハンドルを動かして、遅くしたい区間を決めます。区間の前後は通常の速さです。通常の動画でも1/2倍速から1/32倍速まで選べます。写真アプリに書き出しても原本はnuanに残ります。</p>
+<h3>「AIスーパースロー」が表示されないときは？</h3>
+<p>対応するiPhoneで標準（SDR）の動画を開き、スロー区間が1秒あたり30コマ未満になる速度を選びます。たとえば240fpsの動画は、1/8倍速で毎秒30コマです。1/16倍速にすると毎秒15コマになり、「AIスーパースロー」をオンにできます。</p>
+<p>オンにすると、iPhoneがコマを補った低解像度のプレビューを準備します。動きによっては映像がゆがむことがあります。オンとオフを切り替えて「確認再生」で同じ区間を比べてください。書き出し時は元の解像度でコマを補います。</p>
 <h2 id="nuan-520">フィルムや通常ルックを選んで保存する（5.2.0以降）</h2>
 <ol>
 <li>ギャラリーで写真を開き、左上の「プリセットを比較」（5.2.0では「フィルムを比較」）をタップします。ボタンが見えないときは写真をタップしてください。</li>
@@ -142,7 +151,7 @@
 <h2>撮影する</h2>
 <p>3.5.0では、初回案内の「撮影を始める」をタップするとカメラが開きます。シャッター横の仕上がり名をタップすると、同じ写真に各プリセットを適用した見本を比較できます。動画でマイクを使えない場合は、撮影画面の「音声をオフにする」を選ぶと無音で撮影できます。</p>
 <ol>
-<li>カメラへのアクセスを許可し、写真・動画と倍率を選びます。シャッター左の仕上がり名をタップし、写真モードでは「変更」をタップしてから見本を選びます。動画モードでは見本をタップすると切り替わります。撮影画面のプレビューまたはプリセットボタンを左右にスワイプしても切り替えられます。</li>
+<li>カメラへのアクセスを許可し、撮影モードと倍率を選びます。シャッター左の仕上がり名をタップし、写真モードでは「変更」をタップしてから見本を選びます。動画モードでは見本をタップすると切り替わります。撮影画面のプレビューまたはプリセットボタンを左右にスワイプしても切り替えられます。</li>
 <li>写真モードでシャッター左の半円ボタンをタップすると、モノクロを切り替えられます。右の「レンズ効果」でレンズと絞りを、隣の「±」で露出を調整します。画面右上の「AUTO」でシャッタースピードとISOを設定し、隣のスライダーボタンで仕上がりの強さや質感を調整できます。</li>
 <li>プリセット一覧の「強さ・見本写真」を開くと、モノクロ、ルックの強さ、見本に使う写真を変更できます。iPhoneでアクセシビリティ用の大きな文字サイズを使うときは、一覧の左上にある鉛筆のボタンから「管理・作成」を開けます。</li>
 <li>写真では撮影画面の形式メニューでRAW・HEIF・JPEGを選びます。RAWは対応する端末・レンズ・撮影構成で利用できます。「設定」→「撮影」→「写真」→「撮影解像度」の「最大（自動）」は端末で利用できる最高解像度を優先し、実際の解像度はレンズ・倍率・撮影条件に応じて変わります。</li>
@@ -154,12 +163,12 @@
 <p>音声付きのApple Logでは、録画ボタンを押すと音声の準備を行い、記録が始まるとタイマーが動きます。</p>
 <p>動画の自動露出は、標準（SDR）とApple Logのどちらでも、画面全体の明るさを測ります。全体測光に対応しないカメラでは中央で測ります。猫や犬の自動追従ではピントだけが追従します。特定の場所に明るさを合わせたいときは、その場所をタップしてください。標準（SDR）では、対応する撮影形式で明るい部分の階調を保つ処理をカメラが必要に応じて使います。</p>
 <p>対応iPhoneでは、iPhoneの設定アプリの「カメラ」→「カメラコントロール」でnuanを選べます。初回はnuanを通常起動し、カメラの使用を許可してください。nuanの「設定」→「画面と操作」→「スライドで調整」では、ズーム、倍率・レンズ、露出、仕上がりからスライドで調整する項目を選べます。「露出・仕上がり」または「すべての操作」を選ぶと、軽く2回押して項目を切り替えられます。「使わない」を選んでも深く押して撮影できます。ロック画面でも同じ設定を使います。</p>
-<p>縦持ちでは、撮影形式と設定は画面の上、シャッターと「写真／動画」は下にあります。iPhoneを左右どちらに傾けても、横持ちでは画質・保存状況・「写真／動画」がその向きに合わせて表示され、プレビューの構図は保たれます。1.12.0の更新版では、起動・復帰時に撮影ボタン類が時刻や電波表示に重なる問題と、ギャラリーなどから戻るとプレビューが縮小して右へ寄る問題を修正しています。</p>
+<p>縦持ちでは、撮影形式と設定は画面の上、シャッターと撮影モードの切り替えは下にあります。iPhoneを左右どちらに傾けても、横持ちでは画質・保存状況・撮影モードがその向きに合わせて表示され、プレビューの構図は保たれます。1.12.0の更新版では、起動・復帰時に撮影ボタン類が時刻や電波表示に重なる問題と、ギャラリーなどから戻るとプレビューが縮小して右へ寄る問題を修正しています。</p>
 <p>写真・動画とも、プレビューの倍率表示（1×、2×など）をタップすると画角が切り替わります。選択中の倍率は金色で表示されます。iPhoneの「設定」→「アクセシビリティ」→「画面表示とテキストサイズ」で「カラー以外で区別」をオンにすると、選択中の倍率に白い枠も付きます。各数字の背後だけに小さな背景が付くので、その周りでは被写体の明るさをそのまま確認できます。四つ丸のボタンで「撮影ツール」を開けます。写真モードでは「AUTO」をタップしてシャッタースピードとISOを設定できます。写真タイマーのカウント中は、シャッターをもう一度押すか、プリセット一覧を開くと撮影を中止できます。</p>
 <h3>前回のプリセットで撮影を再開する（3.0.1以降）</h3>
 <p>写真モードを開き直すと、前回選んだプリセットで撮影を再開します。「設定」→「仕上がり・編集」→「レンズと絞りをプレビュー」がオンのときは、選んだレンズと絞りの効果も撮影画面で確認できます。</p>
 <p>ロック画面で「このプリセットはアプリで使用できます」と表示されたら、「アプリを開く」を選んでそのプリセットで撮影を続けられます。「オフで撮影」を選ぶと、ロック画面のままプリセットの効果を外して撮影できます。</p>
-<p>写真の深度データを保存できる倍率が限られるカメラでは、前回の倍率に最も近い対応倍率で再開します。動画は前回選んだ24fpsまたは30fpsを引き継ぎ、保存値が不正な場合は30fpsに戻ります。</p>
+<p>写真の深度データを保存できる倍率が限られるカメラでは、前回の倍率に最も近い対応倍率で再開します。通常の「動画」モードでは前回選んだ24fpsまたは30fpsを引き継ぎ、保存値が不正な場合は30fpsに戻ります。</p>
 <h3>Apple ProRAWの手動露出と写真への保存</h3>
 <p>写真モードで「AUTO」をタップすると、対応するカメラ構成でシャッタースピードとISOを設定できます。5.3.6以降は手動露出中に露出補正スライダーが隠れます。明るさはシャッタースピードとISOで調整します。3.1.0以降は、指定した設定に対応しない場合にAUTOへ戻ります。48MPで撮ったApple ProRAWを「写真」に保存できなかった場合も、DNG原本はnuanのギャラリーに残ります。「設定」→「保存・共有」で「写真の書き出し形式」をHEICまたはJPEGにし、「書き出しの用途」で「保存用」を選びます。ギャラリーで対象の写真を開き、下部の「写真に保存」をタップすると、レンズ描写を適用したまま元の解像度で書き出せます。</p>
 <h3>クラシックレンズと絞りを選ぶ</h3>
@@ -193,13 +202,13 @@
 <p>「設定」→「ヘルプ」→「更新履歴」の2.5.0の項目から、撮影画面の周辺減光ガイドとギャラリーのプリセット保存ガイドを開けます。</p>
 <h3>ロック画面で撮った写真・動画を開く</h3>
 <p>3.15.1以降では、ロック画面で録画した動画を先に編集しても、音声付きの原本があとから届くと、その原本に編集内容が引き継がれます。</p>
-<p>ロック画面からnuanを開くと、ロックしたまま写真や動画を撮れます。Build 233以降は、カメラの準備ができたら画面下の白いシャッターボタンをタップして撮影できます。端末の向きを検出する前でも、カメラが示す向きで撮影します。写真は撮影形式メニューで選んだ形式で記録します。RAW・Apple ProRAWは対応するカメラで利用できます。本体アプリでRAW撮影を続けるには、撮影形式メニューで「ロック解除してRAWカメラを開く」を選びます。</p>
+<p>ロック画面からnuanを開くと、ロックしたまま写真や動画を撮れます。カメラの準備ができたら、画面下の白いシャッターで撮影できます。5.5.2以降は、<a href="#nuan-552">通常の写真はボタンを押した瞬間に撮影が始まります</a>。端末の向きを検出する前でも、カメラが示す向きで撮影します。写真は撮影形式メニューで選んだ形式で記録します。RAW・Apple ProRAWは対応するカメラで利用できます。本体アプリでRAW撮影を続けるには、撮影形式メニューで「ロック解除してRAWカメラを開く」を選びます。</p>
 <p>本体アプリで撮影を続けるには、ロック画面の「解除して撮影」をタップします。必要に応じてFace IDまたはパスコードで認証すると、同じ写真・動画モードでnuanが開きます。認証をキャンセルした場合は、ロック画面で撮影を続けられます。カメラの準備中、タイマーのカウント中、撮影中、原本の保存中は、このボタンを使えません。すでに撮った原本の回収は「撮影の取り込み状況」で確認できます。</p>
 <p>保存完了までの時間は撮影ごとに異なります。ロック画面のカメラを閉じる前に、写真はシャッターを押したあとに「原本を保存しました」、動画は録画を止めたあとに「動画の原本を保存しました」と表示されるのを確認してください。撮影直後にiPhoneをロックしたり画面を閉じたりすると、原本を保存できないことがあります。</p>
 <p>取り込み状況に撮影日時や「露光が終了」と表示されても、原本の保存が完了したことは確認できません。「取り込みを再試行」で取り込めるのは、端末に残っている撮影データです。</p>
 <p>写真アプリへの保存がオフでも、ロックを解除してnuanを開くと、届いている写真・動画の原本がnuanのギャラリーに取り込まれます。撮った項目が見当たらないときは、ギャラリー下部に「撮影の取り込み状況」が表示されていれば開き、「取り込みを再試行」をタップしてください。</p>
 <p>2.3.0（Build 229）以降のロック画面のRAW撮影では、選んだ画質と要求解像度を維持し、カメラにDNGだけを要求します。Build 230以降では、シャッターを押す前から選んだ画質と解像度でRAW撮影を準備します。nuanは届いたDNGを先に保存し、その後でギャラリーの表示画像を作ります。Build 228以前の撮影でDNGと同時に通常画像を要求していた場合は、届いた通常画像も取り込めます。2.2.0をお使いの方は、「撮影の取り込み状況」に「通常画像を回収」が表示されたらタップしてください。</p>
-<p>Build 232のロック画面では、カメラコントロールを押し始めると写真の保存先を準備し、指を離すと撮影します。選んだ画質と解像度でRAW撮影を開始してから、シャッター直前の画像があれば救済用に保存します。RAWの保存を待つ間は被写体認識などを一時休止し、ファインダーの更新回数を抑えます。原本が届かなかった場合は、保存できた画像がギャラリーに「救済プレビュー」として表示されます。撮影時刻や解像度は原本と異なります。同じ撮影のDNGが後から届けば、DNGを優先します。</p>
+<p>Build 232のロック画面では、選んだ画質と解像度でRAW撮影を開始してから、シャッター直前の画像があれば救済用に保存します。RAWの保存を待つ間は被写体認識などを一時休止し、ファインダーの更新回数を抑えます。原本が届かなかった場合は、保存できた画像がギャラリーに「救済プレビュー」として表示されます。撮影時刻や解像度は原本と異なります。同じ撮影のDNGが後から届けば、DNGを優先します。</p>
 <p>ロック画面で録画中にカメラが非アクティブになると、nuanは録画を止めてMOVの保存を始めます。完成したMOVがあれば、その原本を優先します。Build 232では、標準（SDR）の設定と端末の状態が対応していれば、録画ボタンを押した後に届く映像と音声を、最初から回収用にも記録します。Apple Logでも、最初の1コマから映像を回収できるよう保存を試みます。標準（SDR）・Apple Logとも、MOVが完成する前に中断されても、読み取れる映像と残った音声をギャラリーで「回収した動画」として開けることがあります。音声が遅れている場合は映像を先に再生でき、後から音声を取り込むと同じ動画に反映されます。中断のタイミングによっては録画の末尾が欠けたり、再生できる映像が残らなかったりします。</p>
 <h3>ロック画面の原本を写真アプリにも保存する（2.3.0から）</h3>
 <p>この設定は初期状態でオフです。iPhoneのロックを解除してnuanを開き、「設定」→「保存・共有」→「ロック画面の原本を写真アプリにも保存」をオンにします。写真への追加を求められたら許可してください。拒否した場合は、iPhoneの設定アプリでnuanの写真へのアクセスを変更できます。端末の制限で追加できない場合も、nuanでの撮影・原本保存は続けられます。</p>
@@ -243,7 +252,7 @@
 <p>3.5.0では、現像画面から写真を拡大し、「原本と比較」をタップすると同じ切り抜き・回転で原本を確認できます。「編集に戻る」で仕上がりに戻ります。切り替えても拡大倍率と見ている位置を保つので、ピントやぼけを同じ場所で比べられます。プリセットの一括適用や調整のペーストでは、各写真の背景ぼけを保持します。</p>
 <p>動画の「カット」では、コマの並んだタイムラインで前後を切り詰めたり、途中の不要な範囲を複数選んで削除したりできます。3.5.0では、どちらの枠もドラッグ中は通常の速さで動きます。指を離さず約0.45秒止めると微調整に切り替わり、指を離すと元の表示倍率に戻ります。削除した箇所の確認再生と取り消しもできます。</p>
 <p>3.15.5以降は、枠を長押しすると、タイムラインの上か下の空いている側に拡大表示が出ます。フローティング表示でも時刻を見ながらカット位置を調整できます。</p>
-<p>「カット」「ルック」「調整」「音声」のどの画面でも再生でき、再生中にミュートを切り替えられます。アクセシビリティの大きな文字サイズでは、調整パネル上段の左側でツールを選び、右端の矢印でパネルを開閉します。</p>
+<p>動画の一部を遅くするには、5.5.2以降の<a href="#slow-motion-ja">「スロー」</a>を使います。どの編集ツールでも再生でき、再生中にミュートを切り替えられます。アクセシビリティの大きな文字サイズでは、調整パネル上段の左側でツールを選び、右端の矢印でパネルを開閉します。</p>
 <p>写真や動画の編集画面で「編集を保存」をタップすると、原本を残したまま調整をnuanに記録します。「写真に保存」は今の仕上がりのコピーを写真アプリに追加します。nuanで編集を破棄しても、写真アプリのコピーは残ります。閲覧画面からも「写真に保存」を使えます。写真はJPEG・HEIC、動画はMOVで保存します。写真の書き出し形式は撮影形式とは別に選べます。</p>
 <p>1.17.1の「シネマ」は、晴れた空の青緑から地平線の淡い暖色へなめらかにつなぎ、枯草の穂先の明暗差をやわらげます。「ドラマ」は枝越しの空や水面の反射を暖かく仕上げ、木陰の緑には深みを残します。以前に撮った写真でも、編集画面で改めてプリセットを選ぶと新しい仕上がりを試せます。</p>
 <h2>プリセットを作成する</h2>
@@ -307,6 +316,15 @@
 <section id="english" lang="en"><h2>nuan Support</h2>
 <p>Learn how to choose a film or lens, compare different looks and save photos and videos. For instructions in the app, open Settings → Help → Guides.</p>
 <p>nuan is a RAW, HEIF and JPEG camera and photo/video editor for iPhone on iOS 26 or later. One purchase includes all features, including RAW development. There are no subscriptions or in-app purchases.</p>
+<h2 id="nuan-552-en">When does nuan take the photo? (5.5.2 or later)</h2>
+<p>For regular photos, capture starts as soon as you touch the onscreen shutter, press either volume button or fully press Camera Control. This also works from the Lock Screen once the camera is ready. You don’t have to lift your finger, and releasing the button won’t take a second photo.</p>
+<p>Timed shots still start when the countdown ends. The controls for starting and stopping long exposures and video recordings work as before.</p>
+<h2 id="slow-motion-en">Record in Slo-mo or slow down part of a video (5.5.2 or later)</h2>
+<p>Unlock your iPhone, open nuan and choose Slo-mo on a supported camera. Tap Recording Settings at the top to choose an available resolution and frame rate. Slo-mo records in Standard (SDR). By default, the middle of the video plays at 1/4× speed for 120 fps or 1/8× speed for 240 fps.</p>
+<p>Open a video in Gallery, choose Edit → Slo-mo and select a speed. Drag the handles to mark the section you want to slow down. The rest plays at normal speed. You can also choose speeds from 1/2× to 1/32× for regular videos. When you export to Photos, nuan keeps the original.</p>
+<h3>Why don’t I see AI Super Slo-mo?</h3>
+<p>On a supported iPhone, open a Standard (SDR) video and choose a speed that brings the slow section below 30 frames per second. For example, 240 fps footage gives you 30 frames per second at 1/8× speed. Try 1/16× to get 15 frames per second.</p>
+<p>When you turn on AI Super Slo-mo, your iPhone prepares a lower-resolution preview with extra frames. Some motion can look distorted. Switch the feature on and off and tap Preview to compare the same section. During export, your iPhone adds frames at the original resolution.</p>
 <h2 id="nuan-520-en">Choose which film stocks or standard looks to export in 5.2.0 or later</h2>
 <ol>
 <li>Open a photo in Gallery and tap Compare Presets (Compare Film Stocks in 5.2.0) at the top left. Tap the photo if the controls are hidden.</li>
@@ -442,7 +460,7 @@
 <h2>Capture</h2>
 <p>In 3.5.0, tap Start Shooting in the welcome guide to open the camera. Tap the look name beside the shutter to compare presets on the same photo. If the microphone is unavailable for video, tap Turn Off Audio on the capture screen to record a silent video.</p>
 <ol>
-<li>Allow camera access, choose Photo or Video, and set the zoom. Tap the look name to the left of the shutter. In Photo mode, tap Change before choosing a preview. In Video mode, tap a preview to switch looks. You can also swipe left or right on the viewfinder or preset button to change looks.</li>
+<li>Allow camera access, choose a capture mode and set the zoom. Tap the look name to the left of the shutter. In Photo mode, tap Change before choosing a preview. In Video mode, tap a preview to switch looks. You can also swipe left or right on the viewfinder or preset button to change looks.</li>
 <li>In Photo mode, tap the half-circle to the left of the shutter to switch monochrome modes. To the right, tap Lens Effect to adjust the lens and aperture or ± to adjust exposure. At the top right, tap AUTO to set shutter speed and ISO, or the sliders beside it to adjust look strength and texture.</li>
 <li>Open Strength and Sample in the preset list to switch monochrome on or off, adjust look strength, or change the comparison photo. At accessibility text sizes, use the pencil button at the top left to open Manage &amp; Create.</li>
 <li>Choose RAW, HEIF or JPEG from the format menu on the capture screen. RAW capture requires a compatible iPhone, lens and capture configuration. In Settings → Capture → Photo → Capture Resolution, Maximum (Auto) prioritizes the highest resolution available on the device; the actual resolution varies with the lens, zoom and shooting conditions.</li>
@@ -454,12 +472,12 @@
 <p>When recording Apple Log with audio, nuan prepares the microphone after you press Record. The timer starts when recording begins.</p>
 <p>In Standard (SDR) and Apple Log video, the camera meters the whole frame for automatic exposure. Cameras that do not support whole-frame metering use the center. When the camera tracks a cat or dog, it adjusts focus only. Tap the area you want to expose for. In Standard (SDR), the camera can also preserve detail in bright areas when the recording format supports it.</p>
 <p>On compatible iPhones, choose nuan in the iPhone Settings app under Camera → Camera Control. Open nuan normally and grant camera access before first use. In nuan, open Settings → Display &amp; Controls → Slide to Adjust to choose Zoom, Zoom Presets and Lenses, Exposure or Look. Choose Exposure and Look or All Adjustments, then lightly press twice to switch between the available adjustments. Choose None to turn off slide adjustments. You can still click to capture. The same setting applies on the Lock Screen.</p>
-<p>In portrait, the format and settings are at the top, and the shutter and Photo/Video switch are at the bottom. Turn the iPhone sideways in either direction and the quality settings, save status and Photo/Video switch turn with it. The viewfinder keeps the same framing. The updated 1.12.0 build fixes camera controls overlapping the status bar during launch or resume, as well as the preview shrinking and shifting right after returning from Gallery or another screen.</p>
+<p>In portrait, the format and settings are at the top, and the shutter and mode switch are at the bottom. Turn the iPhone sideways in either direction and the quality settings, save status and mode switch turn with it. The viewfinder keeps the same framing. The updated 1.12.0 build fixes camera controls overlapping the status bar during launch or resume, as well as the preview shrinking and shifting right after returning from Gallery or another screen.</p>
 <p>In Photo and Video, tap a zoom value such as 1× or 2× in the viewfinder to change the framing. The selected zoom value appears in gold. If you turn on Differentiate Without Color in iPhone Settings → Accessibility → Display & Text Size, the selected value also has a white outline. Each number has a small dark background so you can judge the brightness of the scene around it. Tap the four-dot icon to open Capture Tools. In Photo mode, tap AUTO to set shutter speed and ISO. To cancel the photo timer during its countdown, tap the shutter again or open the preset picker.</p>
 <h3>Resume shooting with your last preset (version 3.0.1 or later)</h3>
 <p>When you reopen Photo mode, nuan uses the last preset you selected. Turn on Preview Lens and Aperture in Settings → Looks &amp; Editing to see the effect of your selected lens and aperture in the viewfinder.</p>
 <p>If the Lock Screen camera shows “Open the App to Use This Preset,” tap Open App to keep shooting with that preset. Tap Capture Without a Look to stay on the Lock Screen and take a photo without the preset effect.</p>
-<p>On cameras that save photo depth data only at certain zoom levels, nuan resumes at the supported level closest to your previous zoom. Video keeps your last frame rate of 24 or 30 fps. If the saved value is invalid, nuan uses 30 fps.</p>
+<p>On cameras that save photo depth data only at certain zoom levels, nuan resumes at the supported level closest to your previous zoom. Regular Video mode keeps your last frame rate of 24 or 30 fps. If the saved value is invalid, nuan uses 30 fps.</p>
 <h3>Manual exposure and saving Apple ProRAW to Photos</h3>
 <p>In Photo mode, tap AUTO to set shutter speed and ISO on supported camera configurations. In 5.3.6 or later, manual exposure hides the exposure compensation slider. Use shutter speed and ISO to adjust brightness. In version 3.1.0 and later, the camera returns to AUTO if the exposure setting is unsupported. If a 48 MP Apple ProRAW shot could not be saved to Photos, its original DNG remains in the nuan gallery. In Settings → Save &amp; Share, choose HEIC or JPEG under Photo export format and set Export Purpose to For Keeping. Open the shot in the gallery and tap Save to Photos at the bottom to export at the original resolution with the lens effect applied.</p>
 <h3>Choose a classic lens and aperture</h3>
@@ -493,13 +511,13 @@
 <p>Open Settings → Help → Version History and scroll to 2.5.0 to find walkthroughs for Vignette in the camera and saving presets in Gallery.</p>
 <h3>Find photos and videos taken from the Lock Screen</h3>
 <p>In 3.15.1 and later, you can start editing a Lock Screen recording before the original with audio arrives. nuan applies your edits to the full recording when it arrives.</p>
-<p>Open nuan from the Lock Screen to take photos or record video while your iPhone is locked. In build 233 and later, tap the white shutter button at the bottom of the screen as soon as the camera is ready. If the motion sensor has yet to report how you’re holding iPhone, nuan uses the orientation supplied by the camera. Photos use the format selected in the capture format menu. RAW and Apple ProRAW are available on supported cameras. To continue shooting in the main app, choose Unlock to open the RAW camera from the format menu.</p>
+<p>Open nuan from the Lock Screen to take photos or record video while your iPhone is locked. Once the camera is ready, use the white shutter at the bottom of the screen. In 5.5.2 or later, <a href="#nuan-552-en">regular photo capture starts as soon as you press the shutter</a>. If the motion sensor has yet to report how you’re holding iPhone, nuan uses the orientation supplied by the camera. Photos use the format selected in the capture format menu. RAW and Apple ProRAW are available on supported cameras. To continue shooting in the main app, choose Unlock to open the RAW camera from the format menu.</p>
 <p>To continue in the main app, tap “Unlock to Capture” on the Lock Screen camera. If prompted, use Face ID or your passcode. nuan opens in the same photo or video mode. If you cancel, you can keep shooting from the Lock Screen. The button is unavailable during camera setup, a countdown, capture or saving. For a shot you already took, check Capture Import Status to see whether its original can be imported.</p>
 <p>There is no fixed wait after capture. Before closing the Lock Screen camera, check for “Original saved” after each photo or “Original video saved” after stopping a recording. Locking iPhone or closing the camera immediately after capture can prevent the original from being saved.</p>
 <p>A capture time or an exposure event in Capture import status does not confirm that the original was saved. Retry Import can only recover capture data that remains on the device.</p>
 <p>Even when saving to Photos is off, unlocking iPhone and opening nuan imports available original photos and videos into Gallery. If an item is missing and Capture import status appears at the bottom of Gallery, open it and tap Retry Import.</p>
 <p>Starting with 2.3.0 (build 229), Lock Screen RAW capture requests only a DNG, keeping your quality setting and requested resolution. From build 230 onward, nuan prepares RAW capture with those settings before you press the shutter. nuan saves the DNG as soon as it arrives, then creates its Gallery image. Gallery can still import companion photos from shots made with build 228 or earlier. In version 2.2.0, open Capture import status and tap Recover Standard Photo when it appears.</p>
-<p>In build 232, pressing Camera Control on the Lock Screen prepares photo storage. Releasing the button takes the photo. nuan starts RAW capture at your selected quality and resolution, then tries to save a frame from just before the shutter for recovery. While waiting to save the RAW file, nuan pauses features such as subject recognition and refreshes the viewfinder less often. If the original does not arrive, Gallery can show the saved frame as a “Recovered Preview.” Its capture time and resolution differ from the original. If the DNG for the same shot arrives later, nuan gives it priority.</p>
+<p>In build 232, the Lock Screen camera starts RAW capture at your selected quality and resolution, then tries to save a frame from just before the shutter for recovery. While waiting to save the RAW file, nuan pauses features such as subject recognition and refreshes the viewfinder less often. If the original does not arrive, Gallery can show the saved frame as a “Recovered Preview.” Its capture time and resolution differ from the original. If the DNG for the same shot arrives later, nuan gives it priority.</p>
 <p>When the Lock Screen camera becomes inactive, nuan stops recording and starts saving the MOV. Gallery gives priority to the completed original MOV. In build 232, when Standard (SDR) settings and device conditions allow, nuan also saves footage and audio for recovery as they arrive after you press Record. In Apple Log, nuan also tries to save footage for recovery starting with the first frame. If a Standard (SDR) or Apple Log recording is interrupted before the MOV is finished, Gallery can show readable footage and any available audio as a “Recovered Video.” If audio is delayed, you can play the video first. Once the audio is imported, it is added to the same Gallery item. Depending on when the recording was interrupted, the ending may be missing or there may be no playable video.</p>
 <h3>Keep Lock Screen originals in Photos (version 2.3.0 or later)</h3>
 <p>This setting is off by default. Unlock iPhone, open nuan and go to Settings → Save &amp; Share → Save Lock Screen Originals to Photos. Turn it on and allow nuan to add to Photos when prompted. If you denied permission, you can change nuan’s Photos access in iPhone Settings. If your device restricts Photos access, you can still capture and save originals in nuan.</p>
@@ -544,7 +562,7 @@
 <p>In 3.5.0, enlarge a photo in the editor and tap Compare Original to see the original with the same crop and rotation. Tap Return to Edits to see your changes. Your zoom level and viewing position stay the same, so you can compare focus and blur in the same spot. Applying a preset to a selection or pasting adjustments preserves each photo’s own background blur.</p>
 <p>In the video editor, choose Cut to trim the ends or remove one or more sections from the middle of the timeline. In 3.5.0, both kinds of handle move normally as you drag. Pause with your finger on the handle for about 0.45 seconds to make fine adjustments. Lift your finger to return to the previous timeline scale. You can play across a cut to review it or undo a removal.</p>
 <p>Starting in 3.15.5, holding a handle opens a magnified view above or below the timeline, wherever there is more space. The time stays visible while you adjust the cut, even with floating controls.</p>
-<p>You can play the video from any editing tool and toggle mute during playback. At accessibility text sizes, use the tool name on the left of the adjustment panel’s top row to switch tools. Use the arrow on the right to collapse or expand the panel.</p>
+<p>In 5.5.2 or later, use <a href="#slow-motion-en">Slo-mo</a> to slow down part of a video. You can play the video from any editing tool and toggle mute during playback. At accessibility text sizes, use the tool name on the left of the adjustment panel’s top row to switch tools. Use the arrow on the right to collapse or expand the panel.</p>
 <p>In the photo or video editor, tap Save Edits to keep your adjustments in nuan alongside the original. Tap Save to Photos to add a copy of the current result to Photos. If you discard your edits in nuan, the copy stays in Photos. You can also choose Save to Photos from the viewer. Photos export as JPEG or HEIC and videos as MOV. You can choose a photo export format independently of the capture format.</p>
 <p>In 1.17.1, Cinema gives clear skies a smooth transition from muted teal to pale, warm tones at the horizon and softens the contrast in fine, dry grass. Drama warms the sky seen through branches and its reflection on water while keeping the greens in shade deep. To try either updated look on an older photo, select the preset again in the editor.</p>
 <h2>Create presets</h2>

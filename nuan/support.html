@@ -7,6 +7,9 @@
 <h1>nuan サポート</h1>
 <p>フィルムやレンズの選び方、撮影後の見比べ方、写真や動画の保存方法を紹介します。アプリの「設定」→「ヘルプ」→「操作ガイド」からも使い方を確認できます。</p>
 <p>nuanは、RAW・HEIF・JPEG写真や動画を撮影し、好きな色と質感に仕上げるiPhone向けカメラ・編集アプリです。iOS 26以降に対応します。買い切りで、RAW現像を含むすべての機能を利用できます。サブスクリプション・アプリ内課金はありません。</p>
+<h2 id="nuan-5110">ロック画面からスローで撮るには？（5.11.0以降）</h2>
+<p>ロック画面からnuanを開き、画面下の「スロー」をタップします。「録画設定」で画質と音声を選び、赤いボタンで録画を開始・停止します。「スロー」が表示されない場合は、前後のカメラを切り替えてみてください。使える画質はカメラによって異なります。</p>
+<p>録画を止めたら「動画の原本を保存しました」と表示されるまでお待ちください。途中で画面が閉じた場合は、ロックを解除してnuanを開きます。ギャラリーで回収できた範囲を確認し、「編集」→「スロー」で速度や区間を調整できます。中断のタイミングによっては、末尾や映像全体が残らないことがあります。</p>
 <h2 id="nuan-5100">nuan 5.10.0の使い方</h2>
 <h3>ギャラリーからすぐ撮影に戻るには？</h3>
 <p>iPhoneのカメラコントロールにnuanを設定すると、ギャラリーや設定を開いているときも、ボタンを押して撮影画面に戻れます。この操作では撮影しません。写真や動画に未保存の編集がある場合は、編集を続けるか、変更を破棄して撮影に戻るかを選べます。</p>
@@ -44,7 +47,7 @@
 <p>通常の写真は、画面のシャッターに触れた瞬間、音量ボタンを押した瞬間、またはカメラコントロールを深く押した瞬間に撮影が始まります。ロック画面でも同じです。指を離しても、もう1枚撮影されることはありません。</p>
 <p>タイマー撮影はカウントが終わってから始まります。長時間露光と動画の開始・停止の操作も従来どおりです。</p>
 <h2 id="slow-motion-ja">スローで撮る・動画の一部を遅くする（5.5.2以降）</h2>
-<p>iPhoneのロックを解除してnuanを開き、対応するカメラで「スロー」を選びます。画面上部の「録画設定」で、使える解像度とフレームレートを選べます。「スロー」は標準（SDR）で録画します。初期設定では、動画の中央の区間を120fpsなら1/4倍速、240fpsなら1/8倍速で再生します。</p>
+<p>対応するカメラで「スロー」を選びます。5.11.0以降では<a href="#nuan-5110">ロック画面からも撮影できます</a>。画面上部の「録画設定」で、使える解像度とフレームレートを選べます。「スロー」は標準（SDR）で録画します。初期設定では、動画の中央の区間を120fpsなら1/4倍速、240fpsなら1/8倍速で再生します。</p>
 <p>ギャラリーで動画を開き、「編集」→「スロー」で速度を選びます。通常の動画でも1/2倍速から1/32倍速まで選べます。再生を止めて、黄色のハンドルで遅くしたい区間を指定してください。書き出した動画でも、区間の前後は通常の速さで再生されます。</p>
 <p>「編集を保存」で原本を残したままnuanに変更を保存できます。「写真に保存」を選ぶと、編集後の動画が写真アプリに新しく追加されます。写真アプリに保存済みの動画は変わりません。</p>
 <h3>「AIスーパースロー」が表示されないときは？</h3>
@@ -243,7 +246,7 @@
 <p>写真アプリへの保存がオフでも、ロックを解除してnuanを開くと、届いている写真・動画の原本がnuanのギャラリーに取り込まれます。撮った項目が見当たらないときは、ギャラリー下部に「撮影の取り込み状況」が表示されていれば開き、「取り込みを再試行」をタップしてください。</p>
 <p>2.3.0（Build 229）以降のロック画面のRAW撮影では、選んだ画質と要求解像度を維持し、カメラにDNGだけを要求します。Build 230以降では、シャッターを押す前から選んだ画質と解像度でRAW撮影を準備します。nuanは届いたDNGを先に保存し、その後でギャラリーの表示画像を作ります。Build 228以前の撮影でDNGと同時に通常画像を要求していた場合は、届いた通常画像も取り込めます。2.2.0をお使いの方は、「撮影の取り込み状況」に「通常画像を回収」が表示されたらタップしてください。</p>
 <p>Build 232のロック画面では、選んだ画質と解像度でRAW撮影を開始してから、シャッター直前の画像があれば救済用に保存します。RAWの保存を待つ間は被写体認識などを一時休止し、ファインダーの更新回数を抑えます。原本が届かなかった場合は、保存できた画像がギャラリーに「救済プレビュー」として表示されます。撮影時刻や解像度は原本と異なります。同じ撮影のDNGが後から届けば、DNGを優先します。</p>
-<p>ロック画面で録画中にカメラが非アクティブになると、nuanは録画を止めてMOVの保存を始めます。完成したMOVがあれば、その原本を優先します。Build 232では、標準（SDR）の設定と端末の状態が対応していれば、録画ボタンを押した後に届く映像と音声を、最初から回収用にも記録します。Apple Logでも、最初の1コマから映像を回収できるよう保存を試みます。標準（SDR）・Apple Logとも、MOVが完成する前に中断されても、読み取れる映像と残った音声をギャラリーで「回収した動画」として開けることがあります。音声が遅れている場合は映像を先に再生でき、後から音声を取り込むと同じ動画に反映されます。中断のタイミングによっては録画の末尾が欠けたり、再生できる映像が残らなかったりします。</p>
+<p>ロック画面で録画中にカメラが非アクティブになると、nuanは録画を止めてMOVの保存を始めます。完成したMOVがあれば、その原本を優先します。Build 232では、標準（SDR）の設定と端末の状態が対応していれば、録画ボタンを押した後に届く映像と音声を、最初から回収用にも記録します。Apple Logとスロー（5.11.0以降）でも、最初の1コマから映像を回収できるよう保存を試みます。標準（SDR）・Apple Logとも、MOVが完成する前に中断されても、読み取れる映像と残った音声をギャラリーで「回収した動画」として開けることがあります。音声が遅れている場合は映像を先に再生でき、後から音声を取り込むと同じ動画に反映されます。中断のタイミングによっては録画の末尾が欠けたり、再生できる映像が残らなかったりします。</p>
 <h3>ロック画面の原本を写真アプリにも保存する（2.3.0から）</h3>
 <p>この設定は初期状態でオフです。iPhoneのロックを解除してnuanを開き、「設定」→「保存・共有」→「ロック画面の原本を写真アプリにも保存」をオンにします。写真への追加を求められたら許可してください。拒否した場合は、iPhoneの設定アプリでnuanの写真へのアクセスを変更できます。端末の制限で追加できない場合も、nuanでの撮影・原本保存は続けられます。</p>
 <p>オンにすると、ロック画面で撮った写真の原本1枚、または録画を終えたMOVを「写真」にも追加します。RAW・Apple ProRAWでは取得できたDNGを優先します。HEIF・JPEG・MOVも編集や変換を加えずに保存し、位置情報など原本に記録された撮影情報を引き継ぎます。nuanには従来どおり原本が残り、「写真」へのコピーはnuanから削除したあとも残ります。「仕上がりを『写真』に自動保存」は、選んだ仕上がりの自動書き出しを設定する項目です。</p>
@@ -350,6 +353,9 @@
 <section id="english" lang="en"><h2>nuan Support</h2>
 <p>Learn how to choose a film or lens, compare different looks and save photos and videos. For instructions in the app, open Settings → Help → Guides.</p>
 <p>nuan is a RAW, HEIF and JPEG camera and photo/video editor for iPhone on iOS 26 or later. One purchase includes all features, including RAW development. There are no subscriptions or in-app purchases.</p>
+<h2 id="nuan-5110-en">How do I record in Slo-mo from the Lock Screen? (5.11.0 or later)</h2>
+<p>Open nuan from the Lock Screen and tap Slo-mo at the bottom. Choose quality and audio in Recording Settings, then tap the red button to start or stop. If Slo-mo is missing, try switching between the front and rear cameras. Available settings vary by camera.</p>
+<p>After stopping, wait for “Original video saved.” If the camera closes during recording, unlock your iPhone and open nuan. Check the gallery for recovered footage. Use Edit → Slo-mo to adjust the speed or range. Depending on when recording stopped, part or all of the clip may be missing.</p>
 <h2 id="nuan-5100-en">Using nuan 5.10.0</h2>
 <h3>How do I get back to the camera from the gallery?</h3>
 <p>Set Camera Control to nuan on your iPhone, then click it in the gallery or settings to return to the camera without taking a photo. If you have unsaved photo or video edits, you can continue editing or discard the changes and return to the camera.</p>
@@ -387,7 +393,7 @@
 <p>For regular photos, capture starts as soon as you touch the onscreen shutter, press either volume button or fully press Camera Control. This also works from the Lock Screen once the camera is ready. You don’t have to lift your finger, and releasing the button won’t take a second photo.</p>
 <p>Timed shots still start when the countdown ends. The controls for starting and stopping long exposures and video recordings work as before.</p>
 <h2 id="slow-motion-en">Record in Slo-mo or slow down part of a video (5.5.2 or later)</h2>
-<p>Unlock your iPhone, open nuan and choose Slo-mo on a supported camera. Tap Recording Settings at the top to choose an available resolution and frame rate. Slo-mo records in Standard (SDR). By default, the middle of the video plays at 1/4× speed for 120 fps or 1/8× speed for 240 fps.</p>
+<p>Choose Slo-mo on a supported camera. In 5.11.0 or later you can also <a href="#nuan-5110-en">record from the Lock Screen</a>. Tap Recording Settings at the top to choose an available resolution and frame rate. Slo-mo records in Standard (SDR). By default, the middle of the video plays at 1/4× speed for 120 fps or 1/8× speed for 240 fps.</p>
 <p>Open a video in Gallery, choose Edit → Slo-mo and select a speed. You can choose speeds from 1/2× to 1/32× for regular videos too. Pause playback and drag the yellow handles to mark the section you want to slow down. The footage before and after that section plays at normal speed, including in the exported video.</p>
 <p>Save Edits keeps your changes and the original in nuan. Save to Photos adds a new copy of the edited video to Photos. Earlier copies stay unchanged.</p>
 <h3>Why don’t I see AI Super Slo-mo?</h3>
@@ -586,7 +592,7 @@
 <p>Even when saving to Photos is off, unlocking iPhone and opening nuan imports available original photos and videos into Gallery. If an item is missing and Capture import status appears at the bottom of Gallery, open it and tap Retry Import.</p>
 <p>Starting with 2.3.0 (build 229), Lock Screen RAW capture requests only a DNG, keeping your quality setting and requested resolution. From build 230 onward, nuan prepares RAW capture with those settings before you press the shutter. nuan saves the DNG as soon as it arrives, then creates its Gallery image. Gallery can still import companion photos from shots made with build 228 or earlier. In version 2.2.0, open Capture import status and tap Recover Standard Photo when it appears.</p>
 <p>In build 232, the Lock Screen camera starts RAW capture at your selected quality and resolution, then tries to save a frame from just before the shutter for recovery. While waiting to save the RAW file, nuan pauses features such as subject recognition and refreshes the viewfinder less often. If the original does not arrive, Gallery can show the saved frame as a “Recovered Preview.” Its capture time and resolution differ from the original. If the DNG for the same shot arrives later, nuan gives it priority.</p>
-<p>When the Lock Screen camera becomes inactive, nuan stops recording and starts saving the MOV. Gallery gives priority to the completed original MOV. In build 232, when Standard (SDR) settings and device conditions allow, nuan also saves footage and audio for recovery as they arrive after you press Record. In Apple Log, nuan also tries to save footage for recovery starting with the first frame. If a Standard (SDR) or Apple Log recording is interrupted before the MOV is finished, Gallery can show readable footage and any available audio as a “Recovered Video.” If audio is delayed, you can play the video first. Once the audio is imported, it is added to the same Gallery item. Depending on when the recording was interrupted, the ending may be missing or there may be no playable video.</p>
+<p>When the Lock Screen camera becomes inactive, nuan stops recording and starts saving the MOV. Gallery gives priority to the completed original MOV. In build 232, when Standard (SDR) settings and device conditions allow, nuan also saves footage and audio for recovery as they arrive after you press Record. In Apple Log and Slo-mo (5.11.0 or later), nuan also tries to save footage for recovery starting with the first frame. If a Standard (SDR) or Apple Log recording is interrupted before the MOV is finished, Gallery can show readable footage and any available audio as a “Recovered Video.” If audio is delayed, you can play the video first. Once the audio is imported, it is added to the same Gallery item. Depending on when the recording was interrupted, the ending may be missing or there may be no playable video.</p>
 <h3>Keep Lock Screen originals in Photos (version 2.3.0 or later)</h3>
 <p>This setting is off by default. Unlock iPhone, open nuan and go to Settings → Save &amp; Share → Save Lock Screen Originals to Photos. Turn it on and allow nuan to add to Photos when prompted. If you denied permission, you can change nuan’s Photos access in iPhone Settings. If your device restricts Photos access, you can still capture and save originals in nuan.</p>
 <p>For each Lock Screen capture, nuan also adds one original photo or the completed MOV recording to Photos. For RAW and Apple ProRAW, it prefers the DNG when available. HEIF, JPEG and MOV files retain their original data, including any recorded location. nuan keeps its own original. Deleting the item from nuan leaves the separate copy in Photos. Auto-Save to Photos controls whether nuan saves the finished look after capture.</p>

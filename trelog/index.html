@@ -193,7 +193,7 @@
 <div id="main">
   <div class="top-bar">
     <h1>USER MANUAL</h1>
-    <span class="version-badge">v3.11.1 対応</span>
+    <span class="version-badge">v3.11.2 対応</span>
   </div>
 
   <div class="content" id="top">
@@ -205,7 +205,7 @@
         基本機能はオフラインで使え、必要な場合だけiCloud同期を有効にできます。
       </p>
       <div class="studio-store-action"><a class="studio-store-link" href="https://apps.apple.com/jp/app/id6759157626">App Storeで見る</a></div>
-      <p style="font-size:13px;color:var(--text2);">v3.11.0（ビルド526）をお使いの方へ<br><a href="#v3111" style="color:var(--accent)">v3.11.1（ビルド533）の変更点</a>は、配信後にアプリを更新すると反映されます。</p>
+      <p style="font-size:13px;color:var(--text2);"><a href="#v3112" style="color:var(--accent)">v3.11.2（ビルド535）の変更点</a>は、App Storeで配信後、アプリを更新すると反映されます。</p>
       <div class="tab-badges">
         <span class="tab-badge">👤 プロフィール</span>
         <span class="tab-badge">📊 統計</span>
@@ -363,6 +363,10 @@
         <span class="tip-icon">⬆️</span>
         <p>表示中のタブをもう一度タップすると、その画面の先頭へ戻れます。</p>
       </div>
+
+      <h3 id="selection-buttons" style="scroll-margin-top:88px">選択中のボタンの見分け方</h3>
+      <p>v3.11.2から、グラフの期間、種目の絞り込み、休憩タイマーのプリセットは、選んだボタンにテーマカラーが付きます。たとえば「6ヶ月」に色が付いていれば、表示期間は6ヶ月です。「家」や「お気に入り」は、選んでも家や星のアイコンがそのまま残ります。</p>
+      <p>ボタンの色を見分けにくいときは、端末の「設定」→「アクセシビリティ」→「画面表示とテキストサイズ」で「カラー以外で区別」をオンにすると、選択中のボタンに太い枠が付きます。セット右端のチェックは、引き続きセットの完了を示します。</p>
 
       <h3>共通のジェスチャー</h3>
       <div class="grid-2">
@@ -580,7 +584,7 @@
 
       <h3>3つのサブタブ</h3>
       <div class="card"><h4>📜 履歴</h4><p>体重・体脂肪率・身長の記録と、周径囲の測定日・部位別の値を確認できます。</p></div>
-      <div class="card"><h4>📈 グラフ</h4><p>期間を選んで体重・体脂肪率・周径囲の変化を確認します。周径囲は期間内に記録した部位を表示します。<a href="#chart-inspection" style="color:var(--accent)">グラフで記録を見比べる方法</a></p></div>
+      <div class="card"><h4>📈 グラフ</h4><p>グラフの上で「日・週・月・3ヶ月・6ヶ月・年」から期間を選び、体重・体脂肪率・周径囲の変化を確認します。周径囲は期間内に記録した部位を表示します。<a href="#chart-inspection" style="color:var(--accent)">グラフで記録を見比べる方法</a></p></div>
       <div class="card"><h4>📸 写真</h4><p>撮影日とメモを添えた進捗写真を一覧表示し、2枚を撮影日順で並べて比較できます。</p></div>
       <h3>設定と記録の操作</h3>
       <div class="card"><h4>⚙️ 設定</h4><p>アプリの設定をまとめて開きます。詳細は「<a href="#settings" style="color:var(--accent)">各種設定</a>」をご覧ください。</p></div>
@@ -597,7 +601,7 @@
 
       <div class="grid-2">
         <div class="card"><h4>➕ 写真を追加</h4><p>プロフィール右上の「＋」→「進捗写真を追加」から、写真を選び、撮影日と必要に応じてメモを入力します。保存前に「記録情報」で体重の有無を確認できます。</p></div>
-        <div class="card"><h4>↔️ 2枚を比較</h4><p>比較したい2枚を選ぶと、撮影日順に並べて変化を確認できます。</p></div>
+        <div class="card"><h4>↔️ 2枚を比較</h4><p>「2枚を比較」をタップして写真を選びます。v3.11.2から、選んだ写真には太い枠が付きます。1枚目を選び直すには、同じ写真をもう一度タップします。2枚目を選ぶと撮影日順に並びます。</p></div>
         <div class="card"><h4>写真を削除</h4><p>写真を開き、右上の「削除」を選んで確認します。v3.8.5で進捗写真を削除できない場合がある不具合を修正しています。</p></div>
         <div class="card"><h4>📦 バックアップ・復元</h4><p>進捗写真はJSONバックアップと復元の対象です。機種変更前などはバックアップを書き出してください。</p></div>
         <div class="card"><h4>🔒 保存先</h4><p>進捗写真は端末内に保存されます。iCloud同期で身体データ・写真などの同期に同意した場合は、同じApple Accountの端末間でも同期されます。</p></div>
@@ -620,6 +624,7 @@
 
       <h3 id="first-input-focus" style="scroll-margin-top:88px">種目・セット追加後の入力</h3>
       <p>テキスト入力モードでは、一覧または検索から種目を選ぶと、追加した種目の最初のセットが表示され、入力欄が選ばれます。通常の筋力種目は重量、追加重量のない自重セットは回数、有酸素種目は時間から入力できます。登録重量の候補選択を有効にしている場合は、その入力方法で値を選びます。</p>
+      <p>v3.11.2では、前回の記録や「使える重量」が表示されて最初の入力欄が画面の下に隠れている場合も、入力欄が見える位置まで自動でスクロールします。自分でスクロールしたり、別の入力欄を選んだりすると、その操作が優先されます。</p>
       <p>種目・セットの並び順は、プロフィール → 設定 → ワークアウト設定で「新しい順」「古い順」から選べます。どちらの順でも、種目を追加すると最初のセットが見える位置に移動します。</p>
       <p>「今日の計画」から実際の重量や回数を記録するには、種目を開いて「数値を入力」をタップします。入力欄が画面の外にあるときは、自動でスクロールします。</p>
 
@@ -1136,8 +1141,18 @@
 
       <p>主要なバージョンの更新内容です。配信状況はApp Storeでご確認ください。3.0.0以降の番号は見直し後の番号を記載し、過去の配布時の番号を括弧内に併記しています。</p>
 
+      <div class="changelog-entry" id="v3112">
+        <div class="ver-head"><span class="ver-num">v3.11.2</span><span class="ver-date">配信後に利用可能 · ビルド535</span></div>
+        <div class="change-group"><div class="group-label group-fix">種目を追加した直後の入力</div><ul>
+          <li>種目を選んだあと、<a href="#first-input-focus" style="color:var(--accent)">最初のセットの入力欄</a>に移らないことがある問題の修正</li>
+        </ul></div>
+        <div class="change-group"><div class="group-label group-imprv">選択中の項目の表示</div><ul>
+          <li>グラフの期間や部位、休憩時間の<a href="#selection-buttons" style="color:var(--accent)">選択ボタン</a>から、色と重複していたチェックマークを削除</li>
+          <li>比較する写真、AIトレーナーやヘルスケアの設定では、選んだ項目を枠で強調</li>
+        </ul></div>
+      </div>
       <div class="changelog-entry" id="v3111">
-        <div class="ver-head"><span class="ver-num">v3.11.1</span><span class="ver-date">配信後に利用可能 · ビルド533</span></div>
+        <div class="ver-head"><span class="ver-num">v3.11.1</span><span class="ver-date">ビルド533</span></div>
         <div class="change-group"><div class="group-label group-imprv">セットの入力と画面の切り替え</div><ul>
           <li><a href="#previous-set" style="color:var(--accent)">前回の目安</a>とセットの入力欄を見やすく改善</li>
           <li>文字を大きくしたときの表示と操作性の改善</li>

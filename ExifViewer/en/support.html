@@ -24,7 +24,7 @@
   <main class="product-main">
     <h1>Photo Tail support</h1>
     <p class="product-lead">Open a photo and tap the info button ⓘ to see the camera, lens and exposure settings. Learn how to <a href="#open-from-app">open a photo from another app</a>, <a href="#metadata">read its metadata</a> or <a href="#compare">compare two photos</a>.</p>
-    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese button labels in version 2.7.0 of Photo Tail (<span lang="ja">写真のしっぽ</span>). Earlier versions may use different labels or layouts.</p>
+    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese labels in Photo Tail (<span lang="ja">写真のしっぽ</span>). Features marked 2.7.0 or 2.7.2 require that version or later.</p>
     <nav class="product-actions" id="topics" aria-label="Help topics">
       <a class="product-text-link" href="#guide">Getting started</a>
       <a class="product-text-link" href="#equipment">Cameras and lenses</a>
@@ -67,6 +67,7 @@
         <dt id="compare">Compare two photos</dt>
         <dd>Tap Select (<span lang="ja">選択</span>) in Library, search results, an album or a camera or lens group. Choose two photos and tap Compare (<span lang="ja">比較</span>) at the bottom. The first photo is A and the second is B.</dd>
         <dd>Tap Differences only (<span lang="ja">違いのみ</span>) to focus on settings marked ≠. Values still loading stay visible without the mark until the comparison finishes.</dd>
+        <dd>From 2.7.2, if two different values would look identical when rounded, the comparison shows more digits. For example, you can tell 35.123 mm from 35.124 mm.</dd>
         <dd>In a wide iPad window, the photos stay at the top as you scroll through the values. At accessibility text sizes, the photos scroll with the details.</dd>
         <dt>Change focal length units</dt>
         <dd>In Settings, tap <span lang="ja">表示単位</span> and choose mm or the 35 mm equivalent (<span lang="ja">35mm換算</span>). A dash means the equivalent wasn’t recorded.</dd>
@@ -108,6 +109,7 @@
       <dl class="help-list">
         <dt>Filter by date and camera settings</dt>
         <dd>In Search (<span lang="ja">検索</span>), enter a filename or camera name. Choose a year or month in <span lang="ja">撮影時期</span>. Use <span lang="ja">撮影条件</span> to filter by date, equipment, focal length, ISO or location availability. Tap a filter to remove it. If nothing matches, tap Clear search filters (<span lang="ja">検索条件を解除</span>).</dd>
+        <dd>Separate terms with spaces to find photos matching every term. From 2.7.2, long pasted searches also check every term. If search stops responding on an earlier version, clear the text, reopen Photo Tail and try fewer terms.</dd>
         <dt>Set a focal length or ISO range</dt>
         <dd>In <span lang="ja">撮影条件</span>, enter a minimum (<span lang="ja">最小</span>), a maximum (<span lang="ja">最大</span>) or both. Tap the checkmark in the upper-right corner to apply the filter (<span lang="ja">適用</span>). For ISO 800 and above, enter 800 as the minimum and leave the maximum blank.</dd>
         <dd>Use a positive number for focal length and a whole number of 1 or more for ISO. The maximum must be at least the minimum. Check the message under a field if a value needs changing.</dd>
@@ -140,6 +142,7 @@
         <dd>In the Library menu or Settings, open Grid view (<span lang="ja">グリッド表示</span>) and switch from Square (<span lang="ja">正方形</span>) to Full photo (<span lang="ja">写真全体</span>). The choice applies to Library, Search and albums and persists across launches. It leaves your photos and column count unchanged.</dd>
         <dt>Hide screenshots or other categories in Library</dt>
         <dd>In Library, tap … and choose Display options (<span lang="ja">表示オプション</span>). You can also open <span lang="ja">ライブラリの表示項目</span> in Settings. Screenshots, screen recordings, Mac-synced items and shared album items are on by default. Turn off any categories you want to hide.</dd>
+        <dd>After removing a filter, check the selected photos before editing. From 2.7.2, if the results change but the count stays the same, use … → Select All (<span lang="ja">すべて選択</span>) to replace the selection with the current results.</dd>
         <dd>Your choices persist when you clear filters or reopen Photo Tail. Items remain in Search, albums and Apple’s Photos app.</dd>
         <dt>Temporarily show hidden screenshots</dt>
         <dd>Tap …, open Filter (<span lang="ja">フィルタ</span>), choose Media type (<span lang="ja">メディアタイプ</span>) and select <span lang="ja">スクリーンショット</span> or <span lang="ja">画面収録</span> for screen recordings. Clear the filter to return to your usual view. Settings for synced and shared items stay the same.</dd>
@@ -204,6 +207,7 @@
         <dd>In a wide landscape iPad window, the photo appears on the left and the tools on the right. In a narrow window or at accessibility text sizes, tools appear below the photo.</dd>
         <dt>Switch between landscape and portrait crops</dt>
         <dd>In Edit (<span lang="ja">編集</span>), tap Crop (<span lang="ja">切り抜き</span>) and choose a ratio such as 16:9. To swap width and height, tap <span lang="ja">縦横比を入れ替える</span> next to Flip (<span lang="ja">反転</span>). Check the orientation in the preview, especially on nearly square photos, then tap Save (<span lang="ja">保存</span>).</dd>
+        <dd>From 2.7.2, rotating a square photo with a fixed crop such as 16:9 turns the frame too. On earlier versions, swap width and height after rotating if the frame still has its previous orientation.</dd>
         <dt>Move a crop with VoiceOver</dt>
         <dd>Under Crop (<span lang="ja">切り抜き</span>), select an aspect ratio such as 1:1. Move VoiceOver focus to the editing preview (<span lang="ja">編集プレビュー</span>). Choose a directional action such as <span lang="ja">切り抜き位置を左へ</span> to move the crop left.</dd>
         <dt>Apply edits to more photos</dt>
@@ -239,6 +243,7 @@
         <dd>In Library, tap … and open Settings (<span lang="ja">設定</span>). Under iCloud Photos (<span lang="ja">iCloud写真</span>), turn on <span lang="ja">撮影情報を自動で補完</span>. This setting is off by default.</dd>
         <dd>When you open or return to the app, it checks only iCloud photos whose metadata it couldn’t read locally. Downloads may use a lot of data.</dd>
         <dd>For a manual check, open … in Library, tap <span lang="ja">iCloudに未確認の写真</span> and choose <span lang="ja">iCloudの写真も調べる</span>. If the connection drops, tap <span lang="ja">iCloudの確認を再開</span> to resume.</dd>
+        <dd>From 2.7.2, if the app closes during a manual iCloud check, reopening it resumes the check once the library is ready. This also applies when automatic checks are off. Tap Stop (<span lang="ja">中止</span>) to cancel the current check.</dd>
         <dd>Tap Stop (<span lang="ja">中止</span>) to keep information already retrieved and end the current check. Turn off <span lang="ja">撮影情報を自動で補完</span> in Settings to prevent automatic checks on future launches.</dd>
         <dt>Recover a deleted photo</dt>
         <dd>If you deleted a photo or video from the library, check Recently Deleted in Apple’s Photos app.</dd>

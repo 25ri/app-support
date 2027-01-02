@@ -207,7 +207,7 @@
           This day last year, two years ago, and further back. Combine the era with filters like place, people, and pets to narrow down your memories.
         </p>
         <p>
-          Photos, Live Photos, and videos are <span class="hl">read on your device and never sent anywhere</span>. There are no ads or tracking.
+          Photos, Live Photos, and videos are <span class="hl">read on your device and never uploaded to our servers</span>. There are no ads or tracking.
         </p>
       </div>
     </section>
@@ -269,6 +269,7 @@
         <li><strong>Use your photos</strong> — Choose “Start with my photos” at the end of the introduction or on the demo screen to grant access to your photos.</li>
         <li><strong>Works with limited access</strong> — It works with only the photos you select. Use "Add photos" to add more later.</li>
         <li><strong>Arrange and compare photos</strong> — On the screen with the falling photos, press and hold to arrange them oldest first. Open a photo and tap “Compare years” to see another photo from the same date in a different year, when available.</li>
+        <li><strong>Open in Photo Tail</strong> — In Memory Drop 1.10.0 or later, double-tap one of your photo cards. Swipe to the photo, Live Photo, or video you want, then tap “Open in Photo Tail” below it. No shortcut setup is needed.</li>
         <li><strong>Browse favorites</strong> — Tap “Favorite” on an open photo to add or remove it. Open the menu on the screen with the falling photos and tap the heart to browse your favorites. Search by note, place, or the name of a person or pet.</li>
         <li><strong>Leave a note</strong> — Open a photo and tap “Note” to write about it. When sharing the photo, use the preview to choose whether to include the note.</li>
         <li><strong>Save a full-quality copy</strong> — Open a photo, tap “More” (…), then choose “Full quality” to keep a copy in the app. In version 1.9.3 and earlier, the button is called “More actions.”</li>
@@ -290,11 +291,23 @@
         </details>
         <details>
           <summary>Why are some photo cards still blank after tapping Drop again?</summary>
-          <div class="a">Tap ↻ (Drop again) on the falling photos screen to pick photos again using your current filter. In version 1.9.6 and later, the app also retries loading images that are still missing.</div>
+          <div class="a">Tap ↻ (Drop again) on the falling photos screen to pick photos again using your current filter. In version 1.9.6 and later, the app also retries loading images that are still missing. In version 1.10.0 or later, Memory Drop also checks iCloud Photos if the image isn’t on your device. Check your connection and allow some time for the image to load.</div>
+        </details>
+        <details id="photo-tail">
+          <summary>Why don’t I see “Open in Photo Tail”?</summary>
+          <div class="a">You need Memory Drop 1.10.0 or later and Photo Tail 2.7.0 or later on the same device. If a compatible version is unavailable, open Settings and tap “View Photo Tail on the App Store” below “Photos Connection &amp; Reinstall”. Return to Memory Drop after installing or updating Photo Tail. Demo photos can’t be opened in Photo Tail.</div>
+        </details>
+        <details>
+          <summary>What if Photo Tail can’t display the photo?</summary>
+          <div class="a">Give Photo Tail access to your photos. If you use limited access, include that photo in the selection for Photo Tail. Deleted photos can’t be opened. See the <a href="../../ExifViewer/en/support.html#open-from-app">Photo Tail guide</a> for details.</div>
+        </details>
+        <details>
+          <summary>How do I search Apple Photos by date?</summary>
+          <div class="a">If a compatible version is unavailable or Photo Tail fails to launch, tap “Search This Day in Photos” in the same spot. On iOS 26 or later, follow the instructions to add the shortcut the first time. It receives only the date and searches for photos from that day. Demo photos only show the setup guide.</div>
         </details>
         <details>
           <summary>Are my photos sent anywhere?</summary>
-          <div class="a">No. Photos, Live Photos, and videos are <b>read on your device and never sent to external servers</b>. Sharing happens only when you explicitly choose to. See the <a href="privacy-policy.html" style="color:#C98A86">Privacy Policy</a> for details.</div>
+          <div class="a">No. Photos, Live Photos, and videos are <b>read on your device and never sent to external servers</b>. Sharing happens only when you explicitly choose to. When you tap “Open in Photo Tail”, Memory Drop passes only the identifier needed to find that item in the photo library on the same device. It sends no copy of the photo or video, date, location, or notes. See the <a href="privacy-policy.html" style="color:#C98A86">Privacy Policy</a> for details.</div>
         </details>
         <details>
           <summary>What if there are no photos from this day last year?</summary>
@@ -356,7 +369,7 @@
         <a href="mailto:25ri.apps.studio@gmail.com">Contact</a>
         <a href="https://x.com/ni5rikawa" target="_blank" rel="noopener">@ni5rikawa</a>
       </div>
-      <small>Memory Drop ・ iOS 17.0+ / iPadOS 17.0+ ・ 2026</small>
+      <small>Memory Drop ・ iOS 17.0+ / iPadOS 17.0+ ・ 2027</small>
 
 <a class="studio-return" href="../../index.html"><span class="studio-return-icon" aria-hidden="true"></span><span>25ri App Studio</span><span class="studio-return-label">All apps</span></a>
 </footer>

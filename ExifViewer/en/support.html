@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How to use Photo Tail (写真のしっぽ) on iPhone and iPad. Read EXIF data, compare shots, search by lens, edit photos and share a JPEG without location details.">
+  <meta name="description" content="How to use Photo Tail (写真のしっぽ) on iPhone and iPad. Open shared images, read EXIF data, compare shots, search by lens, edit photos and share a JPEG without location details.">
   <title>Photo Tail support — 写真のしっぽ</title>
   <link rel="canonical" href="https://25ri.github.io/app-support/ExifViewer/en/support.html">
   <link rel="alternate" hreflang="ja" href="https://25ri.github.io/app-support/ExifViewer/support.html">
@@ -23,8 +23,8 @@
   </header>
   <main class="product-main">
     <h1>Photo Tail support</h1>
-    <p class="product-lead">Open a photo and tap the info button ⓘ to see the camera, lens and exposure settings. Learn how to <a href="#metadata">read the file’s metadata</a> or <a href="#compare">compare two photos</a>.</p>
-    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese button labels in version 2.6.2 of Photo Tail (<span lang="ja">写真のしっぽ</span>). Earlier versions may use different labels or layouts.</p>
+    <p class="product-lead">Open a photo and tap the info button ⓘ to see the camera, lens and exposure settings. Learn how to <a href="#open-from-app">open a photo from another app</a>, <a href="#metadata">read its metadata</a> or <a href="#compare">compare two photos</a>.</p>
+    <p class="product-release-note">For iOS 18 and iPadOS 18 or later. This guide uses the Japanese button labels in version 2.7.0 of Photo Tail (<span lang="ja">写真のしっぽ</span>). Earlier versions may use different labels or layouts.</p>
     <nav class="product-actions" id="topics" aria-label="Help topics">
       <a class="product-text-link" href="#guide">Getting started</a>
       <a class="product-text-link" href="#equipment">Cameras and lenses</a>
@@ -47,6 +47,12 @@
         <dt>Change the color theme</dt>
         <dd>In Settings (<span lang="ja">設定</span>), tap Color theme (<span lang="ja">カラーテーマ</span>). Choose blue, mint, coral, pink, purple or copper. Preview the colors in the sample exposure at the top.</dd>
         <dd>The theme applies to tabs, photo controls, shooting information and the editing screen. Your choice stays in effect when you reopen the app. Blue is the default. Choose copper for the earlier color scheme. To switch between light and dark, use Appearance (<span lang="ja">外観</span>).</dd>
+        <dt id="open-from-app">Open a photo from another app (2.7.0 or later)</dt>
+        <dd>In Apple’s Photos app, open one image, tap Share and choose Photo Tail (<span lang="ja">写真のしっぽ</span>). If you don’t see it, swipe left along the row of apps and tap More.</dd>
+        <dd>Switch between Shooting info (<span lang="ja">撮影情報</span>) and raw metadata (<span lang="ja">RAWデータ</span>). Photo Tail doesn’t add the shared image to your photo library or search index. If the sending app removed metadata, open the original photo to check those details.</dd>
+        <dt>Open the same photo or video directly from a compatible app</dt>
+        <dd>Tap Open in Photo Tail (<span lang="ja">写真のしっぽで開く</span>) in a compatible app. Photo Tail opens that item from the photo library on the same device. You’ll see shooting details for a photo or information such as duration and resolution for a video.</dd>
+        <dd>If the item won’t open and you use limited access, tap <span lang="ja">アクセスする写真を選ぶ</span> and add the photo to your selection. If you denied access, tap <span lang="ja">設定を開く</span> to allow it in Settings. Hidden and deleted items can’t be opened this way.</dd>
         <dt id="metadata">Switch between shooting details and raw metadata</dt>
         <dd>Open a photo, tap ⓘ at the bottom and choose a view at the top of the details panel. At larger accessibility text sizes, tap the current view name to open a menu.</dd>
         <dd><strong>Shooting info (<span lang="ja">撮影情報</span>)</strong> groups the camera, lens, aperture, shutter speed, ISO and other settings by topic. On iPhone, drag the top edge of the panel upward to see more.</dd>
@@ -252,7 +258,7 @@
     </section>
   </main>
   <footer class="product-footer">
-    <span>Updated <time datetime="2026-12-31">December 31, 2026</time></span>
+    <span>Updated <time datetime="2027-01-02">January 2, 2027</time></span>
     <a href="../support.html" lang="ja" hreflang="ja">日本語</a>
     <a href="../privacy-policy.html" hreflang="ja">Privacy policy (Japanese)</a>
   </footer>
